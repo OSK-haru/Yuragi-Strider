@@ -1,0 +1,788 @@
+[
+ {
+  "zz_khz": 0.9,
+  "crosstalk": 0.0,
+  "workload": "DD XX tau 0.2 us",
+  "tau_us": 0.2,
+  "kick_phases": 1,
+  "ramsey_power_fitted_median": 0.05000019334046336,
+  "ramsey_power_fitted_range": [
+   0.05000019334046336,
+   0.05000019334046336
+  ],
+  "ramsey_zeta_ratio_median": 1.002299864801941,
+  "ramsey_zeta_ratio_range": [
+   1.002299864801941,
+   1.002299864801941
+  ],
+  "ramsey_decay_ratio_median": 1.000150999697504,
+  "ramsey_decay_ratio_range": [
+   1.000150999697504,
+   1.000150999697504
+  ],
+  "ramsey_per_phase": [
+   {
+    "points": 32,
+    "shots_per_point": 3125,
+    "power_known": 0.05533448900285841,
+    "n_star_known": 439910355.983983,
+    "power_fitted": 0.05000019334046336,
+    "n_star_fitted": 279828771362.2355,
+    "min_kl_per_shot": 2.0058387729016225e-09,
+    "fitted": {
+     "zeta_rad_us": 0.00566787220541223,
+     "m_decay_rate": 0.006990382244595155,
+     "n_t1_rate": 0.012685538022822143
+    }
+   }
+  ],
+  "ramsey_xy_power_fitted_median": 0.05000018231872985,
+  "ramsey_xy_power_fitted_range": [
+   0.05000018231872985,
+   0.05000018231872985
+  ],
+  "ramsey_xy_zeta_ratio_median": 1.00197242730971,
+  "ramsey_xy_zeta_ratio_range": [
+   1.00197242730971,
+   1.00197242730971
+  ],
+  "ramsey_xy_decay_ratio_median": 1.000233376587201,
+  "ramsey_xy_decay_ratio_range": [
+   1.000233376587201,
+   1.000233376587201
+  ],
+  "ramsey_xy_per_phase": [
+   {
+    "points": 64,
+    "shots_per_point": 1562,
+    "power_known": 0.05477684635745588,
+    "n_star_known": 543176173.9831632,
+    "power_fitted": 0.05000018231872985,
+    "n_star_fitted": 261454388604.78262,
+    "min_kl_per_shot": 5.697896779814373e-09,
+    "fitted": {
+     "zeta_rad_us": 0.00566602059001608,
+     "m_decay_rate": 0.0069909580036028205,
+     "n_t1_rate": 7.711525966341066e-06
+    }
+   }
+  ],
+  "echo_power_fitted_median": 0.0500011205723135,
+  "echo_power_fitted_range": [
+   0.0500011205723135,
+   0.0500011205723135
+  ],
+  "echo_zeta_ratio_median": 1.033972718495986,
+  "echo_zeta_ratio_range": [
+   1.033972718495986,
+   1.033972718495986
+  ],
+  "echo_decay_ratio_median": 1.0001410325802582,
+  "echo_decay_ratio_range": [
+   1.0001410325802582,
+   1.0001410325802582
+  ],
+  "echo_per_phase": [
+   {
+    "points": 16,
+    "shots_per_point": 6250,
+    "power_known": 0.051391305152726996,
+    "n_star_known": 6092579748.005313,
+    "power_fitted": 0.0500011205723135,
+    "n_star_fitted": 57630994649.33997,
+    "min_kl_per_shot": 3.684814049387351e-09,
+    "fitted": {
+     "zeta_rad_us": 0.005846977973478994,
+     "m_decay_rate": 0.006990312581154889,
+     "n_t1_rate": 0.003883537709979502
+    }
+   }
+  ],
+  "echo_xy_power_fitted_median": 0.05000036643574037,
+  "echo_xy_power_fitted_range": [
+   0.05000036643574037,
+   0.05000036643574037
+  ],
+  "echo_xy_zeta_ratio_median": 5.087782047685639,
+  "echo_xy_zeta_ratio_range": [
+   5.087782047685639,
+   5.087782047685639
+  ],
+  "echo_xy_decay_ratio_median": 1.0001371925127003,
+  "echo_xy_decay_ratio_range": [
+   1.0001371925127003,
+   1.0001371925127003
+  ],
+  "echo_xy_per_phase": [
+   {
+    "points": 32,
+    "shots_per_point": 3125,
+    "power_known": 0.05107645626773455,
+    "n_star_known": 10129545724.086256,
+    "power_fitted": 0.05000036643574037,
+    "n_star_fitted": 147644661685.06302,
+    "min_kl_per_shot": 3.801636936725186e-09,
+    "fitted": {
+     "zeta_rad_us": 0.028770729666785955,
+     "m_decay_rate": 0.006990285741667568,
+     "n_t1_rate": 0.02349152384090652
+    }
+   }
+  ]
+ },
+ {
+  "zz_khz": 0.9,
+  "crosstalk": 0.0,
+  "workload": "DD XX tau 0.4 us",
+  "tau_us": 0.4,
+  "kick_phases": 1,
+  "ramsey_power_fitted_median": 0.05000008948711104,
+  "ramsey_power_fitted_range": [
+   0.05000008948711104,
+   0.05000008948711104
+  ],
+  "ramsey_zeta_ratio_median": 1.0010506253939098,
+  "ramsey_zeta_ratio_range": [
+   1.0010506253939098,
+   1.0010506253939098
+  ],
+  "ramsey_decay_ratio_median": 1.0001107678469845,
+  "ramsey_decay_ratio_range": [
+   1.0001107678469845,
+   1.0001107678469845
+  ],
+  "ramsey_per_phase": [
+   {
+    "points": 32,
+    "shots_per_point": 3125,
+    "power_known": 0.05273046632360549,
+    "n_star_known": 1615928887.091708,
+    "power_fitted": 0.05000008948711104,
+    "n_star_fitted": 604580813001.8817,
+    "min_kl_per_shot": 9.283976389936393e-10,
+    "fitted": {
+     "zeta_rad_us": 0.005660807922988042,
+     "m_decay_rate": 0.006990101051041757,
+     "n_t1_rate": 0.01306126728188248
+    }
+   }
+  ],
+  "ramsey_xy_power_fitted_median": 0.050000090381948185,
+  "ramsey_xy_power_fitted_range": [
+   0.050000090381948185,
+   0.050000090381948185
+  ],
+  "ramsey_xy_zeta_ratio_median": 1.000887245075275,
+  "ramsey_xy_zeta_ratio_range": [
+   1.000887245075275,
+   1.000887245075275
+  ],
+  "ramsey_xy_decay_ratio_median": 1.0001751003944246,
+  "ramsey_xy_decay_ratio_range": [
+   1.0001751003944246,
+   1.0001751003944246
+  ],
+  "ramsey_xy_per_phase": [
+   {
+    "points": 64,
+    "shots_per_point": 1562,
+    "power_known": 0.052167359389424614,
+    "n_star_known": 2541039036.9015946,
+    "power_fitted": 0.050000090381948185,
+    "n_star_fitted": 527406232491.6303,
+    "min_kl_per_shot": 2.8246539898889406e-09,
+    "fitted": {
+     "zeta_rad_us": 0.0056598840290522845,
+     "m_decay_rate": 0.006990550692243447,
+     "n_t1_rate": 3.800638435403447e-06
+    }
+   }
+  ],
+  "echo_power_fitted_median": 0.05000058426525897,
+  "echo_power_fitted_range": [
+   0.05000058426525897,
+   0.05000058426525897
+  ],
+  "echo_zeta_ratio_median": 1.0412629723448579,
+  "echo_zeta_ratio_range": [
+   1.0412629723448579,
+   1.0412629723448579
+  ],
+  "echo_decay_ratio_median": 1.0001032349230006,
+  "echo_decay_ratio_range": [
+   1.0001032349230006,
+   1.0001032349230006
+  ],
+  "echo_per_phase": [
+   {
+    "points": 16,
+    "shots_per_point": 6250,
+    "power_known": 0.051012062840178035,
+    "n_star_known": 11446510156.364885,
+    "power_fitted": 0.05000058426525897,
+    "n_star_fitted": 110531169426.77815,
+    "min_kl_per_shot": 1.9212634758564218e-09,
+    "fitted": {
+     "zeta_rad_us": 0.005888203387760164,
+     "m_decay_rate": 0.0069900484009738344,
+     "n_t1_rate": 0.003712090463974063
+    }
+   }
+  ],
+  "echo_xy_power_fitted_median": 0.0500001884080522,
+  "echo_xy_power_fitted_range": [
+   0.0500001884080522,
+   0.0500001884080522
+  ],
+  "echo_xy_zeta_ratio_median": 1.2811929070434147,
+  "echo_xy_zeta_ratio_range": [
+   1.2811929070434147,
+   1.2811929070434147
+  ],
+  "echo_xy_decay_ratio_median": 1.0001023967427687,
+  "echo_xy_decay_ratio_range": [
+   1.0001023967427687,
+   1.0001023967427687
+  ],
+  "echo_xy_per_phase": [
+   {
+    "points": 32,
+    "shots_per_point": 3125,
+    "power_known": 0.0507718585033359,
+    "n_star_known": 19610868915.55021,
+    "power_fitted": 0.0500001884080522,
+    "n_star_fitted": 287154514208.2063,
+    "min_kl_per_shot": 1.9546668138823005e-09,
+    "fitted": {
+     "zeta_rad_us": 0.007244975204139729,
+     "m_decay_rate": 0.0069900425426582275,
+     "n_t1_rate": 0.021929646434696234
+    }
+   }
+  ]
+ },
+ {
+  "zz_khz": 0.9,
+  "crosstalk": 0.0,
+  "workload": "DD XX tau 1.0 us",
+  "tau_us": 1.0,
+  "kick_phases": 1,
+  "ramsey_power_fitted_median": 0.05000003154190849,
+  "ramsey_power_fitted_range": [
+   0.05000003154190849,
+   0.05000003154190849
+  ],
+  "ramsey_zeta_ratio_median": 1.0002928519020364,
+  "ramsey_zeta_ratio_range": [
+   1.0002928519020364,
+   1.0002928519020364
+  ],
+  "ramsey_decay_ratio_median": 1.000057503751097,
+  "ramsey_decay_ratio_range": [
+   1.000057503751097,
+   1.000057503751097
+  ],
+  "ramsey_per_phase": [
+   {
+    "points": 32,
+    "shots_per_point": 3125,
+    "power_known": 0.05124489668419207,
+    "n_star_known": 7608675738.027235,
+    "power_fitted": 0.05000003154190849,
+    "n_star_fitted": 1715247235787.2227,
+    "min_kl_per_shot": 3.27236440124152e-10,
+    "fitted": {
+     "zeta_rad_us": 0.005656522814844847,
+     "m_decay_rate": 0.006989728770865786,
+     "n_t1_rate": 0.012889245408644138
+    }
+   }
+  ],
+  "ramsey_xy_power_fitted_median": 0.05000004003442939,
+  "ramsey_xy_power_fitted_range": [
+   0.05000004003442939,
+   0.05000004003442939
+  ],
+  "ramsey_xy_zeta_ratio_median": 1.0004040031313466,
+  "ramsey_xy_zeta_ratio_range": [
+   1.0004040031313466,
+   1.0004040031313466
+  ],
+  "ramsey_xy_decay_ratio_median": 1.000141082285468,
+  "ramsey_xy_decay_ratio_range": [
+   1.000141082285468,
+   1.000141082285468
+  ],
+  "ramsey_xy_per_phase": [
+   {
+    "points": 64,
+    "shots_per_point": 1562,
+    "power_known": 0.05092377859457486,
+    "n_star_known": 13757706233.952177,
+    "power_fitted": 0.05000004003442939,
+    "n_star_fitted": 1190674813136.093,
+    "min_kl_per_shot": 1.2511729503896238e-09,
+    "fitted": {
+     "zeta_rad_us": 0.005657151360238623,
+     "m_decay_rate": 0.006990312928560846,
+     "n_t1_rate": 5.1556227859223505e-06
+    }
+   }
+  ],
+  "echo_power_fitted_median": 0.05000034888270688,
+  "echo_power_fitted_range": [
+   0.05000034888270688,
+   0.05000034888270688
+  ],
+  "echo_zeta_ratio_median": 0.6398128925524813,
+  "echo_zeta_ratio_range": [
+   0.6398128925524813,
+   0.6398128925524813
+  ],
+  "echo_decay_ratio_median": 1.000080952686493,
+  "echo_decay_ratio_range": [
+   1.000080952686493,
+   1.000080952686493
+  ],
+  "echo_per_phase": [
+   {
+    "points": 16,
+    "shots_per_point": 6250,
+    "power_known": 0.05078417940526333,
+    "n_star_known": 18998329980.15089,
+    "power_fitted": 0.05000034888270688,
+    "n_star_fitted": 185103601854.9166,
+    "min_kl_per_shot": 1.1472467128425427e-09,
+    "fitted": {
+     "zeta_rad_us": 0.0036180566691777407,
+     "m_decay_rate": 0.00698989266313975,
+     "n_t1_rate": 9.440825897254578e-05
+    }
+   }
+  ],
+  "echo_xy_power_fitted_median": 0.050000111257815893,
+  "echo_xy_power_fitted_range": [
+   0.050000111257815893,
+   0.050000111257815893
+  ],
+  "echo_xy_zeta_ratio_median": 0.4393334759068641,
+  "echo_xy_zeta_ratio_range": [
+   0.4393334759068641,
+   0.4393334759068641
+  ],
+  "echo_xy_decay_ratio_median": 1.0000804205210574,
+  "echo_xy_decay_ratio_range": [
+   1.0000804205210574,
+   1.0000804205210574
+  ],
+  "echo_xy_per_phase": [
+   {
+    "points": 32,
+    "shots_per_point": 3125,
+    "power_known": 0.05059060550857441,
+    "n_star_known": 33403782738.96023,
+    "power_fitted": 0.050000111257815893,
+    "n_star_fitted": 486277723792.7156,
+    "min_kl_per_shot": 1.1542609745612899e-09,
+    "fitted": {
+     "zeta_rad_us": 0.0024843722766456832,
+     "m_decay_rate": 0.006989888943661576,
+     "n_t1_rate": 0.015848579928467006
+    }
+   }
+  ]
+ },
+ {
+  "zz_khz": 0.9,
+  "crosstalk": 0.014,
+  "workload": "DD XX tau 0.2 us",
+  "tau_us": 0.2,
+  "kick_phases": 1,
+  "ramsey_power_fitted_median": 0.050134960142712,
+  "ramsey_power_fitted_range": [
+   0.050134960142712,
+   0.050134960142712
+  ],
+  "ramsey_zeta_ratio_median": 1.1427230600535851,
+  "ramsey_zeta_ratio_range": [
+   1.1427230600535851,
+   1.1427230600535851
+  ],
+  "ramsey_decay_ratio_median": 1.0033390108225015,
+  "ramsey_decay_ratio_range": [
+   1.0033390108225015,
+   1.0033390108225015
+  ],
+  "ramsey_per_phase": [
+   {
+    "points": 32,
+    "shots_per_point": 3125,
+    "power_known": 0.8797277353160248,
+    "n_star_known": 136272.3258013163,
+    "power_fitted": 0.050134960142712,
+    "n_star_fitted": 401201825.32647806,
+    "min_kl_per_shot": 1.3990250391009824e-06,
+    "fitted": {
+     "zeta_rad_us": 0.006461946666870172,
+     "m_decay_rate": 0.007012664296375831,
+     "n_t1_rate": 0.006576050974209703
+    }
+   }
+  ],
+  "ramsey_xy_power_fitted_median": 0.05018467157736601,
+  "ramsey_xy_power_fitted_range": [
+   0.05018467157736601,
+   0.05018467157736601
+  ],
+  "ramsey_xy_zeta_ratio_median": 1.1356137743141448,
+  "ramsey_xy_zeta_ratio_range": [
+   1.1356137743141448,
+   1.1356137743141448
+  ],
+  "ramsey_xy_decay_ratio_median": 1.005860011804332,
+  "ramsey_xy_decay_ratio_range": [
+   1.005860011804332,
+   1.005860011804332
+  ],
+  "ramsey_xy_per_phase": [
+   {
+    "points": 64,
+    "shots_per_point": 1562,
+    "power_known": 0.9028007166878649,
+    "n_star_known": 124943.8907702343,
+    "power_fitted": 0.05018467157736601,
+    "n_star_fitted": 258440897.70480618,
+    "min_kl_per_shot": 5.76433580029342e-06,
+    "fitted": {
+     "zeta_rad_us": 0.006421744603138605,
+     "m_decay_rate": 0.007030284396248074,
+     "n_t1_rate": 4.39806128515679e-06
+    }
+   }
+  ],
+  "echo_power_fitted_median": 0.05025096134843128,
+  "echo_power_fitted_range": [
+   0.05025096134843128,
+   0.05025096134843128
+  ],
+  "echo_zeta_ratio_median": 1.0422580547305824,
+  "echo_zeta_ratio_range": [
+   1.0422580547305824,
+   1.0422580547305824
+  ],
+  "echo_decay_ratio_median": 1.0015118747904064,
+  "echo_decay_ratio_range": [
+   1.0015118747904064,
+   1.0015118747904064
+  ],
+  "echo_per_phase": [
+   {
+    "points": 16,
+    "shots_per_point": 6250,
+    "power_known": 0.06872388952417288,
+    "n_star_known": 42600074.15332741,
+    "power_fitted": 0.05025096134843128,
+    "n_star_fitted": 257653074.43425712,
+    "min_kl_per_shot": 8.24207121264727e-07,
+    "fitted": {
+     "zeta_rad_us": 0.005893830446082932,
+     "m_decay_rate": 0.006999893845432843,
+     "n_t1_rate": 0.003854262215943855
+    }
+   }
+  ],
+  "echo_xy_power_fitted_median": 0.05007959369745626,
+  "echo_xy_power_fitted_range": [
+   0.05007959369745626,
+   0.05007959369745626
+  ],
+  "echo_xy_zeta_ratio_median": 6.5341516304363205,
+  "echo_xy_zeta_ratio_range": [
+   6.5341516304363205,
+   6.5341516304363205
+  ],
+  "echo_xy_decay_ratio_median": 1.0015060564499192,
+  "echo_xy_decay_ratio_range": [
+   1.0015060564499192,
+   1.0015060564499192
+  ],
+  "echo_xy_per_phase": [
+   {
+    "points": 32,
+    "shots_per_point": 3125,
+    "power_known": 0.06277549092286766,
+    "n_star_known": 84958186.05893233,
+    "power_fitted": 0.05007959369745626,
+    "n_star_fitted": 680056028.7825233,
+    "min_kl_per_shot": 8.253605226861261e-07,
+    "fitted": {
+     "zeta_rad_us": 0.03694975696661124,
+     "m_decay_rate": 0.006999853179149405,
+     "n_t1_rate": 0.020829495138563657
+    }
+   }
+  ]
+ },
+ {
+  "zz_khz": 0.9,
+  "crosstalk": 0.014,
+  "workload": "DD XX tau 0.4 us",
+  "tau_us": 0.4,
+  "kick_phases": 1,
+  "ramsey_power_fitted_median": 0.050008804512265186,
+  "ramsey_power_fitted_range": [
+   0.050008804512265186,
+   0.050008804512265186
+  ],
+  "ramsey_zeta_ratio_median": 1.0699557876482222,
+  "ramsey_zeta_ratio_range": [
+   1.0699557876482222,
+   1.0699557876482222
+  ],
+  "ramsey_decay_ratio_median": 1.0008913864304896,
+  "ramsey_decay_ratio_range": [
+   1.0008913864304896,
+   1.0008913864304896
+  ],
+  "ramsey_per_phase": [
+   {
+    "points": 32,
+    "shots_per_point": 3125,
+    "power_known": 0.37273321890985217,
+    "n_star_known": 621583.4324059606,
+    "power_fitted": 0.050008804512265186,
+    "n_star_fitted": 6145148992.584075,
+    "min_kl_per_shot": 9.133894069113631e-08,
+    "fitted": {
+     "zeta_rad_us": 0.00605045743573921,
+     "m_decay_rate": 0.00699555704947358,
+     "n_t1_rate": 0.0046939079509598
+    }
+   }
+  ],
+  "ramsey_xy_power_fitted_median": 0.05001236068997681,
+  "ramsey_xy_power_fitted_range": [
+   0.05001236068997681,
+   0.05001236068997681
+  ],
+  "ramsey_xy_zeta_ratio_median": 1.0677207310860597,
+  "ramsey_xy_zeta_ratio_range": [
+   1.0677207310860597,
+   1.0677207310860597
+  ],
+  "ramsey_xy_decay_ratio_median": 1.001581077363338,
+  "ramsey_xy_decay_ratio_range": [
+   1.001581077363338,
+   1.001581077363338
+  ],
+  "ramsey_xy_per_phase": [
+   {
+    "points": 64,
+    "shots_per_point": 1562,
+    "power_known": 0.4286827073815851,
+    "n_star_known": 503797.4588349494,
+    "power_fitted": 0.05001236068997681,
+    "n_star_fitted": 3856735147.883554,
+    "min_kl_per_shot": 3.8626974935452645e-07,
+    "fitted": {
+     "zeta_rad_us": 0.006037818488642566,
+     "m_decay_rate": 0.0070003775248345,
+     "n_t1_rate": 0.004210449522064148
+    }
+   }
+  ],
+  "echo_power_fitted_median": 0.05001964220005601,
+  "echo_power_fitted_range": [
+   0.05001964220005601,
+   0.05001964220005601
+  ],
+  "echo_zeta_ratio_median": 1.0411098700955292,
+  "echo_zeta_ratio_range": [
+   1.0411098700955292,
+   1.0411098700955292
+  ],
+  "echo_decay_ratio_median": 1.000446660245245,
+  "echo_decay_ratio_range": [
+   1.000446660245245,
+   1.000446660245245
+  ],
+  "echo_per_phase": [
+   {
+    "points": 16,
+    "shots_per_point": 6250,
+    "power_known": 0.05494354956432481,
+    "n_star_known": 508808263.1369475,
+    "power_fitted": 0.05001964220005601,
+    "n_star_fitted": 3288110740.4966183,
+    "min_kl_per_shot": 6.458404704804713e-08,
+    "fitted": {
+     "zeta_rad_us": 0.00588733761493705,
+     "m_decay_rate": 0.006992448712802437,
+     "n_t1_rate": 0.0036167987464725865
+    }
+   }
+  ],
+  "echo_xy_power_fitted_median": 0.050006232945641264,
+  "echo_xy_power_fitted_range": [
+   0.050006232945641264,
+   0.050006232945641264
+  ],
+  "echo_xy_zeta_ratio_median": 1.498566205392394,
+  "echo_xy_zeta_ratio_range": [
+   1.498566205392394,
+   1.498566205392394
+  ],
+  "echo_xy_decay_ratio_median": 1.0004455528683494,
+  "echo_xy_decay_ratio_range": [
+   1.0004455528683494,
+   1.0004455528683494
+  ],
+  "echo_xy_per_phase": [
+   {
+    "points": 32,
+    "shots_per_point": 3125,
+    "power_known": 0.05347576808385397,
+    "n_star_known": 1007634103.8033712,
+    "power_fitted": 0.050006232945641264,
+    "n_star_fitted": 8680357902.333399,
+    "min_kl_per_shot": 6.466224154431599e-08,
+    "fitted": {
+     "zeta_rad_us": 0.008474192247039778,
+     "m_decay_rate": 0.006992440972983358,
+     "n_t1_rate": 0.020591726171929857
+    }
+   }
+  ]
+ },
+ {
+  "zz_khz": 0.9,
+  "crosstalk": 0.014,
+  "workload": "DD XX tau 1.0 us",
+  "tau_us": 1.0,
+  "kick_phases": 1,
+  "ramsey_power_fitted_median": 0.05000040273857872,
+  "ramsey_power_fitted_range": [
+   0.05000040273857872,
+   0.05000040273857872
+  ],
+  "ramsey_zeta_ratio_median": 1.027447567165973,
+  "ramsey_zeta_ratio_range": [
+   1.027447567165973,
+   1.027447567165973
+  ],
+  "ramsey_decay_ratio_median": 1.000226140209167,
+  "ramsey_decay_ratio_range": [
+   1.000226140209167,
+   1.000226140209167
+  ],
+  "ramsey_per_phase": [
+   {
+    "points": 32,
+    "shots_per_point": 3125,
+    "power_known": 0.12723014732147875,
+    "n_star_known": 4245522.737115085,
+    "power_fitted": 0.05000040273857872,
+    "n_star_fitted": 134336007640.67603,
+    "min_kl_per_shot": 4.178264705269097e-09,
+    "fitted": {
+     "zeta_rad_us": 0.005810079112012225,
+     "m_decay_rate": 0.006990907426191472,
+     "n_t1_rate": 0.0032643842085904318
+    }
+   }
+  ],
+  "ramsey_xy_power_fitted_median": 0.05000043202979879,
+  "ramsey_xy_power_fitted_range": [
+   0.05000043202979879,
+   0.05000043202979879
+  ],
+  "ramsey_xy_zeta_ratio_median": 1.0271976231351931,
+  "ramsey_xy_zeta_ratio_range": [
+   1.0271976231351931,
+   1.0271976231351931
+  ],
+  "ramsey_xy_decay_ratio_median": 1.0003657762976204,
+  "ramsey_xy_decay_ratio_range": [
+   1.0003657762976204,
+   1.0003657762976204
+  ],
+  "ramsey_xy_per_phase": [
+   {
+    "points": 64,
+    "shots_per_point": 1562,
+    "power_known": 0.1437902814037169,
+    "n_star_known": 3198231.4312538723,
+    "power_fitted": 0.05000043202979879,
+    "n_star_fitted": 110335239961.67082,
+    "min_kl_per_shot": 1.3501942982287313e-08,
+    "fitted": {
+     "zeta_rad_us": 0.005808665711816619,
+     "m_decay_rate": 0.006991883388454894,
+     "n_t1_rate": 3.832993097951302e-06
+    }
+   }
+  ],
+  "echo_power_fitted_median": 0.05000133635078192,
+  "echo_power_fitted_range": [
+   0.05000133635078192,
+   0.05000133635078192
+  ],
+  "echo_zeta_ratio_median": 0.740558234882215,
+  "echo_zeta_ratio_range": [
+   0.740558234882215,
+   0.740558234882215
+  ],
+  "echo_decay_ratio_median": 1.0001359425972345,
+  "echo_decay_ratio_range": [
+   1.0001359425972345,
+   1.0001359425972345
+  ],
+  "echo_per_phase": [
+   {
+    "points": 16,
+    "shots_per_point": 6250,
+    "power_known": 0.05138447056459726,
+    "n_star_known": 6149540567.181383,
+    "power_fitted": 0.05000133635078192,
+    "n_star_fitted": 48325460767.45582,
+    "min_kl_per_shot": 4.394360558407941e-09,
+    "fitted": {
+     "zeta_rad_us": 0.004187758158390524,
+     "m_decay_rate": 0.006990277005599833,
+     "n_t1_rate": 0.00012549251670302262
+    }
+   }
+  ],
+  "echo_xy_power_fitted_median": 0.050000424515021485,
+  "echo_xy_power_fitted_range": [
+   0.050000424515021485,
+   0.050000424515021485
+  ],
+  "echo_xy_zeta_ratio_median": 0.45455906498835635,
+  "echo_xy_zeta_ratio_range": [
+   0.45455906498835635,
+   0.45455906498835635
+  ],
+  "echo_xy_decay_ratio_median": 1.000135390689429,
+  "echo_xy_decay_ratio_range": [
+   1.000135390689429,
+   1.000135390689429
+  ],
+  "echo_xy_per_phase": [
+   {
+    "points": 32,
+    "shots_per_point": 3125,
+    "power_known": 0.05099927002028819,
+    "n_star_known": 11740499929.08801,
+    "power_fitted": 0.050000424515021485,
+    "n_star_fitted": 127444959937.83476,
+    "min_kl_per_shot": 4.404186714371306e-09,
+    "fitted": {
+     "zeta_rad_us": 0.0025704709544930263,
+     "m_decay_rate": 0.006990273148135784,
+     "n_t1_rate": 0.01565219069577695
+    }
+   }
+  ]
+ }
+]

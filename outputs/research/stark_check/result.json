@@ -1,0 +1,338 @@
+[
+ {
+  "zz_khz": 0.9,
+  "crosstalk": 0.0016,
+  "workload": "X every 100 us",
+  "hand_rad_us": 2.4787335534967285e-08,
+  "f_direct_rad_us": 1.928568302557507e-08,
+  "s_fit_zeta_shift_rad_us": 3.669685916946053e-08
+ },
+ {
+  "zz_khz": 0.9,
+  "crosstalk": 0.0016,
+  "workload": "X every 10 us",
+  "hand_rad_us": 2.478733553496729e-07,
+  "f_direct_rad_us": 1.8259709615310577e-07,
+  "s_fit_zeta_shift_rad_us": 3.5906997021203924e-07
+ },
+ {
+  "zz_khz": 0.9,
+  "crosstalk": 0.0016,
+  "workload": "X every 1 us",
+  "hand_rad_us": 2.4787335534967286e-06,
+  "f_direct_rad_us": 1.8236092794178338e-06,
+  "s_fit_zeta_shift_rad_us": 3.678400329399853e-06
+ },
+ {
+  "zz_khz": 0.9,
+  "crosstalk": 0.005,
+  "workload": "X every 100 us",
+  "hand_rad_us": 1.3636109884918962e-07,
+  "f_direct_rad_us": 1.2325555568066972e-07,
+  "s_fit_zeta_shift_rad_us": 2.187520510999602e-07
+ },
+ {
+  "zz_khz": 0.9,
+  "crosstalk": 0.005,
+  "workload": "X every 10 us",
+  "hand_rad_us": 1.3636109884918964e-06,
+  "f_direct_rad_us": 1.1676714273028954e-06,
+  "s_fit_zeta_shift_rad_us": 2.3238844869995223e-06
+ },
+ {
+  "zz_khz": 0.9,
+  "crosstalk": 0.005,
+  "workload": "X every 1 us",
+  "hand_rad_us": 1.3636109884918963e-05,
+  "f_direct_rad_us": 1.1667986719300762e-05,
+  "s_fit_zeta_shift_rad_us": 2.360026512205054e-05
+ },
+ {
+  "zz_khz": 0.9,
+  "crosstalk": 0.01,
+  "workload": "X every 100 us",
+  "hand_rad_us": 4.4596710616894083e-07,
+  "f_direct_rad_us": 4.317759688566755e-07,
+  "s_fit_zeta_shift_rad_us": 8.288124283689635e-07
+ },
+ {
+  "zz_khz": 0.9,
+  "crosstalk": 0.01,
+  "workload": "X every 10 us",
+  "hand_rad_us": 4.459671061689408e-06,
+  "f_direct_rad_us": 4.091457299871827e-06,
+  "s_fit_zeta_shift_rad_us": 8.153861588509198e-06
+ },
+ {
+  "zz_khz": 0.9,
+  "crosstalk": 0.01,
+  "workload": "X every 1 us",
+  "hand_rad_us": 4.459671061689408e-05,
+  "f_direct_rad_us": 4.0893133260749484e-05,
+  "s_fit_zeta_shift_rad_us": 8.279564119604167e-05
+ },
+ {
+  "zz_khz": 0.9,
+  "crosstalk": 0.02,
+  "workload": "X every 100 us",
+  "hand_rad_us": 1.5849668945962397e-06,
+  "f_direct_rad_us": 1.604663883399254e-06,
+  "s_fit_zeta_shift_rad_us": 3.1692977834401823e-06
+ },
+ {
+  "zz_khz": 0.9,
+  "crosstalk": 0.02,
+  "workload": "X every 10 us",
+  "hand_rad_us": 1.5849668945962395e-05,
+  "f_direct_rad_us": 1.5207866830276924e-05,
+  "s_fit_zeta_shift_rad_us": 3.0311487730949258e-05
+ },
+ {
+  "zz_khz": 0.9,
+  "crosstalk": 0.02,
+  "workload": "X every 1 us",
+  "hand_rad_us": 0.00015849668945962396,
+  "f_direct_rad_us": 0.00015201990726533814,
+  "s_fit_zeta_shift_rad_us": 0.0003077033489954093
+ },
+ {
+  "zz_khz": 0.9,
+  "crosstalk": 0.045,
+  "workload": "X every 100 us",
+  "hand_rad_us": 7.465182797024756e-06,
+  "f_direct_rad_us": 7.779830582955313e-06,
+  "s_fit_zeta_shift_rad_us": 1.5401615643414676e-05
+ },
+ {
+  "zz_khz": 0.9,
+  "crosstalk": 0.045,
+  "workload": "X every 10 us",
+  "hand_rad_us": 7.465182797024755e-05,
+  "f_direct_rad_us": 7.373848483530814e-05,
+  "s_fit_zeta_shift_rad_us": 0.00014708481122337365
+ },
+ {
+  "zz_khz": 0.9,
+  "crosstalk": 0.045,
+  "workload": "X every 1 us",
+  "hand_rad_us": 0.0007465182797024755,
+  "f_direct_rad_us": 0.0007371639126553808,
+  "s_fit_zeta_shift_rad_us": 0.0014849376808077639
+ },
+ {
+  "zz_khz": 0.9,
+  "crosstalk": 0.1,
+  "workload": "X every 100 us",
+  "hand_rad_us": 3.565889605615132e-05,
+  "f_direct_rad_us": 3.767636463485638e-05,
+  "s_fit_zeta_shift_rad_us": 7.462622198681212e-05
+ },
+ {
+  "zz_khz": 0.9,
+  "crosstalk": 0.1,
+  "workload": "X every 10 us",
+  "hand_rad_us": 0.00035658896056151316,
+  "f_direct_rad_us": 0.0003571155207167507,
+  "s_fit_zeta_shift_rad_us": 0.0007125513365036605
+ },
+ {
+  "zz_khz": 0.9,
+  "crosstalk": 0.1,
+  "workload": "X every 1 us",
+  "hand_rad_us": 0.003565889605615132,
+  "f_direct_rad_us": 0.003570246150480254,
+  "s_fit_zeta_shift_rad_us": 0.007118686813280543
+ },
+ {
+  "zz_khz": 0.9,
+  "crosstalk": 0.2,
+  "workload": "X every 100 us",
+  "hand_rad_us": 0.00014071644842987273,
+  "f_direct_rad_us": 0.00014949149459687737,
+  "s_fit_zeta_shift_rad_us": 0.0002971856716549783
+ },
+ {
+  "zz_khz": 0.9,
+  "crosstalk": 0.2,
+  "workload": "X every 10 us",
+  "hand_rad_us": 0.0014071644842987272,
+  "f_direct_rad_us": 0.001416941329657572,
+  "s_fit_zeta_shift_rad_us": 0.0036618130497835504
+ },
+ {
+  "zz_khz": 0.9,
+  "crosstalk": 0.2,
+  "workload": "X every 1 us",
+  "hand_rad_us": 0.014071644842987273,
+  "f_direct_rad_us": 0.014166303881561896,
+  "s_fit_zeta_shift_rad_us": 0.028311062461137734
+ },
+ {
+  "zz_khz": 54.0,
+  "crosstalk": 0.0016,
+  "workload": "X every 100 us",
+  "hand_rad_us": 1.3230696756431747e-07,
+  "f_direct_rad_us": 6.589288859836674e-08,
+  "s_fit_zeta_shift_rad_us": 2.1297203822712163e-07
+ },
+ {
+  "zz_khz": 54.0,
+  "crosstalk": 0.0016,
+  "workload": "X every 10 us",
+  "hand_rad_us": 1.3230696756431747e-06,
+  "f_direct_rad_us": 8.37077648068064e-07,
+  "s_fit_zeta_shift_rad_us": 1.6779095833863167e-06
+ },
+ {
+  "zz_khz": 54.0,
+  "crosstalk": 0.0016,
+  "workload": "X every 1 us",
+  "hand_rad_us": 1.3230696756431746e-05,
+  "f_direct_rad_us": 8.315972363423511e-06,
+  "s_fit_zeta_shift_rad_us": 1.671287936388932e-05
+ },
+ {
+  "zz_khz": 54.0,
+  "crosstalk": 0.005,
+  "workload": "X every 100 us",
+  "hand_rad_us": 4.7241642863747224e-07,
+  "f_direct_rad_us": 2.530673944075458e-07,
+  "s_fit_zeta_shift_rad_us": 6.738531073136045e-07
+ },
+ {
+  "zz_khz": 54.0,
+  "crosstalk": 0.005,
+  "workload": "X every 10 us",
+  "hand_rad_us": 4.724164286374722e-06,
+  "f_direct_rad_us": 3.215259812290439e-06,
+  "s_fit_zeta_shift_rad_us": 6.461596432916217e-06
+ },
+ {
+  "zz_khz": 54.0,
+  "crosstalk": 0.005,
+  "workload": "X every 1 us",
+  "hand_rad_us": 4.7241642863747225e-05,
+  "f_direct_rad_us": 3.197745661605285e-05,
+  "s_fit_zeta_shift_rad_us": 6.416859618396664e-05
+ },
+ {
+  "zz_khz": 54.0,
+  "crosstalk": 0.01,
+  "workload": "X every 100 us",
+  "hand_rad_us": 1.1182937814569973e-06,
+  "f_direct_rad_us": 6.448406933227787e-07,
+  "s_fit_zeta_shift_rad_us": 1.6557804478622984e-06
+ },
+ {
+  "zz_khz": 54.0,
+  "crosstalk": 0.01,
+  "workload": "X every 10 us",
+  "hand_rad_us": 1.1182937814569971e-05,
+  "f_direct_rad_us": 8.193919726303678e-06,
+  "s_fit_zeta_shift_rad_us": 1.6397695175640603e-05
+ },
+ {
+  "zz_khz": 54.0,
+  "crosstalk": 0.01,
+  "workload": "X every 1 us",
+  "hand_rad_us": 0.00011182937814569972,
+  "f_direct_rad_us": 8.157678223262841e-05,
+  "s_fit_zeta_shift_rad_us": 0.0001635621571151602
+ },
+ {
+  "zz_khz": 54.0,
+  "crosstalk": 0.02,
+  "workload": "X every 100 us",
+  "hand_rad_us": 2.930847448638371e-06,
+  "f_direct_rad_us": 1.8448712103843387e-06,
+  "s_fit_zeta_shift_rad_us": 4.758916728186957e-06
+ },
+ {
+  "zz_khz": 54.0,
+  "crosstalk": 0.02,
+  "workload": "X every 10 us",
+  "hand_rad_us": 2.930847448638371e-05,
+  "f_direct_rad_us": 2.3445835493106753e-05,
+  "s_fit_zeta_shift_rad_us": 4.6974066150728966e-05
+ },
+ {
+  "zz_khz": 54.0,
+  "crosstalk": 0.02,
+  "workload": "X every 1 us",
+  "hand_rad_us": 0.0002930847448638371,
+  "f_direct_rad_us": 0.00023368587879989337,
+  "s_fit_zeta_shift_rad_us": 0.0004681344683223898
+ },
+ {
+  "zz_khz": 54.0,
+  "crosstalk": 0.045,
+  "workload": "X every 100 us",
+  "hand_rad_us": 1.0505049362937449e-05,
+  "f_direct_rad_us": 7.277929090036771e-06,
+  "s_fit_zeta_shift_rad_us": 1.8518083393370688e-05
+ },
+ {
+  "zz_khz": 54.0,
+  "crosstalk": 0.045,
+  "workload": "X every 10 us",
+  "hand_rad_us": 0.00010505049362937448,
+  "f_direct_rad_us": 9.250772047512447e-05,
+  "s_fit_zeta_shift_rad_us": 0.00018512437080725475
+ },
+ {
+  "zz_khz": 54.0,
+  "crosstalk": 0.045,
+  "workload": "X every 1 us",
+  "hand_rad_us": 0.0010505049362937449,
+  "f_direct_rad_us": 0.0009231270126828638,
+  "s_fit_zeta_shift_rad_us": 0.0018516558832532004
+ },
+ {
+  "zz_khz": 54.0,
+  "crosstalk": 0.1,
+  "workload": "X every 100 us",
+  "hand_rad_us": 4.252410199376989e-05,
+  "f_direct_rad_us": 3.150341565998041e-05,
+  "s_fit_zeta_shift_rad_us": 8.076099254594737e-05
+ },
+ {
+  "zz_khz": 54.0,
+  "crosstalk": 0.1,
+  "workload": "X every 10 us",
+  "hand_rad_us": 0.0004252410199376989,
+  "f_direct_rad_us": 0.0004005092952941237,
+  "s_fit_zeta_shift_rad_us": 0.0008005089482528982
+ },
+ {
+  "zz_khz": 54.0,
+  "crosstalk": 0.1,
+  "workload": "X every 1 us",
+  "hand_rad_us": 0.004252410199376989,
+  "f_direct_rad_us": 0.0038389531129499246,
+  "s_fit_zeta_shift_rad_us": 0.008120358331006772
+ },
+ {
+  "zz_khz": 54.0,
+  "crosstalk": 0.2,
+  "workload": "X every 100 us",
+  "hand_rad_us": 0.00015522169095697974,
+  "f_direct_rad_us": 0.00011901406128591238,
+  "s_fit_zeta_shift_rad_us": 0.00030461857688590666
+ },
+ {
+  "zz_khz": 54.0,
+  "crosstalk": 0.2,
+  "workload": "X every 10 us",
+  "hand_rad_us": 0.0015522169095697974,
+  "f_direct_rad_us": 0.0015136857781444775,
+  "s_fit_zeta_shift_rad_us": 0.003023666697353322
+ },
+ {
+  "zz_khz": 54.0,
+  "crosstalk": 0.2,
+  "workload": "X every 1 us",
+  "hand_rad_us": 0.015522169095697974,
+  "f_direct_rad_us": 0.02460746145111584,
+  "s_fit_zeta_shift_rad_us": 0.030041157490866333
+ }
+]

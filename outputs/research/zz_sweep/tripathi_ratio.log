@@ -1,0 +1,24 @@
+
+Ourense: main Q1, ZZ = 4J = 206 kHz, frame 'plus', pulses 71.1 ns back to back; main qubit 1/T2 = 0.0338/us
+  Q0 (Delta  +69.9 MHz, J 5.70 MHz, theta_0 5.16e-03)  XY4 (their Fig. 1) A: phi/cycle 1.46e-05  omega0 2.570e-05/us  Gamma 0.0126/us  ratio  0.004  extra decay 5.25e-08/us = 0.0 % of main 1/T2
+  Q0 (Delta  +69.9 MHz, J 5.70 MHz, theta_0 5.16e-03)  XY4 (their Fig. 1) B: phi/cycle 1.20e-04  omega0 2.105e-04/us  Gamma 0.0126/us  ratio  0.033  extra decay 3.52e-06/us = 0.0 % of main 1/T2
+  Q0 (Delta  +69.9 MHz, J 5.70 MHz, theta_0 5.16e-03)  pure-X             A: phi/cycle 1.37e-05  omega0 4.802e-05/us  Gamma 0.0126/us  ratio  0.008  extra decay 1.83e-07/us = 0.0 % of main 1/T2
+  Q0 (Delta  +69.9 MHz, J 5.70 MHz, theta_0 5.16e-03)  pure-X             B: phi/cycle 2.06e-02  omega0 7.252e-02/us  Gamma 0.0126/us  ratio 11.517  -> NODE (underdamped)
+  Q2 (Delta +173.6 MHz, J 4.96 MHz, theta_0 -1.70e-03)  XY4 (their Fig. 1) A: phi/cycle 1.46e-05  omega0 2.570e-05/us  Gamma 0.0087/us  ratio  0.006  extra decay 7.56e-08/us = 0.0 % of main 1/T2
+  Q2 (Delta +173.6 MHz, J 4.96 MHz, theta_0 -1.70e-03)  XY4 (their Fig. 1) B: phi/cycle 1.53e-05  omega0 2.694e-05/us  Gamma 0.0087/us  ratio  0.006  extra decay 8.31e-08/us = 0.0 % of main 1/T2
+  Q2 (Delta +173.6 MHz, J 4.96 MHz, theta_0 -1.70e-03)  pure-X             A: phi/cycle 1.37e-05  omega0 4.802e-05/us  Gamma 0.0087/us  ratio  0.011  extra decay 2.64e-07/us = 0.0 % of main 1/T2
+  Q2 (Delta +173.6 MHz, J 4.96 MHz, theta_0 -1.70e-03)  pure-X             B: phi/cycle 6.79e-03  omega0 2.386e-02/us  Gamma 0.0087/us  ratio  5.464  -> NODE (underdamped)
+  Q3 (Delta +101.1 MHz, J 5.55 MHz, theta_0 2.07e-03)  XY4 (their Fig. 1) A: phi/cycle 1.46e-05  omega0 2.570e-05/us  Gamma 0.0094/us  ratio  0.005  extra decay 7.05e-08/us = 0.0 % of main 1/T2
+  Q3 (Delta +101.1 MHz, J 5.55 MHz, theta_0 2.07e-03)  XY4 (their Fig. 1) B: phi/cycle 2.71e-05  omega0 4.769e-05/us  Gamma 0.0094/us  ratio  0.010  extra decay 2.43e-07/us = 0.0 % of main 1/T2
+  Q3 (Delta +101.1 MHz, J 5.55 MHz, theta_0 2.07e-03)  pure-X             A: phi/cycle 1.37e-05  omega0 4.802e-05/us  Gamma 0.0094/us  ratio  0.010  extra decay 2.46e-07/us = 0.0 % of main 1/T2
+  Q3 (Delta +101.1 MHz, J 5.55 MHz, theta_0 2.07e-03)  pure-X             B: phi/cycle 8.30e-03  omega0 2.918e-02/us  Gamma 0.0094/us  ratio  6.227  -> NODE (underdamped)
+
+Yorktown: main Q3, ZZ = 4J = 211 kHz, frame 'zero', pulses 71.1 ns back to back; main qubit 1/T2 = 0.0228/us
+  Q2 (Delta +258.8 MHz, J 3.66 MHz, theta_0 -7.86e-03)  XY4 (their Fig. 1) A: phi/cycle 1.98e-03  omega0 3.473e-03/us  Gamma 0.0114/us  ratio  0.609  extra decay 1.18e-03/us = 5.2 % of main 1/T2
+  Q2 (Delta +258.8 MHz, J 3.66 MHz, theta_0 -7.86e-03)  XY4 (their Fig. 1) B: phi/cycle 1.81e-03  omega0 3.178e-03/us  Gamma 0.0114/us  ratio  0.557  extra decay 9.66e-04/us = 4.2 % of main 1/T2
+  Q2 (Delta +258.8 MHz, J 3.66 MHz, theta_0 -7.86e-03)  pure-X             A: phi/cycle 2.60e-03  omega0 9.150e-03/us  Gamma 0.0114/us  ratio  1.603  -> NODE (underdamped)
+  Q2 (Delta +258.8 MHz, J 3.66 MHz, theta_0 -7.86e-03)  pure-X             B: phi/cycle 2.88e-02  omega0 1.013e-01/us  Gamma 0.0114/us  ratio 17.747  -> NODE (underdamped)
+  Q4 (Delta +213.8 MHz, J 4.49 MHz, theta_0 -3.81e-03)  XY4 (their Fig. 1) A: phi/cycle 1.98e-03  omega0 3.473e-03/us  Gamma 0.0312/us  ratio  0.222  extra decay 3.91e-04/us = 1.7 % of main 1/T2
+  Q4 (Delta +213.8 MHz, J 4.49 MHz, theta_0 -3.81e-03)  XY4 (their Fig. 1) B: phi/cycle 1.96e-03  omega0 3.438e-03/us  Gamma 0.0312/us  ratio  0.220  extra decay 3.83e-04/us = 1.7 % of main 1/T2
+  Q4 (Delta +213.8 MHz, J 4.49 MHz, theta_0 -3.81e-03)  pure-X             A: phi/cycle 2.60e-03  omega0 9.150e-03/us  Gamma 0.0312/us  ratio  0.586  extra decay 2.96e-03/us = 13.0 % of main 1/T2
+  Q4 (Delta +213.8 MHz, J 4.49 MHz, theta_0 -3.81e-03)  pure-X             B: phi/cycle 1.26e-02  omega0 4.447e-02/us  Gamma 0.0312/us  ratio  2.846  -> NODE (underdamped)

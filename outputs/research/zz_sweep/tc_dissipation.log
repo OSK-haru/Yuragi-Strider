@@ -1,0 +1,87 @@
+static n=1 [closed                ] slopes D [1.   1.   1.   0.99]  a1=3.0000e+01 (pred 3.0000e+01)  a2=0.000e+00  sym=2.8e-17
+static n=1 [dn=1e-05              ] slopes D [1.   1.   1.   0.99]  a1=2.9991e+01 (pred 2.9991e+01)  a2=8.997e-02  sym=8.9e-05
+static n=1 [dn=5e-06, up=5e-06    ] slopes D [1.   1.   1.   0.99]  a1=2.9991e+01 (pred 2.9991e+01)  a2=2.220e-08  sym=2.2e-16
+static n=1 [phi=1e-05             ] slopes D [1.   1.   1.   0.99]  a1=3.0000e+01 (pred 3.0000e+01)  a2=0.000e+00  sym=2.8e-17
+static n=1 [dn=0.0001             ] slopes D [1.   1.   1.   0.99]  a1=2.9910e+01 (pred 2.9910e+01)  a2=8.973e-01  sym=8.9e-04
+static n=1 [dn=5e-05, up=5e-05    ] slopes D [1.   1.   1.   0.99]  a1=2.9910e+01 (pred 2.9910e+01)  a2=1.110e-08  sym=1.1e-16
+static n=1 [phi=0.0001            ] slopes D [1.   1.   1.   0.99]  a1=3.0000e+01 (pred 3.0000e+01)  a2=0.000e+00  sym=2.8e-17
+static n=1 [dn=0.001              ] slopes D [1.   1.   1.   0.99]  a1=2.9118e+01 (pred 2.9118e+01)  a2=8.735e+00  sym=8.7e-03
+static n=1 [dn=0.0005, up=0.0005  ] slopes D [1.   1.   1.   0.99]  a1=2.9118e+01 (pred 2.9118e+01)  a2=1.110e-08  sym=2.2e-16
+static n=1 [phi=0.001             ] slopes D [1.   1.   1.   0.99]  a1=3.0000e+01 (pred 3.0000e+01)  a2=0.000e+00  sym=2.8e-17
+
+static n=4 [closed                ] slopes D [1.   1.   0.98 0.8 ]  a1=1.2000e+02 (pred 1.2000e+02)  a2=0.000e+00  sym=1.4e-16
+static n=4 [dn=1e-05              ] slopes D [1.   1.   0.98 0.8 ]  a1=1.1985e+02 (pred 1.1986e+02)  a2=5.753e+00  sym=1.2e-03
+static n=4 [dn=5e-06, up=5e-06    ] slopes D [1.   1.   0.98 0.8 ]  a1=1.1985e+02 (pred 1.1986e+02)  a2=7.772e-08  sym=8.2e-16
+static n=4 [phi=1e-05             ] slopes D [1.   1.   0.98 0.8 ]  a1=1.2000e+02 (pred 1.2000e+02)  a2=0.000e+00  sym=1.4e-16
+static n=4 [dn=0.0001             ] slopes D [1.   1.   0.98 0.8 ]  a1=1.1857e+02 (pred 1.1857e+02)  a2=5.691e+01  sym=1.2e-02
+static n=4 [dn=5e-05, up=5e-05    ] slopes D [1.   1.   0.98 0.8 ]  a1=1.1857e+02 (pred 1.1857e+02)  a2=4.441e-08  sym=4.4e-16
+static n=4 [phi=0.0001            ] slopes D [1.   1.   0.98 0.8 ]  a1=1.2000e+02 (pred 1.2000e+02)  a2=0.000e+00  sym=1.4e-16
+static n=4 [dn=0.001              ] slopes D [1.   1.   0.98 0.8 ]  a1=1.0668e+02 (pred 1.0669e+02)  a2=5.116e+02  sym=1.1e-01
+static n=4 [dn=0.0005, up=0.0005  ] slopes D [1.   1.   0.98 0.8 ]  a1=1.0668e+02 (pred 1.0669e+02)  a2=4.441e-08  sym=9.0e-16
+static n=4 [phi=0.001             ] slopes D [1.   1.   0.98 0.8 ]  a1=1.2000e+02 (pred 1.2000e+02)  a2=0.000e+00  sym=1.4e-16
+
+XX     n=1 [closed                ] slopes D [3. 3. 3. 3.]  a1=8.9031e-09 (pred 5.3114e-14)  a2=9.635e-08  sym=4.8e-15
+XX     n=1 [dn=1e-05              ] slopes D [1.55 2.51 2.93 2.99]  a1=9.1208e-08 (pred 8.2307e-08)  a2=4.563e-06  sym=9.2e-10
+XX     n=1 [dn=5e-06, up=5e-06    ] slopes D [1.55 2.51 2.93 2.99]  a1=9.1208e-08 (pred 8.2307e-08)  a2=2.085e-07  sym=7.0e-15
+XX     n=1 [phi=1e-05             ] slopes D [3. 3. 3. 3.]  a1=8.9439e-09 (pred 4.3661e-11)  a2=4.158e-07  sym=5.2e-15
+XX     n=1 [dn=0.0001             ] slopes D [1.01 1.08 1.55 2.51]  a1=8.2176e-06 (pred 8.2087e-06)  a2=4.419e-05  sym=5.8e-08
+XX     n=1 [dn=5e-05, up=5e-05    ] slopes D [1.01 1.08 1.55 2.51]  a1=8.2176e-06 (pred 8.2087e-06)  a2=3.962e-07  sym=7.5e-15
+XX     n=1 [phi=0.0001            ] slopes D [2.7  2.96 3.   3.  ]  a1=1.3227e-08 (pred 4.3507e-09)  a2=2.219e-07  sym=2.5e-15
+XX     n=1 [dn=0.001              ] slopes D [1.   1.   1.01 1.08]  a1=7.9929e-04 (pred 7.9928e-04)  a2=4.034e-04  sym=5.5e-06
+XX     n=1 [dn=0.0005, up=0.0005  ] slopes D [1.   1.   1.01 1.08]  a1=7.9929e-04 (pred 7.9928e-04)  a2=3.952e-07  sym=5.1e-15
+XX     n=1 [phi=0.001             ] slopes D [1.14 1.79 2.69 2.96]  a1=4.4358e-07 (pred 4.3494e-07)  a2=1.080e-07  sym=5.4e-15
+
+XX     n=4 [closed                ] slopes D [3. 3. 3. 3.]  a1=3.5612e-08 (pred 3.6870e-14)  a2=3.925e-07  sym=1.9e-14
+XX     n=4 [dn=1e-05              ] slopes D [1.55 2.51 2.93 2.99]  a1=3.6451e-07 (pred 3.2894e-07)  a2=1.822e-05  sym=6.6e-09
+XX     n=4 [dn=5e-06, up=5e-06    ] slopes D [1.55 2.51 2.93 2.99]  a1=3.6451e-07 (pred 3.2894e-07)  a2=8.267e-07  sym=2.8e-14
+XX     n=4 [phi=1e-05             ] slopes D [3. 3. 3. 3.]  a1=3.5744e-08 (pred 1.7428e-10)  a2=1.642e-06  sym=2.1e-14
+XX     n=4 [dn=0.0001             ] slopes D [1.01 1.08 1.55 2.51]  a1=3.2579e-05 (pred 3.2544e-05)  a2=1.744e-04  sym=2.6e-07
+XX     n=4 [dn=5e-05, up=5e-05    ] slopes D [1.01 1.08 1.55 2.51]  a1=3.2579e-05 (pred 3.2544e-05)  a2=1.576e-06  sym=2.9e-14
+XX     n=4 [phi=0.0001            ] slopes D [2.69 2.96 3.   3.  ]  a1=5.2589e-08 (pred 1.7401e-08)  a2=8.851e-07  sym=1.0e-14
+XX     n=4 [dn=0.001              ] slopes D [1.   1.   1.01 1.08]  a1=2.9306e-03 (pred 2.9305e-03)  a2=1.407e-03  sym=2.2e-05
+XX     n=4 [dn=0.0005, up=0.0005  ] slopes D [1.   1.   1.01 1.08]  a1=2.9306e-03 (pred 2.9305e-03)  a2=1.449e-06  sym=1.9e-14
+XX     n=4 [phi=0.001             ] slopes D [1.13 1.76 2.67 2.96]  a1=1.7696e-06 (pred 1.7380e-06)  a2=4.475e-07  sym=2.1e-14
+
+XXbar  n=1 [closed                ] slopes D [3. 3. 3. 3.]  a1=8.9031e-09 (pred 5.3114e-14)  a2=3.481e-07  sym=5.9e-15
+XXbar  n=1 [dn=1e-05              ] slopes D [-1.06  5.14  3.08  3.  ]  a1=7.3407e-08 (pred 8.2308e-08)  a2=4.250e-06  sym=4.9e-08
+XXbar  n=1 [dn=5e-06, up=5e-06    ] slopes D [-1.08  5.16  3.08  3.  ]  a1=7.3407e-08 (pred 8.2308e-08)  a2=2.311e-07  sym=5.2e-15
+XXbar  n=1 [phi=1e-05             ] slopes D [3. 3. 3. 3.]  a1=8.8564e-09 (pred 4.4023e-11)  a2=2.681e-07  sym=3.0e-15
+XXbar  n=1 [dn=0.0001             ] slopes D [ 0.99  0.91 -1.06  5.14]  a1=8.1999e-06 (pred 8.2088e-06)  a2=4.464e-05  sym=5.4e-07
+XXbar  n=1 [dn=5e-05, up=5e-05    ] slopes D [ 0.99  0.91 -1.08  5.16]  a1=8.1999e-06 (pred 8.2088e-06)  a2=2.274e-07  sym=3.8e-15
+XXbar  n=1 [phi=0.0001            ] slopes D [3.55 3.04 3.   3.  ]  a1=4.4786e-09 (pred 4.3978e-09)  a2=2.774e-07  sym=4.7e-15
+XXbar  n=1 [dn=0.001              ] slopes D [1.   1.   0.99 0.91]  a1=7.9927e-04 (pred 7.9928e-04)  a2=4.671e-04  sym=1.0e-05
+XXbar  n=1 [dn=0.0005, up=0.0005  ] slopes D [1.   1.   0.99 0.91]  a1=7.9927e-04 (pred 7.9928e-04)  a2=2.554e-07  sym=4.7e-15
+XXbar  n=1 [phi=0.001             ] slopes D [0.83 1.16 3.57 3.04]  a1=4.3088e-07 (pred 4.3952e-07)  a2=1.332e-07  sym=4.6e-15
+
+XXbar  n=4 [closed                ] slopes D [3. 3. 3. 3.]  a1=3.5612e-08 (pred 3.7789e-14)  a2=1.376e-06  sym=2.4e-14
+XXbar  n=4 [dn=1e-05              ] slopes D [-1.06  5.14  3.08  3.  ]  a1=2.9337e-07 (pred 3.2894e-07)  a2=1.700e-05  sym=7.7e-07
+XXbar  n=4 [dn=5e-06, up=5e-06    ] slopes D [-1.08  5.16  3.08  3.  ]  a1=2.9337e-07 (pred 3.2894e-07)  a2=9.018e-07  sym=2.1e-14
+XXbar  n=4 [phi=1e-05             ] slopes D [3. 3. 3. 3.]  a1=3.5394e-08 (pred 1.7605e-10)  a2=1.054e-06  sym=1.2e-14
+XXbar  n=4 [dn=0.0001             ] slopes D [ 0.99  0.91 -1.06  5.14]  a1=3.2509e-05 (pred 3.2544e-05)  a2=1.785e-04  sym=7.9e-06
+XXbar  n=4 [dn=5e-05, up=5e-05    ] slopes D [ 0.99  0.91 -1.08  5.16]  a1=3.2509e-05 (pred 3.2544e-05)  a2=8.985e-07  sym=1.6e-14
+XXbar  n=4 [phi=0.0001            ] slopes D [3.56 3.04 3.   3.  ]  a1=1.7601e-08 (pred 1.7588e-08)  a2=1.101e-06  sym=1.9e-14
+XXbar  n=4 [dn=0.001              ] slopes D [1.   1.   0.99 0.91]  a1=2.9305e-03 (pred 2.9305e-03)  a2=1.860e-03  sym=9.6e-05
+XXbar  n=4 [dn=0.0005, up=0.0005  ] slopes D [1.   1.   0.99 0.91]  a1=2.9305e-03 (pred 2.9305e-03)  a2=9.354e-07  sym=1.7e-14
+XXbar  n=4 [phi=0.001             ] slopes D [0.84 0.98 3.65 3.04]  a1=1.7231e-06 (pred 1.7548e-06)  a2=5.246e-07  sym=1.8e-14
+
+XY4    n=1 [closed                ] slopes D [2.   2.   2.   1.99]  a1=1.0438e-11 (pred 5.4262e-14)  a2=6.050e-02  sym=6.0e-06
+XY4    n=1 [dn=1e-05              ] slopes D [1.99 2.   2.   1.99]  a1=8.2308e-08 (pred 8.2308e-08)  a2=6.048e-02  sym=6.0e-06
+XY4    n=1 [dn=5e-06, up=5e-06    ] slopes D [1.99 2.   2.   1.99]  a1=8.2308e-08 (pred 8.2308e-08)  a2=6.048e-02  sym=6.0e-06
+XY4    n=1 [phi=1e-05             ] slopes D [2.   2.   2.   1.99]  a1=4.7229e-11 (pred 4.3786e-11)  a2=6.050e-02  sym=6.0e-06
+XY4    n=1 [dn=0.0001             ] slopes D [1.56 1.8  1.92 1.97]  a1=8.2087e-06 (pred 8.2087e-06)  a2=6.032e-02  sym=5.9e-06
+XY4    n=1 [dn=5e-05, up=5e-05    ] slopes D [1.56 1.8  1.92 1.97]  a1=8.2087e-06 (pred 8.2087e-06)  a2=6.032e-02  sym=6.0e-06
+XY4    n=1 [phi=0.0001            ] slopes D [2.   2.   2.   1.99]  a1=4.3742e-09 (pred 4.3743e-09)  a2=6.049e-02  sym=6.0e-06
+XY4    n=1 [dn=0.001              ] slopes D [1.01 1.04 1.12 1.29]  a1=7.9928e-04 (pred 7.9928e-04)  a2=5.873e-02  sym=1.2e-06
+XY4    n=1 [dn=0.0005, up=0.0005  ] slopes D [1.01 1.04 1.12 1.29]  a1=7.9928e-04 (pred 7.9928e-04)  a2=5.873e-02  sym=5.8e-06
+XY4    n=1 [phi=0.001             ] slopes D [1.96 1.99 1.99 1.99]  a1=4.3723e-07 (pred 4.3723e-07)  a2=6.045e-02  sym=6.0e-06
+
+XY4    n=4 [closed                ] slopes D [2.   2.   2.   1.99]  a1=4.1930e-11 (pred 6.8025e-14)  a2=2.420e-01  sym=2.4e-05
+XY4    n=4 [dn=1e-05              ] slopes D [1.99 2.   2.   1.99]  a1=3.2894e-07 (pred 3.2894e-07)  a2=2.417e-01  sym=2.4e-05
+XY4    n=4 [dn=5e-06, up=5e-06    ] slopes D [1.99 2.   2.   1.99]  a1=3.2894e-07 (pred 3.2894e-07)  a2=2.417e-01  sym=2.4e-05
+XY4    n=4 [phi=1e-05             ] slopes D [2.   2.   2.   1.99]  a1=1.8905e-10 (pred 1.7512e-10)  a2=2.420e-01  sym=2.4e-05
+XY4    n=4 [dn=0.0001             ] slopes D [1.56 1.8  1.92 1.97]  a1=3.2544e-05 (pred 3.2544e-05)  a2=2.391e-01  sym=2.3e-05
+XY4    n=4 [dn=5e-05, up=5e-05    ] slopes D [1.56 1.8  1.92 1.97]  a1=3.2544e-05 (pred 3.2544e-05)  a2=2.391e-01  sym=2.4e-05
+XY4    n=4 [phi=0.0001            ] slopes D [2.   2.   2.   1.99]  a1=1.7494e-08 (pred 1.7494e-08)  a2=2.419e-01  sym=2.4e-05
+XY4    n=4 [dn=0.001              ] slopes D [1.01 1.04 1.12 1.29]  a1=2.9305e-03 (pred 2.9305e-03)  a2=2.153e-01  sym=4.8e-06
+XY4    n=4 [dn=0.0005, up=0.0005  ] slopes D [1.01 1.04 1.12 1.29]  a1=2.9305e-03 (pred 2.9305e-03)  a2=2.153e-01  sym=2.1e-05
+XY4    n=4 [phi=0.001             ] slopes D [1.96 1.99 1.99 1.99]  a1=1.7464e-06 (pred 1.7464e-06)  a2=2.414e-01  sym=2.4e-05

@@ -1,0 +1,11 @@
+Part 1: classical XX victim, white T_phi = 300 us + OU noise; columns: D_actual, Gaussian bound, white-only bound
+   OU rms=0.00e+00/T tc=  0.0 us  attacker idle: 1.879e-06  4.684e-02  4.684e-02   ratio act/gauss 0.000
+   OU rms=0.00e+00/T tc=  0.0 us  attacker sync: 1.960e-02  4.684e-02  4.684e-02   ratio act/gauss 0.418
+   OU rms=5.66e-04/T tc= 10.0 us  attacker idle: 1.839e-06  4.683e-02  4.684e-02   ratio act/gauss 0.000
+   OU rms=5.66e-04/T tc= 10.0 us  attacker sync: 1.959e-02  4.683e-02  4.684e-02   ratio act/gauss 0.418
+   OU rms=5.66e-04/T tc=  1.0 us  attacker idle: 1.861e-06  4.674e-02  4.684e-02   ratio act/gauss 0.000
+   OU rms=5.66e-04/T tc=  1.0 us  attacker sync: 1.956e-02  4.674e-02  4.684e-02   ratio act/gauss 0.419
+   OU rms=1.70e-03/T tc= 10.0 us  attacker idle: 1.608e-06  4.674e-02  4.684e-02   ratio act/gauss 0.000
+   OU rms=1.70e-03/T tc= 10.0 us  attacker sync: 1.956e-02  4.674e-02  4.684e-02   ratio act/gauss 0.419
+Part 2: C1 (product joint state) for the Rabi victim, K_C1 = (1/4) int (1/2 - 2 a0 a1) ds
+   K_C1(t = 100 us) = 393.5 T   (measured max K = 51; int delta_a^2/4 = 162)

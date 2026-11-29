@@ -1,0 +1,9 @@
+K = D g_phi / c^2 at T_phi,A = 25 / 100 / 400 us   (reference: matched pulses, no adaptivity: 15.4 / 40.7 / 50.7)
+(1) adaptive, Y-measure + re-prepare at t1 = 12 us: 23.1 39.2 40.4
+(1) adaptive, Y-measure + re-prepare at t1 = 40 us: 18.3 49.2 30.5
+(2) A held in |1> for 12 us, then read: 12.9 34 38.9
+(2) A held in |1> for 40 us, then read: 8.36 21.9 18
+(2) A held in |0> for 12 us, then read: 12.9 34 38.9
+(2) A held in |0> for 40 us, then read: 8.36 21.9 18
+(3) exchange, Delta = 0.0 MHz: Chernoff slope in J [1.991 1.958];  K (Chernoff) 2.3e+03 1.12e+03 351
+(3) exchange, Delta = 1.0 MHz: Chernoff slope in J [2. 2.];  K (Chernoff) 0.161 0.0226 0.00565

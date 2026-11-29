@@ -1,0 +1,48 @@
+﻿
+=== brisbane_Q2  T1 291.0 us  T2(echo) 222.0 us  1/kappa 47 ns
+P Purcell, single-mode no filter (overestimate; /(1/T1) = least suppression needed)   alpha/2pi[GHz]  g/2pi[MHz]  T1 limit[us]  /(1/T1)  /(1/T2)
+  -0.28    64.8     76.3    3.82    1.46
+  -0.31    61.9     83.6    3.48    1.33
+  -0.34    59.4     90.7    3.21    1.22
+T thermal photons   n_th  T_eff[mK]  rate[1/us]  /(1/T2)   (n_th that uses all of Gamma_phi: 1.56e-02)
+  1e-04   37.7  1.76e-05  0.004
+  1e-03   50.2  1.76e-04  0.039
+  1e-02   75.2  1.78e-03  0.394
+L leaked readout tone   loss/readout  T_rep[us]  /(1/T2)
+  0.002      10  0.044
+  0.002     250  0.002
+  0.250      10  5.550
+  0.250     250  0.222
+N neighbour state switching   ZZ[kHz]  dwell[us]  Ramsey 1/e[us]  echo 1/e[us]  echo/(1/T2)
+    0.9       1         inf         inf  0.0000
+    0.9      10     25017.6     25027.6  0.0089
+    0.9     100      2502.3      2604.4  0.0852
+    0.9    1000       502.0      1223.2  0.1815
+   54.0       1        69.5        70.5  3.1488
+   54.0      10         9.6        18.7  11.8930
+   54.0     100         7.2        96.8  2.2930
+   54.0    1000         7.1       998.5  0.2223
+
+=== kyoto_Q2  T1 344.0 us  T2(echo) 281.0 us  1/kappa 96 ns
+P Purcell, single-mode no filter (overestimate; /(1/T1) = least suppression needed)   alpha/2pi[GHz]  g/2pi[MHz]  T1 limit[us]  /(1/T1)  /(1/T2)
+  -0.28   102.4     56.9    6.04    2.47
+  -0.31    97.8     62.4    5.51    2.25
+  -0.34    93.9     67.7    5.08    2.08
+T thermal photons   n_th  T_eff[mK]  rate[1/us]  /(1/T2)   (n_th that uses all of Gamma_phi: 9.70e-04)
+  1e-04   37.6  2.17e-04  0.061
+  1e-03   50.2  2.17e-03  0.610
+  1e-02   75.1  2.17e-02  6.106
+L leaked readout tone   loss/readout  T_rep[us]  /(1/T2)
+  0.002      10  0.056
+  0.002     250  0.002
+  0.250      10  7.025
+  0.250     250  0.281
+N neighbour state switching   ZZ[kHz]  dwell[us]  Ramsey 1/e[us]  echo 1/e[us]  echo/(1/T2)
+    0.9       1         inf         inf  0.0000
+    0.9      10     25017.6     25027.6  0.0112
+    0.9     100      2502.3      2604.4  0.1079
+    0.9    1000       502.0      1223.2  0.2297
+   54.0       1        69.5        70.5  3.9857
+   54.0      10         9.6        18.7  15.0537
+   54.0     100         7.2        96.8  2.9024
+   54.0    1000         7.1       998.5  0.2814

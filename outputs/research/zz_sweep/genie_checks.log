@@ -1,0 +1,24 @@
+(1) finite-width victim pulses, T1_V = T_phi,A = 100 us: max D/bound
+       1 kHz  attacker idle          0.000
+       1 kHz  attacker synchronised  0.357
+      10 kHz  attacker idle          0.000
+      10 kHz  attacker synchronised  0.288
+(2) quasi-static attacker noise, Ramsey T_phi = 100 us (+ white T_phi 10 ms), bound with g_phi = 1/T_phi(Ramsey)
+       1 kHz  XX victim, attacker idle          0.000
+       1 kHz  XX victim, attacker synchronised  2.657
+      10 kHz  XX victim, attacker idle          0.000
+      10 kHz  XX victim, attacker synchronised  0.723
+(3) thermal excitation on V (g_dn = g_up = G1/2, and g_dn = 0.8 G1, g_up = 0.2 G1), bound with G = g_dn + g_up
+   g_dn=0.5G1 g_up=0.5G1     1 kHz  static/idle  0.365
+   g_dn=0.5G1 g_up=0.5G1     1 kHz  XX/sync      0.365
+   g_dn=0.5G1 g_up=0.5G1    10 kHz  static/idle  0.293
+   g_dn=0.5G1 g_up=0.5G1    10 kHz  XX/sync      0.293
+   g_dn=0.8G1 g_up=0.2G1     1 kHz  static/idle  0.365
+   g_dn=0.8G1 g_up=0.2G1     1 kHz  XX/sync      0.365
+   g_dn=0.8G1 g_up=0.2G1    10 kHz  static/idle  0.290
+   g_dn=0.8G1 g_up=0.2G1    10 kHz  XX/sync      0.293
+(4) two victims (both XX), one attacker: max D/bound
+   zeta 1.0/1.0 kHz attacker idle: 00v11 0.000  01v10 0.000  Bell-vs-mixture max|diff| 2.2e-16
+   zeta 1.0/1.0 kHz attacker sync: 00v11 0.388  01v10 0.000  Bell-vs-mixture max|diff| 2.2e-16
+   zeta 1.0/0.5 kHz attacker idle: 00v11 0.000  01v10 0.000  Bell-vs-mixture max|diff| 2.2e-16
+   zeta 1.0/0.5 kHz attacker sync: 00v11 0.387  01v10 0.251  Bell-vs-mixture max|diff| 2.2e-16

@@ -1,0 +1,33 @@
+ZZ 0.9 kHz (zeta 0.00565 rad/us), DD period 0.2 us, ramsey_xy, 1e5 shots/curve:
+  V0 S itself                                  KL_known -3.809e-16  KL_gof 1.227e-11  R nan  power@1e5 0.050  zeta_fit/zeta 1.000
+  V1 mean shift delta = 0.2 zeta               KL_known 5.716e-02  KL_gof 8.848e-12  R 1.548e-10  power@1e5 0.050  zeta_fit/zeta 1.400
+  V1 mean shift delta = 1.0 zeta               KL_known 1.163e+00  KL_gof 2.182e-11  R 1.877e-11  power@1e5 0.050  zeta_fit/zeta 3.000
+  V2 classical flip failure p = 2.5e-05 (theta 0.02) KL_known 1.258e-13  KL_gof 8.808e-12  R 7.004e+01  power@1e5 0.050  zeta_fit/zeta 1.000
+  V3 steerable +-theta/2, theta = 0.02         KL_known 4.103e+00  KL_gof 7.144e-01  R 1.741e-01  power@1e5 1.000  zeta_fit/zeta 89.409
+  V3 + N dephasing (T_phi,N = 193 us)          KL_known 3.666e+00  KL_gof 4.528e-01  R 1.235e-01  power@1e5 1.000  zeta_fit/zeta 17.069
+  V2 classical flip failure p = 1.6e-04 (theta 0.05) KL_known 4.028e-12  KL_gof 7.402e-12  R 1.838e+00  power@1e5 0.050  zeta_fit/zeta 1.000
+  V3 steerable +-theta/2, theta = 0.05         KL_known 4.680e+00  KL_gof 8.667e-01  R 1.852e-01  power@1e5 1.000  zeta_fit/zeta 1.633
+  V3 + N dephasing (T_phi,N = 193 us)          KL_known 4.333e+00  KL_gof 5.534e-01  R 1.277e-01  power@1e5 1.000  zeta_fit/zeta 1.633
+  V2 classical flip failure p = 6.2e-04 (theta 0.1) KL_known 3.668e-11  KL_gof 1.500e-11  R 4.090e-01  power@1e5 0.050  zeta_fit/zeta 1.000
+  V3 steerable +-theta/2, theta = 0.1          KL_known 4.340e+00  KL_gof 7.481e-01  R 1.724e-01  power@1e5 1.000  zeta_fit/zeta 23.507
+  V3 + N dephasing (T_phi,N = 193 us)          KL_known 3.987e+00  KL_gof 4.803e-01  R 1.205e-01  power@1e5 1.000  zeta_fit/zeta 23.372
+  V4 independent fluctuator +-0.5 zeta, tau 5 us KL_known 7.461e-05  KL_gof 1.084e-07  R 1.453e-03  power@1e5 0.050  zeta_fit/zeta 1.000
+  V4 independent fluctuator +-0.5 zeta, tau 100 us KL_known 1.030e-02  KL_gof 9.594e-04  R 9.319e-02  power@1e5 0.087  zeta_fit/zeta 1.039
+  V4 independent fluctuator +-0.5 zeta, tau 2000 us KL_known 4.684e-02  KL_gof 1.135e-02  R 2.424e-01  power@1e5 0.842  zeta_fit/zeta 0.994
+
+ZZ 54.0 kHz (zeta 0.33929 rad/us), DD period 0.2 us, ramsey_xy, 1e5 shots/curve:
+  V0 S itself                                  KL_known 4.762e-15  KL_gof 1.610e-13  R 3.381e+01  power@1e5 0.050  zeta_fit/zeta 1.000
+  V1 mean shift delta = 0.2 zeta               KL_known 4.896e+01  KL_gof 6.956e-05  R 1.421e-06  power@1e5 0.050  zeta_fit/zeta 1.400
+  V1 mean shift delta = 1.0 zeta               KL_known 5.159e+01  KL_gof 1.807e-03  R 3.502e-05  power@1e5 0.052  zeta_fit/zeta 3.051
+  V2 classical flip failure p = 2.5e-05 (theta 0.02) KL_known 2.231e-07  KL_gof 6.932e-13  R 3.107e-06  power@1e5 0.050  zeta_fit/zeta 1.000
+  V3 steerable +-theta/2, theta = 0.02         KL_known 3.383e+01  KL_gof 6.221e+00  R 1.839e-01  power@1e5 1.000  zeta_fit/zeta 1.289
+  V3 + N dephasing (T_phi,N = 193 us)          KL_known 3.014e+01  KL_gof 3.989e+00  R 1.324e-01  power@1e5 1.000  zeta_fit/zeta 1.568
+  V2 classical flip failure p = 1.6e-04 (theta 0.05) KL_known 7.144e-06  KL_gof 1.726e-11  R 2.416e-06  power@1e5 0.050  zeta_fit/zeta 1.000
+  V3 steerable +-theta/2, theta = 0.05         KL_known 3.729e+01  KL_gof 6.912e+00  R 1.853e-01  power@1e5 1.000  zeta_fit/zeta 1.736
+  V3 + N dephasing (T_phi,N = 193 us)          KL_known 3.425e+01  KL_gof 4.702e+00  R 1.373e-01  power@1e5 1.000  zeta_fit/zeta 2.187
+  V2 classical flip failure p = 6.2e-04 (theta 0.1) KL_known 6.487e-05  KL_gof 2.473e-10  R 3.812e-06  power@1e5 0.050  zeta_fit/zeta 1.000
+  V3 steerable +-theta/2, theta = 0.1          KL_known 3.806e+01  KL_gof 7.068e+00  R 1.857e-01  power@1e5 1.000  zeta_fit/zeta 2.473
+  V3 + N dephasing (T_phi,N = 193 us)          KL_known 3.515e+01  KL_gof 4.893e+00  R 1.392e-01  power@1e5 1.000  zeta_fit/zeta 3.047
+  V4 independent fluctuator +-0.5 zeta, tau 5 us KL_known 2.527e+01  KL_gof 1.401e-01  R 5.543e-03  power@1e5 0.421  zeta_fit/zeta 0.988
+  V4 independent fluctuator +-0.5 zeta, tau 100 us KL_known 3.374e+01  KL_gof 4.080e+00  R 1.209e-01  power@1e5 1.000  zeta_fit/zeta 2.720
+  V4 independent fluctuator +-0.5 zeta, tau 2000 us KL_known 3.895e+01  KL_gof 7.948e+00  R 2.041e-01  power@1e5 1.000  zeta_fit/zeta 2.000

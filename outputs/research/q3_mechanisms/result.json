@@ -1,0 +1,312 @@
+{
+  "brisbane_Q2": {
+    "device": {
+      "f_q_ghz": 4.61,
+      "f_r_ghz": 7.229,
+      "chi_mhz": 0.155,
+      "kappa_rad_per_us": 21.4,
+      "t1_us": 291.0,
+      "t2_us": 222.0
+    },
+    "purcell": [
+      {
+        "alpha_ghz": -0.28,
+        "g_over_2pi_mhz": 64.8303983758501,
+        "g_over_delta": 0.02475387490486831,
+        "rate_per_us": 0.013112942508045601,
+        "t1_limit_us": 76.2605341544385,
+        "ratio_to_measured_1_over_T1": 3.81586626984127,
+        "ratio_to_measured_1_over_T2": 1.4555366183930618
+      },
+      {
+        "alpha_ghz": -0.31,
+        "g_over_2pi_mhz": 61.931619549306156,
+        "g_over_delta": 0.023647048319704527,
+        "rate_per_us": 0.01196651393661703,
+        "t1_limit_us": 83.56652616599075,
+        "ratio_to_measured_1_over_T1": 3.4822555555555557,
+        "ratio_to_measured_1_over_T2": 1.3282830469644904
+      },
+      {
+        "alpha_ghz": -0.34,
+        "g_over_2pi_mhz": 59.43833321924794,
+        "g_over_delta": 0.022695048957330256,
+        "rate_per_us": 0.011022396289558206,
+        "t1_limit_us": 90.7243736960651,
+        "ratio_to_measured_1_over_T1": 3.207517320261438,
+        "ratio_to_measured_1_over_T2": 1.2234859881409608
+      }
+    ],
+    "thermal": {
+      "rows": [
+        {
+          "n_th": 0.0001,
+          "effective_temperature_mk": 37.66780368547004,
+          "rate_per_us": 1.7584418163357734e-05,
+          "ratio_to_measured_1_over_T2": 0.003903740832265417
+        },
+        {
+          "n_th": 0.001,
+          "effective_temperature_mk": 50.217017491882615,
+          "rate_per_us": 0.00017599595435227014,
+          "ratio_to_measured_1_over_T2": 0.039071101866203974
+        },
+        {
+          "n_th": 0.01,
+          "effective_temperature_mk": 75.17399780438566,
+          "rate_per_us": 0.001775124409564316,
+          "ratio_to_measured_1_over_T2": 0.39407761892327814
+        }
+      ],
+      "correlation_time_us": 0.04672897196261683,
+      "measured_gamma_phi_per_us": 0.0027862914460852605,
+      "n_th_upper_bound_from_T2": 0.015613227259238872
+    },
+    "readout_leak": {
+      "rows": [
+        {
+          "case": "heinsoo_other_pairs_max",
+          "loss_per_readout": 0.002,
+          "t_rep_us": 10.0,
+          "rate_per_us": 0.0002,
+          "ratio_to_measured_1_over_T2": 0.0444
+        },
+        {
+          "case": "heinsoo_other_pairs_max",
+          "loss_per_readout": 0.002,
+          "t_rep_us": 250.0,
+          "rate_per_us": 8e-06,
+          "ratio_to_measured_1_over_T2": 0.001776
+        },
+        {
+          "case": "heinsoo_worst_pair",
+          "loss_per_readout": 0.25,
+          "t_rep_us": 10.0,
+          "rate_per_us": 0.025,
+          "ratio_to_measured_1_over_T2": 5.550000000000001
+        },
+        {
+          "case": "heinsoo_worst_pair",
+          "loss_per_readout": 0.25,
+          "t_rep_us": 250.0,
+          "rate_per_us": 0.001,
+          "ratio_to_measured_1_over_T2": 0.222
+        }
+      ],
+      "correlation_time_us": 0.04672897196261683
+    },
+    "neighbour_state": [
+      {
+        "zz_khz": 0.9,
+        "t_switch_us": 1.0,
+        "ramsey_1_over_e_us": Infinity,
+        "echo_1_over_e_us": Infinity,
+        "echo_rate_ratio_to_measured_1_over_T2": 0.0
+      },
+      {
+        "zz_khz": 0.9,
+        "t_switch_us": 10.0,
+        "ramsey_1_over_e_us": 25017.576707998847,
+        "echo_1_over_e_us": 25027.57870752736,
+        "echo_rate_ratio_to_measured_1_over_T2": 0.008870214837571591
+      },
+      {
+        "zz_khz": 0.9,
+        "t_switch_us": 100.0,
+        "ramsey_1_over_e_us": 2502.2966402426996,
+        "echo_1_over_e_us": 2604.394115943044,
+        "echo_rate_ratio_to_measured_1_over_T2": 0.08524055504541576
+      },
+      {
+        "zz_khz": 0.9,
+        "t_switch_us": 1000.0,
+        "ramsey_1_over_e_us": 502.00715138782766,
+        "echo_1_over_e_us": 1223.1951694284194,
+        "echo_rate_ratio_to_measured_1_over_T2": 0.1814918874342328
+      },
+      {
+        "zz_khz": 54.0,
+        "t_switch_us": 1.0,
+        "ramsey_1_over_e_us": 69.4951146591416,
+        "echo_1_over_e_us": 70.5024329312063,
+        "echo_rate_ratio_to_measured_1_over_T2": 3.148827505238287
+      },
+      {
+        "zz_khz": 54.0,
+        "t_switch_us": 10.0,
+        "ramsey_1_over_e_us": 9.58892544781799,
+        "echo_1_over_e_us": 18.666479378620505,
+        "echo_rate_ratio_to_measured_1_over_T2": 11.892976468517455
+      },
+      {
+        "zz_khz": 54.0,
+        "t_switch_us": 100.0,
+        "ramsey_1_over_e_us": 7.227388149480999,
+        "echo_1_over_e_us": 96.81750279357519,
+        "echo_rate_ratio_to_measured_1_over_T2": 2.2929738280208145
+      },
+      {
+        "zz_khz": 54.0,
+        "t_switch_us": 1000.0,
+        "ramsey_1_over_e_us": 7.056976589808312,
+        "echo_1_over_e_us": 998.4804728490448,
+        "echo_rate_ratio_to_measured_1_over_T2": 0.2223378483973247
+      }
+    ]
+  },
+  "kyoto_Q2": {
+    "device": {
+      "f_q_ghz": 4.733,
+      "f_r_ghz": 7.225,
+      "chi_mhz": 0.425,
+      "kappa_rad_per_us": 10.4,
+      "t1_us": 344.0,
+      "t2_us": 281.0
+    },
+    "purcell": [
+      {
+        "alpha_ghz": -0.28,
+        "g_over_2pi_mhz": 102.39672846336448,
+        "g_over_delta": 0.041090179961221704,
+        "rate_per_us": 0.017559390048154093,
+        "t1_limit_us": 56.949586361351066,
+        "ratio_to_measured_1_over_T1": 6.040430176565008,
+        "ratio_to_measured_1_over_T2": 2.46709430176565
+      },
+      {
+        "alpha_ghz": -0.31,
+        "g_over_2pi_mhz": 97.84118467881937,
+        "g_over_delta": 0.039262112631949994,
+        "rate_per_us": 0.01603174027856884,
+        "t1_limit_us": 62.37626000820357,
+        "ratio_to_measured_1_over_T1": 5.514918655827681,
+        "ratio_to_measured_1_over_T2": 2.252459509138922
+      },
+      {
+        "alpha_ghz": -0.34,
+        "g_over_2pi_mhz": 93.92379890102399,
+        "g_over_delta": 0.03769012796991332,
+        "rate_per_us": 0.014773675762439804,
+        "t1_limit_us": 67.68796175575838,
+        "ratio_to_measured_1_over_T1": 5.082144462279293,
+        "ratio_to_measured_1_over_T2": 2.0757014446227924
+      }
+    ],
+    "thermal": {
+      "rows": [
+        {
+          "n_th": 0.0001,
+          "effective_temperature_mk": 37.64696107726117,
+          "rate_per_us": 0.00021703091673528667,
+          "ratio_to_measured_1_over_T2": 0.06098568760261555
+        },
+        {
+          "n_th": 0.001,
+          "effective_temperature_mk": 50.18923106637873,
+          "rate_per_us": 0.002170563547279585,
+          "ratio_to_measured_1_over_T2": 0.6099283567855633
+        },
+        {
+          "n_th": 0.01,
+          "effective_temperature_mk": 75.13240201088482,
+          "rate_per_us": 0.02173011606913453,
+          "ratio_to_measured_1_over_T2": 6.106162615426802
+        }
+      ],
+      "correlation_time_us": 0.09615384615384615,
+      "measured_gamma_phi_per_us": 0.002105230489116941,
+      "n_th_upper_bound_from_T2": 0.0009699042050693673
+    },
+    "readout_leak": {
+      "rows": [
+        {
+          "case": "heinsoo_other_pairs_max",
+          "loss_per_readout": 0.002,
+          "t_rep_us": 10.0,
+          "rate_per_us": 0.0002,
+          "ratio_to_measured_1_over_T2": 0.0562
+        },
+        {
+          "case": "heinsoo_other_pairs_max",
+          "loss_per_readout": 0.002,
+          "t_rep_us": 250.0,
+          "rate_per_us": 8e-06,
+          "ratio_to_measured_1_over_T2": 0.002248
+        },
+        {
+          "case": "heinsoo_worst_pair",
+          "loss_per_readout": 0.25,
+          "t_rep_us": 10.0,
+          "rate_per_us": 0.025,
+          "ratio_to_measured_1_over_T2": 7.025
+        },
+        {
+          "case": "heinsoo_worst_pair",
+          "loss_per_readout": 0.25,
+          "t_rep_us": 250.0,
+          "rate_per_us": 0.001,
+          "ratio_to_measured_1_over_T2": 0.281
+        }
+      ],
+      "correlation_time_us": 0.09615384615384615
+    },
+    "neighbour_state": [
+      {
+        "zz_khz": 0.9,
+        "t_switch_us": 1.0,
+        "ramsey_1_over_e_us": Infinity,
+        "echo_1_over_e_us": Infinity,
+        "echo_rate_ratio_to_measured_1_over_T2": 0.0
+      },
+      {
+        "zz_khz": 0.9,
+        "t_switch_us": 10.0,
+        "ramsey_1_over_e_us": 25017.576707998847,
+        "echo_1_over_e_us": 25027.57870752736,
+        "echo_rate_ratio_to_measured_1_over_T2": 0.011227614276385663
+      },
+      {
+        "zz_khz": 0.9,
+        "t_switch_us": 100.0,
+        "ramsey_1_over_e_us": 2502.2966402426996,
+        "echo_1_over_e_us": 2604.394115943044,
+        "echo_rate_ratio_to_measured_1_over_T2": 0.1078945764313596
+      },
+      {
+        "zz_khz": 0.9,
+        "t_switch_us": 1000.0,
+        "ramsey_1_over_e_us": 502.00715138782766,
+        "echo_1_over_e_us": 1223.1951694284194,
+        "echo_rate_ratio_to_measured_1_over_T2": 0.22972621787846584
+      },
+      {
+        "zz_khz": 54.0,
+        "t_switch_us": 1.0,
+        "ramsey_1_over_e_us": 69.4951146591416,
+        "echo_1_over_e_us": 70.5024329312063,
+        "echo_rate_ratio_to_measured_1_over_T2": 3.9856780584322467
+      },
+      {
+        "zz_khz": 54.0,
+        "t_switch_us": 10.0,
+        "ramsey_1_over_e_us": 9.58892544781799,
+        "echo_1_over_e_us": 18.666479378620505,
+        "echo_rate_ratio_to_measured_1_over_T2": 15.05372246690723
+      },
+      {
+        "zz_khz": 54.0,
+        "t_switch_us": 100.0,
+        "ramsey_1_over_e_us": 7.227388149480999,
+        "echo_1_over_e_us": 96.81750279357519,
+        "echo_rate_ratio_to_measured_1_over_T2": 2.9023677733056257
+      },
+      {
+        "zz_khz": 54.0,
+        "t_switch_us": 1000.0,
+        "ramsey_1_over_e_us": 7.056976589808312,
+        "echo_1_over_e_us": 998.4804728490448,
+        "echo_rate_ratio_to_measured_1_over_T2": 0.28142763693535244
+      }
+    ]
+  }
+}

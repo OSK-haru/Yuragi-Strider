@@ -1,0 +1,671 @@
+[
+  {
+    "zz_khz": 0.9,
+    "xt": 0.014,
+    "zz_device_khz": 0.8999999999828114,
+    "curves": {
+      "ramsey_xy": {
+        "delta_khz": 0.5110790556400148,
+        "gamma_x_per_us": 6.947613296320837e-05,
+        "on_fit_err": 0.0024342363566776434,
+        "points": 64,
+        "shots_per_point": 1562,
+        "rows": [
+          {
+            "pattern": "always off",
+            "t_on_us": null,
+            "t_off_us": null,
+            "power": 0.050000000265842226,
+            "zeta_ratio": 7.415661649633556e-06,
+            "decay_ratio": 0.9999992128775894,
+            "slow_check": NaN
+          },
+          {
+            "pattern": "always on",
+            "t_on_us": null,
+            "t_off_us": null,
+            "power": 0.05017351628662149,
+            "zeta_ratio": 1.1355986737394628,
+            "decay_ratio": 1.0058889351705027,
+            "slow_check": NaN
+          },
+          {
+            "pattern": "slow, exact F mixture",
+            "t_on_us": null,
+            "t_off_us": null,
+            "power": 0.06758271301977165,
+            "zeta_ratio": 0.5639196717029636,
+            "decay_ratio": 1.0379706389099126,
+            "slow_check": NaN
+          },
+          {
+            "pattern": "symmetric",
+            "t_on_us": 1.0,
+            "t_off_us": 1.0,
+            "power": 0.050000000222716195,
+            "zeta_ratio": 0.5678452272019435,
+            "decay_ratio": 1.0051519638891486,
+            "slow_check": NaN
+          },
+          {
+            "pattern": "symmetric",
+            "t_on_us": 10.0,
+            "t_off_us": 10.0,
+            "power": 0.05000019729740847,
+            "zeta_ratio": 0.5676777606143818,
+            "decay_ratio": 1.006732576487102,
+            "slow_check": NaN
+          },
+          {
+            "pattern": "symmetric",
+            "t_on_us": 100.0,
+            "t_off_us": 100.0,
+            "power": 0.0503241255223088,
+            "zeta_ratio": 0.5663623110148096,
+            "decay_ratio": 1.0173423845492897,
+            "slow_check": NaN
+          },
+          {
+            "pattern": "symmetric",
+            "t_on_us": 1000.0,
+            "t_off_us": 1000.0,
+            "power": 0.058264463839032214,
+            "zeta_ratio": 0.5637319959469724,
+            "decay_ratio": 1.0347850748713463,
+            "slow_check": NaN
+          },
+          {
+            "pattern": "symmetric",
+            "t_on_us": 10000.0,
+            "t_off_us": 10000.0,
+            "power": 0.06467969718457872,
+            "zeta_ratio": 0.5629600581333575,
+            "decay_ratio": 1.039427921343573,
+            "slow_check": 0.0011767560096129042
+          },
+          {
+            "pattern": "symmetric",
+            "t_on_us": 1000000.0,
+            "t_off_us": 1000000.0,
+            "power": 0.06573727998971035,
+            "zeta_ratio": 0.562859478068271,
+            "decay_ratio": 1.0400213625554182,
+            "slow_check": 0.0012166122996102255
+          },
+          {
+            "pattern": "shot-like",
+            "t_on_us": 5.0,
+            "t_off_us": 250.0,
+            "power": 0.05000000147025792,
+            "zeta_ratio": 0.02225902395448915,
+            "decay_ratio": 1.0003270433757194,
+            "slow_check": NaN
+          },
+          {
+            "pattern": "shot-like",
+            "t_on_us": 20.0,
+            "t_off_us": 250.0,
+            "power": 0.05000156287477121,
+            "zeta_ratio": 0.08377506201969037,
+            "decay_ratio": 1.0023227149740042,
+            "slow_check": NaN
+          }
+        ]
+      },
+      "echo_xy": {
+        "delta_khz": 0.5110790556400148,
+        "gamma_x_per_us": 3.2663193531541604e-05,
+        "on_fit_err": 0.0017984259627239292,
+        "points": 32,
+        "shots_per_point": 3125,
+        "rows": [
+          {
+            "pattern": "always off",
+            "t_on_us": null,
+            "t_off_us": null,
+            "power": 0.05,
+            "zeta_ratio": 0.7974084972351652,
+            "decay_ratio": 0.9999999987487239,
+            "slow_check": NaN
+          },
+          {
+            "pattern": "always on",
+            "t_on_us": null,
+            "t_off_us": null,
+            "power": 0.05007622708335747,
+            "zeta_ratio": -0.008319659956284113,
+            "decay_ratio": 1.0015213578170328,
+            "slow_check": NaN
+          },
+          {
+            "pattern": "slow, exact F mixture",
+            "t_on_us": null,
+            "t_off_us": null,
+            "power": 0.05001903791429188,
+            "zeta_ratio": -0.004680826027795091,
+            "decay_ratio": 1.0007605902652004,
+            "slow_check": NaN
+          },
+          {
+            "pattern": "symmetric",
+            "t_on_us": 1.0,
+            "t_off_us": 1.0,
+            "power": 0.05000000020203066,
+            "zeta_ratio": 1.0373362552693641,
+            "decay_ratio": 1.0025187410908907,
+            "slow_check": NaN
+          },
+          {
+            "pattern": "symmetric",
+            "t_on_us": 10.0,
+            "t_off_us": 10.0,
+            "power": 0.050001400719968725,
+            "zeta_ratio": 1.0341522586905807,
+            "decay_ratio": 1.003958393972463,
+            "slow_check": NaN
+          },
+          {
+            "pattern": "symmetric",
+            "t_on_us": 100.0,
+            "t_off_us": 100.0,
+            "power": 0.05057514474598413,
+            "zeta_ratio": 1.034334374920636,
+            "decay_ratio": 1.0084335062616787,
+            "slow_check": NaN
+          },
+          {
+            "pattern": "symmetric",
+            "t_on_us": 1000.0,
+            "t_off_us": 1000.0,
+            "power": 0.05033247147612378,
+            "zeta_ratio": 1.034550855115404,
+            "decay_ratio": 1.0047983586413634,
+            "slow_check": NaN
+          },
+          {
+            "pattern": "symmetric",
+            "t_on_us": 10000.0,
+            "t_off_us": 10000.0,
+            "power": 0.05000612535024465,
+            "zeta_ratio": 0.6320455578270051,
+            "decay_ratio": 1.0026367325076666,
+            "slow_check": 0.0009498928419379811
+          },
+          {
+            "pattern": "symmetric",
+            "t_on_us": 1000000.0,
+            "t_off_us": 1000000.0,
+            "power": 0.05000000018302929,
+            "zeta_ratio": 1.0327545544257364,
+            "decay_ratio": 1.002336005241578,
+            "slow_check": 0.0008996101656580731
+          },
+          {
+            "pattern": "shot-like",
+            "t_on_us": 5.0,
+            "t_off_us": 250.0,
+            "power": 0.050000007764589786,
+            "zeta_ratio": 1.0548682744999212,
+            "decay_ratio": 1.0002141830479876,
+            "slow_check": NaN
+          },
+          {
+            "pattern": "shot-like",
+            "t_on_us": 20.0,
+            "t_off_us": 250.0,
+            "power": 0.05000683683166021,
+            "zeta_ratio": 1.0424703578370942,
+            "decay_ratio": 1.0015171540741439,
+            "slow_check": NaN
+          }
+        ]
+      }
+    }
+  },
+  {
+    "zz_khz": 0.9,
+    "xt": 0.045,
+    "zz_device_khz": 0.8999999999828114,
+    "curves": {
+      "ramsey_xy": {
+        "delta_khz": 1.0284029767868088,
+        "gamma_x_per_us": 0.0007234991818610315,
+        "on_fit_err": 0.025648928748322218,
+        "points": 64,
+        "shots_per_point": 1562,
+        "rows": [
+          {
+            "pattern": "always off",
+            "t_on_us": null,
+            "t_off_us": null,
+            "power": 0.050000000265842226,
+            "zeta_ratio": 7.415661649633556e-06,
+            "decay_ratio": 0.9999992128775894,
+            "slow_check": NaN
+          },
+          {
+            "pattern": "always on",
+            "t_on_us": null,
+            "t_off_us": null,
+            "power": 0.06632628256334057,
+            "zeta_ratio": 2.283819634147121,
+            "decay_ratio": 1.0568598228481598,
+            "slow_check": NaN
+          },
+          {
+            "pattern": "slow, exact F mixture",
+            "t_on_us": null,
+            "t_off_us": null,
+            "power": 0.5232157005043786,
+            "zeta_ratio": 1.0773281734025566,
+            "decay_ratio": 1.1603306899788275,
+            "slow_check": NaN
+          },
+          {
+            "pattern": "symmetric",
+            "t_on_us": 1.0,
+            "t_off_us": 1.0,
+            "power": 0.05000000032059543,
+            "zeta_ratio": 1.142270718429475,
+            "decay_ratio": 1.0524914024485288,
+            "slow_check": NaN
+          },
+          {
+            "pattern": "symmetric",
+            "t_on_us": 10.0,
+            "t_off_us": 10.0,
+            "power": 0.05000287007325488,
+            "zeta_ratio": 1.1386829473032678,
+            "decay_ratio": 1.0588000912899818,
+            "slow_check": NaN
+          },
+          {
+            "pattern": "symmetric",
+            "t_on_us": 100.0,
+            "t_off_us": 100.0,
+            "power": 0.054508414103589066,
+            "zeta_ratio": 1.1127423681343294,
+            "decay_ratio": 1.1005018720419915,
+            "slow_check": NaN
+          },
+          {
+            "pattern": "symmetric",
+            "t_on_us": 1000.0,
+            "t_off_us": 1000.0,
+            "power": 0.2038116159917729,
+            "zeta_ratio": 1.0647422077643427,
+            "decay_ratio": 1.1649936165941293,
+            "slow_check": NaN
+          },
+          {
+            "pattern": "symmetric",
+            "t_on_us": 10000.0,
+            "t_off_us": 10000.0,
+            "power": 0.35903367708371375,
+            "zeta_ratio": 1.0508522730645404,
+            "decay_ratio": 1.1810609994289474,
+            "slow_check": 0.012626228097367045
+          },
+          {
+            "pattern": "symmetric",
+            "t_on_us": 1000000.0,
+            "t_off_us": 1000000.0,
+            "power": 0.385100097174546,
+            "zeta_ratio": 1.0490403930129792,
+            "decay_ratio": 1.1830789874256926,
+            "slow_check": 0.012822472012186687
+          },
+          {
+            "pattern": "shot-like",
+            "t_on_us": 5.0,
+            "t_off_us": 250.0,
+            "power": 0.050000017295913565,
+            "zeta_ratio": 0.04447241269650549,
+            "decay_ratio": 1.0025561541964918,
+            "slow_check": NaN
+          },
+          {
+            "pattern": "shot-like",
+            "t_on_us": 20.0,
+            "t_off_us": 250.0,
+            "power": 0.05002307667405274,
+            "zeta_ratio": 0.16427219254742165,
+            "decay_ratio": 1.0138099730997985,
+            "slow_check": NaN
+          }
+        ]
+      },
+      "echo_xy": {
+        "delta_khz": 1.0284029767868088,
+        "gamma_x_per_us": 0.00031309866650713317,
+        "on_fit_err": 0.01713710593990303,
+        "points": 32,
+        "shots_per_point": 3125,
+        "rows": [
+          {
+            "pattern": "always off",
+            "t_on_us": null,
+            "t_off_us": null,
+            "power": 0.05,
+            "zeta_ratio": 0.7974084972351652,
+            "decay_ratio": 0.9999999987487239,
+            "slow_check": NaN
+          },
+          {
+            "pattern": "always on",
+            "t_on_us": null,
+            "t_off_us": null,
+            "power": 0.05631913556942886,
+            "zeta_ratio": 1.0422522235784895,
+            "decay_ratio": 1.013539683331538,
+            "slow_check": NaN
+          },
+          {
+            "pattern": "slow, exact F mixture",
+            "t_on_us": null,
+            "t_off_us": null,
+            "power": 0.05152871456475808,
+            "zeta_ratio": 1.0418136982223285,
+            "decay_ratio": 1.0067631572200952,
+            "slow_check": NaN
+          },
+          {
+            "pattern": "symmetric",
+            "t_on_us": 1.0,
+            "t_off_us": 1.0,
+            "power": 0.05000000238632484,
+            "zeta_ratio": 1.0448161306325066,
+            "decay_ratio": 1.0231333562655252,
+            "slow_check": NaN
+          },
+          {
+            "pattern": "symmetric",
+            "t_on_us": 10.0,
+            "t_off_us": 10.0,
+            "power": 0.05002177331902352,
+            "zeta_ratio": 1.0562635794825102,
+            "decay_ratio": 1.0289342063867726,
+            "slow_check": NaN
+          },
+          {
+            "pattern": "symmetric",
+            "t_on_us": 100.0,
+            "t_off_us": 100.0,
+            "power": 0.05852997213793455,
+            "zeta_ratio": 1.0468680058698565,
+            "decay_ratio": 1.046207180632386,
+            "slow_check": NaN
+          },
+          {
+            "pattern": "symmetric",
+            "t_on_us": 1000.0,
+            "t_off_us": 1000.0,
+            "power": 0.05411689802449734,
+            "zeta_ratio": 1.035590249468367,
+            "decay_ratio": 1.0313817623506267,
+            "slow_check": NaN
+          },
+          {
+            "pattern": "symmetric",
+            "t_on_us": 10000.0,
+            "t_off_us": 10000.0,
+            "power": 0.05005471729065441,
+            "zeta_ratio": 1.0448568442332635,
+            "decay_ratio": 1.0232054483186526,
+            "slow_check": 0.00872519816264692
+          },
+          {
+            "pattern": "symmetric",
+            "t_on_us": 1000000.0,
+            "t_off_us": 1000000.0,
+            "power": 0.05000166920666857,
+            "zeta_ratio": 1.0247440717358114,
+            "decay_ratio": 1.0220764232990813,
+            "slow_check": 0.008570133391395547
+          },
+          {
+            "pattern": "shot-like",
+            "t_on_us": 5.0,
+            "t_off_us": 250.0,
+            "power": 0.05000012430636111,
+            "zeta_ratio": 1.0303643663373352,
+            "decay_ratio": 1.0013713361931678,
+            "slow_check": NaN
+          },
+          {
+            "pattern": "shot-like",
+            "t_on_us": 20.0,
+            "t_off_us": 250.0,
+            "power": 0.050105216574363357,
+            "zeta_ratio": 1.0345627009595135,
+            "decay_ratio": 1.0079683193148419,
+            "slow_check": NaN
+          }
+        ]
+      }
+    }
+  },
+  {
+    "zz_khz": 54.0,
+    "xt": 0.0,
+    "zz_device_khz": 54.00000000003622,
+    "curves": {
+      "ramsey_xy": {
+        "delta_khz": 27.06176169334136,
+        "gamma_x_per_us": 0.00033910090713338333,
+        "on_fit_err": 0.012569631014555558,
+        "points": 562,
+        "shots_per_point": 177,
+        "rows": [
+          {
+            "pattern": "always off",
+            "t_on_us": null,
+            "t_off_us": null,
+            "power": 0.05000000426683485,
+            "zeta_ratio": -7.891754637877319e-07,
+            "decay_ratio": 1.0000108028576407,
+            "slow_check": NaN
+          },
+          {
+            "pattern": "always on",
+            "t_on_us": null,
+            "t_off_us": null,
+            "power": 0.0510910128433131,
+            "zeta_ratio": 1.0023059608692644,
+            "decay_ratio": 1.0282296746846922,
+            "slow_check": NaN
+          },
+          {
+            "pattern": "slow, exact F mixture",
+            "t_on_us": null,
+            "t_off_us": null,
+            "power": 1.0,
+            "zeta_ratio": 1.0007101178486733,
+            "decay_ratio": 3.184728130134233,
+            "slow_check": NaN
+          },
+          {
+            "pattern": "symmetric",
+            "t_on_us": 1.0,
+            "t_off_us": 1.0,
+            "power": 0.0501412886305002,
+            "zeta_ratio": 0.5010883162132181,
+            "decay_ratio": 1.5389325291665206,
+            "slow_check": NaN
+          },
+          {
+            "pattern": "symmetric",
+            "t_on_us": 10.0,
+            "t_off_us": 10.0,
+            "power": 0.12611000424735053,
+            "zeta_ratio": 0.6390067551400468,
+            "decay_ratio": 5.73146960376869,
+            "slow_check": NaN
+          },
+          {
+            "pattern": "symmetric",
+            "t_on_us": 100.0,
+            "t_off_us": 100.0,
+            "power": 1.0,
+            "zeta_ratio": 0.9292865280264102,
+            "decay_ratio": 8.26977693827041,
+            "slow_check": NaN
+          },
+          {
+            "pattern": "symmetric",
+            "t_on_us": 1000.0,
+            "t_off_us": 1000.0,
+            "power": 1.0,
+            "zeta_ratio": 0.9982655974103533,
+            "decay_ratio": 3.7705584892743995,
+            "slow_check": NaN
+          },
+          {
+            "pattern": "symmetric",
+            "t_on_us": 10000.0,
+            "t_off_us": 10000.0,
+            "power": 1.0,
+            "zeta_ratio": 1.0004005759545562,
+            "decay_ratio": 3.3370399825611865,
+            "slow_check": 0.012089273947620518
+          },
+          {
+            "pattern": "symmetric",
+            "t_on_us": 1000000.0,
+            "t_off_us": 1000000.0,
+            "power": 1.0,
+            "zeta_ratio": 1.0006032100844264,
+            "decay_ratio": 3.288026085592179,
+            "slow_check": 0.006318423769424522
+          },
+          {
+            "pattern": "shot-like",
+            "t_on_us": 5.0,
+            "t_off_us": 250.0,
+            "power": 0.05055179870036728,
+            "zeta_ratio": 0.012110494608320735,
+            "decay_ratio": 1.2338706433577133,
+            "slow_check": NaN
+          },
+          {
+            "pattern": "shot-like",
+            "t_on_us": 20.0,
+            "t_off_us": 250.0,
+            "power": 0.11893225060120462,
+            "zeta_ratio": 0.009222924556384262,
+            "decay_ratio": 1.6485369752950099,
+            "slow_check": NaN
+          }
+        ]
+      },
+      "echo_xy": {
+        "delta_khz": 27.06176169334136,
+        "gamma_x_per_us": 0.00014983217137170033,
+        "on_fit_err": 0.02012377249951141,
+        "points": 572,
+        "shots_per_point": 174,
+        "rows": [
+          {
+            "pattern": "always off",
+            "t_on_us": null,
+            "t_off_us": null,
+            "power": 0.050000000000005596,
+            "zeta_ratio": 1.0619251245713729e-06,
+            "decay_ratio": 0.9999999937849896,
+            "slow_check": NaN
+          },
+          {
+            "pattern": "always on",
+            "t_on_us": null,
+            "t_off_us": null,
+            "power": 0.05030574404842645,
+            "zeta_ratio": 0.9864373553554269,
+            "decay_ratio": 1.0068926619715197,
+            "slow_check": NaN
+          },
+          {
+            "pattern": "slow, exact F mixture",
+            "t_on_us": null,
+            "t_off_us": null,
+            "power": 0.05007347735440607,
+            "zeta_ratio": 0.49819278115924276,
+            "decay_ratio": 1.0035409892895706,
+            "slow_check": NaN
+          },
+          {
+            "pattern": "symmetric",
+            "t_on_us": 1.0,
+            "t_off_us": 1.0,
+            "power": 0.050601106971490444,
+            "zeta_ratio": 1.042439924118214e-05,
+            "decay_ratio": 1.518018395602142,
+            "slow_check": NaN
+          },
+          {
+            "pattern": "symmetric",
+            "t_on_us": 10.0,
+            "t_off_us": 10.0,
+            "power": 0.6290922535034458,
+            "zeta_ratio": 1.669596318697952e-05,
+            "decay_ratio": 4.157211463184753,
+            "slow_check": NaN
+          },
+          {
+            "pattern": "symmetric",
+            "t_on_us": 100.0,
+            "t_off_us": 100.0,
+            "power": 0.2873000828534722,
+            "zeta_ratio": 1.8161143509879793e-05,
+            "decay_ratio": 2.3184866055622,
+            "slow_check": NaN
+          },
+          {
+            "pattern": "symmetric",
+            "t_on_us": 1000.0,
+            "t_off_us": 1000.0,
+            "power": 0.05272757390286726,
+            "zeta_ratio": -8.499627618446967e-05,
+            "decay_ratio": 1.1517664017060152,
+            "slow_check": NaN
+          },
+          {
+            "pattern": "symmetric",
+            "t_on_us": 10000.0,
+            "t_off_us": 10000.0,
+            "power": 0.05003020209417579,
+            "zeta_ratio": -5.28868810995121e-07,
+            "decay_ratio": 1.0248137910632846,
+            "slow_check": 0.011686944908804045
+          },
+          {
+            "pattern": "symmetric",
+            "t_on_us": 1000000.0,
+            "t_off_us": 1000000.0,
+            "power": 0.05000002269257663,
+            "zeta_ratio": -5.788256318097728e-07,
+            "decay_ratio": 1.0107841487797014,
+            "slow_check": 0.010061893107790766
+          },
+          {
+            "pattern": "shot-like",
+            "t_on_us": 5.0,
+            "t_off_us": 250.0,
+            "power": 0.05295542921577015,
+            "zeta_ratio": 7.491856629592657e-06,
+            "decay_ratio": 1.21806372700481,
+            "slow_check": NaN
+          },
+          {
+            "pattern": "shot-like",
+            "t_on_us": 20.0,
+            "t_off_us": 250.0,
+            "power": 0.07659575200076538,
+            "zeta_ratio": -1.5989606732319363e-06,
+            "decay_ratio": 1.5760354067545241,
+            "slow_check": NaN
+          }
+        ]
+      }
+    }
+  }
+]

@@ -1,0 +1,11 @@
+victim: rabi   W_mean/4 = int delta_a^2 / 4 = 161.9 T  (classical genie bound needs W/4 >= K)
+   pulse-offset scan (D): {0.0: '1.665e-06', 5.0: '4.002e-04', 10.0: '1.208e-03', 15.0: '1.606e-03', 20.0: '1.206e-03', 25.0: '4.065e-04'}
+   A|+> idle            slope [2. 2.]   K = D g_phi/zeta^2 at T_phi = 400,100,25 us: 0.0129 0.0422 0.129
+   A|+> + pi (matched)  slope [1.998 1.993]   K = D g_phi/zeta^2 at T_phi = 400,100,25 us: 50.7 40.7 15.4
+   Bell(A,R) idle       slope [2. 2.]   K = D g_phi/zeta^2 at T_phi = 400,100,25 us: 0.0129 0.0422 0.129
+   Bell(A,R) + pi       slope [1.998 1.993]   K = D g_phi/zeta^2 at T_phi = 400,100,25 us: 50.7 40.7 15.4
+victim: classical XX   W_mean/4 = int delta_a^2 / 4 = 270.2 T  (classical genie bound needs W/4 >= K)
+   A|+> idle            slope [2. 2.]   K = D g_phi/zeta^2 at T_phi = 400,100,25 us: 0.0189 0.0617 0.189
+   A|+> + pi (matched)  slope [1.996 1.985]   K = D g_phi/zeta^2 at T_phi = 400,100,25 us: 100 86.1 35.8
+   Bell(A,R) idle       slope [2. 2.]   K = D g_phi/zeta^2 at T_phi = 400,100,25 us: 0.0189 0.0617 0.189
+   Bell(A,R) + pi       slope [1.996 1.985]   K = D g_phi/zeta^2 at T_phi = 400,100,25 us: 100 86.1 35.8

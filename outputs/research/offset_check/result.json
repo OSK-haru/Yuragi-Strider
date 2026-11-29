@@ -1,0 +1,1010 @@
+[
+ {
+  "zz_khz": 0.9,
+  "crosstalk": 0.0,
+  "tau_us": 0.2,
+  "data_start": "start 0",
+  "ramsey": {
+   "power": 0.05000021262576866,
+   "zeta_ratio": 1.002447427198389
+  },
+  "ramsey_xy": {
+   "power": 0.05000014397570594,
+   "zeta_ratio": 1.0021590132801774
+  }
+ },
+ {
+  "zz_khz": 0.9,
+  "crosstalk": 0.0,
+  "tau_us": 0.2,
+  "data_start": "start 1",
+  "ramsey": {
+   "power": 0.05000019799309304,
+   "zeta_ratio": 1.002372098532844
+  },
+  "ramsey_xy": {
+   "power": 0.05000015748089609,
+   "zeta_ratio": 1.0020525422557438
+  }
+ },
+ {
+  "zz_khz": 0.9,
+  "crosstalk": 0.0,
+  "tau_us": 0.2,
+  "data_start": "start 2",
+  "ramsey": {
+   "power": 0.05000018382598182,
+   "zeta_ratio": 1.0022964449477556
+  },
+  "ramsey_xy": {
+   "power": 0.05000017398464631,
+   "zeta_ratio": 1.001946163807674
+  }
+ },
+ {
+  "zz_khz": 0.9,
+  "crosstalk": 0.0,
+  "tau_us": 0.2,
+  "data_start": "start 3",
+  "ramsey": {
+   "power": 0.050000170309510907,
+   "zeta_ratio": 1.0022212676160929
+  },
+  "ramsey_xy": {
+   "power": 0.05000019361844264,
+   "zeta_ratio": 1.0018401195153555
+  }
+ },
+ {
+  "zz_khz": 0.9,
+  "crosstalk": 0.0,
+  "tau_us": 0.2,
+  "data_start": "start 4",
+  "ramsey": {
+   "power": 0.05000015746184667,
+   "zeta_ratio": 1.0021460892088236
+  },
+  "ramsey_xy": {
+   "power": 0.050000184324780386,
+   "zeta_ratio": 1.0047196668967628
+  }
+ },
+ {
+  "zz_khz": 0.9,
+  "crosstalk": 0.0,
+  "tau_us": 0.2,
+  "data_start": "uniform",
+  "ramsey": {
+   "power": 0.050000183883506466,
+   "zeta_ratio": 1.0022969535105928
+  },
+  "ramsey_xy": {
+   "power": 0.0500001739999691,
+   "zeta_ratio": 1.0019462089208369
+  }
+ },
+ {
+  "zz_khz": 0.9,
+  "crosstalk": 0.0,
+  "tau_us": 1.0,
+  "data_start": "start 0",
+  "ramsey": {
+   "power": 0.05000016418255764,
+   "zeta_ratio": 1.0011822956692973
+  },
+  "ramsey_xy": {
+   "power": 0.05000010692369943,
+   "zeta_ratio": 1.001356599050264
+  }
+ },
+ {
+  "zz_khz": 0.9,
+  "crosstalk": 0.0,
+  "tau_us": 1.0,
+  "data_start": "start 5",
+  "ramsey": {
+   "power": 0.050000109847720894,
+   "zeta_ratio": 1.0008144396118617
+  },
+  "ramsey_xy": {
+   "power": 0.05000004050492412,
+   "zeta_ratio": 1.0008415451983272
+  }
+ },
+ {
+  "zz_khz": 0.9,
+  "crosstalk": 0.0,
+  "tau_us": 1.0,
+  "data_start": "start 10",
+  "ramsey": {
+   "power": 0.050000067511415024,
+   "zeta_ratio": 1.0004465054903184
+  },
+  "ramsey_xy": {
+   "power": 0.05000004144407932,
+   "zeta_ratio": 1.0003298528629223
+  }
+ },
+ {
+  "zz_khz": 0.9,
+  "crosstalk": 0.0,
+  "tau_us": 1.0,
+  "data_start": "start 15",
+  "ramsey": {
+   "power": 0.050000036586345636,
+   "zeta_ratio": 1.0000777811511579
+  },
+  "ramsey_xy": {
+   "power": 0.0500000507559914,
+   "zeta_ratio": 1.0010094649339638
+  }
+ },
+ {
+  "zz_khz": 0.9,
+  "crosstalk": 0.0,
+  "tau_us": 1.0,
+  "data_start": "start 20",
+  "ramsey": {
+   "power": 0.050000017980357754,
+   "zeta_ratio": 0.9997087103220903
+  },
+  "ramsey_xy": {
+   "power": 0.050000103936552256,
+   "zeta_ratio": 1.0020124476514654
+  }
+ },
+ {
+  "zz_khz": 0.9,
+  "crosstalk": 0.0,
+  "tau_us": 1.0,
+  "data_start": "uniform",
+  "ramsey": {
+   "power": 0.05000005368825462,
+   "zeta_ratio": 1.0003003362646217
+  },
+  "ramsey_xy": {
+   "power": 0.0500000344160904,
+   "zeta_ratio": 1.0007407961384265
+  }
+ },
+ {
+  "zz_khz": 0.9,
+  "crosstalk": 0.014,
+  "tau_us": 0.2,
+  "data_start": "start 0",
+  "ramsey": {
+   "power": 0.0501277163284892,
+   "zeta_ratio": 1.1428016430856225
+  },
+  "ramsey_xy": {
+   "power": 0.050173448078309715,
+   "zeta_ratio": 1.135811792074209
+  }
+ },
+ {
+  "zz_khz": 0.9,
+  "crosstalk": 0.014,
+  "tau_us": 0.2,
+  "data_start": "start 1",
+  "ramsey": {
+   "power": 0.05012733723975747,
+   "zeta_ratio": 1.1427228173488315
+  },
+  "ramsey_xy": {
+   "power": 0.05017348107143804,
+   "zeta_ratio": 1.1357026336620042
+  }
+ },
+ {
+  "zz_khz": 0.9,
+  "crosstalk": 0.014,
+  "tau_us": 0.2,
+  "data_start": "start 2",
+  "ramsey": {
+   "power": 0.05012695487589058,
+   "zeta_ratio": 1.142645437600343
+  },
+  "ramsey_xy": {
+   "power": 0.0501735138788463,
+   "zeta_ratio": 1.135596121135359
+  }
+ },
+ {
+  "zz_khz": 0.9,
+  "crosstalk": 0.014,
+  "tau_us": 0.2,
+  "data_start": "start 3",
+  "ramsey": {
+   "power": 0.050126575327967736,
+   "zeta_ratio": 1.1425690182292731
+  },
+  "ramsey_xy": {
+   "power": 0.050173555715623305,
+   "zeta_ratio": 1.135488897211327
+  }
+ },
+ {
+  "zz_khz": 0.9,
+  "crosstalk": 0.014,
+  "tau_us": 0.2,
+  "data_start": "start 4",
+  "ramsey": {
+   "power": 0.05012620134400226,
+   "zeta_ratio": 1.1424934094827697
+  },
+  "ramsey_xy": {
+   "power": 0.05017361049452875,
+   "zeta_ratio": 1.1353817916816782
+  }
+ },
+ {
+  "zz_khz": 0.9,
+  "crosstalk": 0.014,
+  "tau_us": 0.2,
+  "data_start": "uniform",
+  "ramsey": {
+   "power": 0.05012695603992734,
+   "zeta_ratio": 1.1426460003128238
+  },
+  "ramsey_xy": {
+   "power": 0.050173518607961945,
+   "zeta_ratio": 1.135595426204213
+  }
+ },
+ {
+  "zz_khz": 0.9,
+  "crosstalk": 0.014,
+  "tau_us": 1.0,
+  "data_start": "start 0",
+  "ramsey": {
+   "power": 0.05000063341651865,
+   "zeta_ratio": 1.0283307050096264
+  },
+  "ramsey_xy": {
+   "power": 0.050000462428627275,
+   "zeta_ratio": 1.0281516685242456
+  }
+ },
+ {
+  "zz_khz": 0.9,
+  "crosstalk": 0.014,
+  "tau_us": 1.0,
+  "data_start": "start 5",
+  "ramsey": {
+   "power": 0.05000051568360864,
+   "zeta_ratio": 1.0279549132626014
+  },
+  "ramsey_xy": {
+   "power": 0.05000040147525962,
+   "zeta_ratio": 1.0276346917253973
+  }
+ },
+ {
+  "zz_khz": 0.9,
+  "crosstalk": 0.014,
+  "tau_us": 1.0,
+  "data_start": "start 10",
+  "ramsey": {
+   "power": 0.05000041104111611,
+   "zeta_ratio": 1.027587148512117
+  },
+  "ramsey_xy": {
+   "power": 0.0500004079591909,
+   "zeta_ratio": 1.0271235318194831
+  }
+ },
+ {
+  "zz_khz": 0.9,
+  "crosstalk": 0.014,
+  "tau_us": 1.0,
+  "data_start": "start 15",
+  "ramsey": {
+   "power": 0.05000031705672013,
+   "zeta_ratio": 1.0272167858349968
+  },
+  "ramsey_xy": {
+   "power": 0.050000480268240804,
+   "zeta_ratio": 1.026609215530759
+  }
+ },
+ {
+  "zz_khz": 0.9,
+  "crosstalk": 0.014,
+  "tau_us": 1.0,
+  "data_start": "start 20",
+  "ramsey": {
+   "power": 0.050000235762694537,
+   "zeta_ratio": 1.026848011483189
+  },
+  "ramsey_xy": {
+   "power": 0.05000062016956892,
+   "zeta_ratio": 1.026095439117646
+  }
+ },
+ {
+  "zz_khz": 0.9,
+  "crosstalk": 0.014,
+  "tau_us": 1.0,
+  "data_start": "uniform",
+  "ramsey": {
+   "power": 0.050000371613889205,
+   "zeta_ratio": 1.0274384010841946
+  },
+  "ramsey_xy": {
+   "power": 0.05000042852581364,
+   "zeta_ratio": 1.0269177878519917
+  }
+ },
+ {
+  "zz_khz": 0.9,
+  "crosstalk": 0.045,
+  "tau_us": 0.2,
+  "data_start": "start 0",
+  "ramsey": {
+   "power": 0.07923620719007993,
+   "zeta_ratio": 2.2690525622655127
+  },
+  "ramsey_xy": {
+   "power": 0.06632600141119044,
+   "zeta_ratio": 2.284056844793068
+  }
+ },
+ {
+  "zz_khz": 0.9,
+  "crosstalk": 0.045,
+  "tau_us": 0.2,
+  "data_start": "start 1",
+  "ramsey": {
+   "power": 0.07923534154337465,
+   "zeta_ratio": 2.2689627203461185
+  },
+  "ramsey_xy": {
+   "power": 0.06632621033572637,
+   "zeta_ratio": 2.2839399967828933
+  }
+ },
+ {
+  "zz_khz": 0.9,
+  "crosstalk": 0.045,
+  "tau_us": 0.2,
+  "data_start": "start 2",
+  "ramsey": {
+   "power": 0.07923386167948254,
+   "zeta_ratio": 2.268826181631097
+  },
+  "ramsey_xy": {
+   "power": 0.06632615993476904,
+   "zeta_ratio": 2.2838328298207173
+  }
+ },
+ {
+  "zz_khz": 0.9,
+  "crosstalk": 0.045,
+  "tau_us": 0.2,
+  "data_start": "start 3",
+  "ramsey": {
+   "power": 0.07923326240936517,
+   "zeta_ratio": 2.268744962610292
+  },
+  "ramsey_xy": {
+   "power": 0.06632623408046515,
+   "zeta_ratio": 2.2837202530178837
+  }
+ },
+ {
+  "zz_khz": 0.9,
+  "crosstalk": 0.045,
+  "tau_us": 0.2,
+  "data_start": "start 4",
+  "ramsey": {
+   "power": 0.07923349640542059,
+   "zeta_ratio": 2.2686392713429813
+  },
+  "ramsey_xy": {
+   "power": 0.06632672908233853,
+   "zeta_ratio": 2.283610135594273
+  }
+ },
+ {
+  "zz_khz": 0.9,
+  "crosstalk": 0.045,
+  "tau_us": 0.2,
+  "data_start": "uniform",
+  "ramsey": {
+   "power": 0.07923420075390272,
+   "zeta_ratio": 2.268826181631097
+  },
+  "ramsey_xy": {
+   "power": 0.06632624437972806,
+   "zeta_ratio": 2.2838315807399674
+  }
+ },
+ {
+  "zz_khz": 0.9,
+  "crosstalk": 0.045,
+  "tau_us": 1.0,
+  "data_start": "start 0",
+  "ramsey": {
+   "power": 0.05002541286555758,
+   "zeta_ratio": 1.2600050164140824
+  },
+  "ramsey_xy": {
+   "power": 0.050027396806798824,
+   "zeta_ratio": 1.2581959963716038
+  }
+ },
+ {
+  "zz_khz": 0.9,
+  "crosstalk": 0.045,
+  "tau_us": 1.0,
+  "data_start": "start 5",
+  "ramsey": {
+   "power": 0.05002466522254774,
+   "zeta_ratio": 1.2596131264261088
+  },
+  "ramsey_xy": {
+   "power": 0.050027411841053165,
+   "zeta_ratio": 1.25767923294541
+  }
+ },
+ {
+  "zz_khz": 0.9,
+  "crosstalk": 0.045,
+  "tau_us": 1.0,
+  "data_start": "start 10",
+  "ramsey": {
+   "power": 0.05002393863582743,
+   "zeta_ratio": 1.259224035895268
+  },
+  "ramsey_xy": {
+   "power": 0.05002749793509447,
+   "zeta_ratio": 1.257168153343487
+  }
+ },
+ {
+  "zz_khz": 0.9,
+  "crosstalk": 0.045,
+  "tau_us": 1.0,
+  "data_start": "start 15",
+  "ramsey": {
+   "power": 0.050023199609930534,
+   "zeta_ratio": 1.2588289618814104
+  },
+  "ramsey_xy": {
+   "power": 0.050027637905478504,
+   "zeta_ratio": 1.2566487340322208
+  }
+ },
+ {
+  "zz_khz": 0.9,
+  "crosstalk": 0.045,
+  "tau_us": 1.0,
+  "data_start": "start 20",
+  "ramsey": {
+   "power": 0.05002248274174793,
+   "zeta_ratio": 1.2584364420904934
+  },
+  "ramsey_xy": {
+   "power": 0.05002784644942614,
+   "zeta_ratio": 1.2561317162603458
+  }
+ },
+ {
+  "zz_khz": 0.9,
+  "crosstalk": 0.045,
+  "tau_us": 1.0,
+  "data_start": "uniform",
+  "ramsey": {
+   "power": 0.05002364097061633,
+   "zeta_ratio": 1.2590651043775163
+  },
+  "ramsey_xy": {
+   "power": 0.050027542335996475,
+   "zeta_ratio": 1.2569588757916401
+  }
+ },
+ {
+  "zz_khz": 54.0,
+  "crosstalk": 0.0,
+  "tau_us": 0.2,
+  "data_start": "start 0",
+  "ramsey": {
+   "power": 0.05630491272232072,
+   "zeta_ratio": 1.0029182674722406
+  },
+  "ramsey_xy": {
+   "power": 0.05433835694352093,
+   "zeta_ratio": 1.0029180601723149
+  }
+ },
+ {
+  "zz_khz": 54.0,
+  "crosstalk": 0.0,
+  "tau_us": 0.2,
+  "data_start": "start 1",
+  "ramsey": {
+   "power": 0.05300024654554755,
+   "zeta_ratio": 1.0026110230727534
+  },
+  "ramsey_xy": {
+   "power": 0.05209876704450684,
+   "zeta_ratio": 1.0026097630665445
+  }
+ },
+ {
+  "zz_khz": 54.0,
+  "crosstalk": 0.0,
+  "tau_us": 0.2,
+  "data_start": "start 2",
+  "ramsey": {
+   "power": 0.0517949792059664,
+   "zeta_ratio": 1.0023065341034232
+  },
+  "ramsey_xy": {
+   "power": 0.05122521847036919,
+   "zeta_ratio": 1.0023055993741086
+  }
+ },
+ {
+  "zz_khz": 54.0,
+  "crosstalk": 0.0,
+  "tau_us": 0.2,
+  "data_start": "start 3",
+  "ramsey": {
+   "power": 0.05304521442599696,
+   "zeta_ratio": 1.002000842715469
+  },
+  "ramsey_xy": {
+   "power": 0.05207973876069625,
+   "zeta_ratio": 1.002001636357977
+  }
+ },
+ {
+  "zz_khz": 54.0,
+  "crosstalk": 0.0,
+  "tau_us": 0.2,
+  "data_start": "start 4",
+  "ramsey": {
+   "power": 0.05651885069401007,
+   "zeta_ratio": 1.0016996954761084
+  },
+  "ramsey_xy": {
+   "power": 0.05444198510046816,
+   "zeta_ratio": 1.001699495041107
+  }
+ },
+ {
+  "zz_khz": 54.0,
+  "crosstalk": 0.0,
+  "tau_us": 0.2,
+  "data_start": "uniform",
+  "ramsey": {
+   "power": 0.051570986768952914,
+   "zeta_ratio": 1.00230616048364
+  },
+  "ramsey_xy": {
+   "power": 0.051090866816769616,
+   "zeta_ratio": 1.0023059670704604
+  }
+ },
+ {
+  "zz_khz": 54.0,
+  "crosstalk": 0.0,
+  "tau_us": 1.0,
+  "data_start": "start 0",
+  "ramsey": {
+   "power": 0.4052124148145004,
+   "zeta_ratio": 1.004872141217
+  },
+  "ramsey_xy": {
+   "power": 0.2542500541195764,
+   "zeta_ratio": 1.005315692039128
+  }
+ },
+ {
+  "zz_khz": 54.0,
+  "crosstalk": 0.0,
+  "tau_us": 1.0,
+  "data_start": "start 5",
+  "ramsey": {
+   "power": 0.13732335285977576,
+   "zeta_ratio": 1.0033985072761449
+  },
+  "ramsey_xy": {
+   "power": 0.1012853796083932,
+   "zeta_ratio": 1.0034597039857194
+  }
+ },
+ {
+  "zz_khz": 54.0,
+  "crosstalk": 0.0,
+  "tau_us": 1.0,
+  "data_start": "start 10",
+  "ramsey": {
+   "power": 0.059996272041369064,
+   "zeta_ratio": 1.0019563625151315
+  },
+  "ramsey_xy": {
+   "power": 0.055998952013859016,
+   "zeta_ratio": 1.0019544259866608
+  }
+ },
+ {
+  "zz_khz": 54.0,
+  "crosstalk": 0.0,
+  "tau_us": 1.0,
+  "data_start": "start 15",
+  "ramsey": {
+   "power": 0.07390142983854162,
+   "zeta_ratio": 1.0005103417157934
+  },
+  "ramsey_xy": {
+   "power": 0.06535004239955627,
+   "zeta_ratio": 1.0004610449282334
+  }
+ },
+ {
+  "zz_khz": 54.0,
+  "crosstalk": 0.0,
+  "tau_us": 1.0,
+  "data_start": "start 20",
+  "ramsey": {
+   "power": 0.14079683481542513,
+   "zeta_ratio": 1.1578629182985063
+  },
+  "ramsey_xy": {
+   "power": 0.139942452327519,
+   "zeta_ratio": 0.9989633529629016
+  }
+ },
+ {
+  "zz_khz": 54.0,
+  "crosstalk": 0.0,
+  "tau_us": 1.0,
+  "data_start": "uniform",
+  "ramsey": {
+   "power": 0.05040790189702824,
+   "zeta_ratio": 1.001361157711994
+  },
+  "ramsey_xy": {
+   "power": 0.05028746348744582,
+   "zeta_ratio": 1.0013616841018782
+  }
+ },
+ {
+  "zz_khz": 54.0,
+  "crosstalk": 0.014,
+  "tau_us": 0.2,
+  "data_start": "start 0",
+  "ramsey": {
+   "power": 0.8449104926170333,
+   "zeta_ratio": 1.0070754385486038
+  },
+  "ramsey_xy": {
+   "power": 0.6306796298877552,
+   "zeta_ratio": 1.0070667041645436
+  }
+ },
+ {
+  "zz_khz": 54.0,
+  "crosstalk": 0.014,
+  "tau_us": 0.2,
+  "data_start": "start 1",
+  "ramsey": {
+   "power": 0.841461535567851,
+   "zeta_ratio": 1.006542712084668
+  },
+  "ramsey_xy": {
+   "power": 0.6275110514652537,
+   "zeta_ratio": 1.0065318043827434
+  }
+ },
+ {
+  "zz_khz": 54.0,
+  "crosstalk": 0.014,
+  "tau_us": 0.2,
+  "data_start": "start 2",
+  "ramsey": {
+   "power": 0.842149114708888,
+   "zeta_ratio": 1.0060205086068714
+  },
+  "ramsey_xy": {
+   "power": 0.626515709217699,
+   "zeta_ratio": 1.0060067488433357
+  }
+ },
+ {
+  "zz_khz": 54.0,
+  "crosstalk": 0.014,
+  "tau_us": 0.2,
+  "data_start": "start 3",
+  "ramsey": {
+   "power": 0.8444577121312538,
+   "zeta_ratio": 1.0054901076938885
+  },
+  "ramsey_xy": {
+   "power": 0.6287326696338449,
+   "zeta_ratio": 1.0054838155801284
+  }
+ },
+ {
+  "zz_khz": 54.0,
+  "crosstalk": 0.014,
+  "tau_us": 0.2,
+  "data_start": "start 4",
+  "ramsey": {
+   "power": 0.8479072658671861,
+   "zeta_ratio": 1.0049637969085692
+  },
+  "ramsey_xy": {
+   "power": 0.6348123091034766,
+   "zeta_ratio": 1.0049542540983833
+  }
+ },
+ {
+  "zz_khz": 54.0,
+  "crosstalk": 0.014,
+  "tau_us": 0.2,
+  "data_start": "uniform",
+  "ramsey": {
+   "power": 0.8406247666191556,
+   "zeta_ratio": 1.0060209542877765
+  },
+  "ramsey_xy": {
+   "power": 0.6252983389393917,
+   "zeta_ratio": 1.006007204357736
+  }
+ },
+ {
+  "zz_khz": 54.0,
+  "crosstalk": 0.014,
+  "tau_us": 1.0,
+  "data_start": "start 0",
+  "ramsey": {
+   "power": 0.39100965485813943,
+   "zeta_ratio": 1.0058454210728212
+  },
+  "ramsey_xy": {
+   "power": 0.2489755527512801,
+   "zeta_ratio": 1.00632191775535
+  }
+ },
+ {
+  "zz_khz": 54.0,
+  "crosstalk": 0.014,
+  "tau_us": 1.0,
+  "data_start": "start 5",
+  "ramsey": {
+   "power": 0.13411348715856156,
+   "zeta_ratio": 1.0043258622430697
+  },
+  "ramsey_xy": {
+   "power": 0.10106965423122122,
+   "zeta_ratio": 1.0043914212235399
+  }
+ },
+ {
+  "zz_khz": 54.0,
+  "crosstalk": 0.014,
+  "tau_us": 1.0,
+  "data_start": "start 10",
+  "ramsey": {
+   "power": 0.06087826821167533,
+   "zeta_ratio": 1.002840676389826
+  },
+  "ramsey_xy": {
+   "power": 0.05700396339491873,
+   "zeta_ratio": 1.0028373292607116
+  }
+ },
+ {
+  "zz_khz": 54.0,
+  "crosstalk": 0.014,
+  "tau_us": 1.0,
+  "data_start": "start 15",
+  "ramsey": {
+   "power": 0.07711313168207594,
+   "zeta_ratio": 1.0013493989534912
+  },
+  "ramsey_xy": {
+   "power": 0.06679844626928085,
+   "zeta_ratio": 1.0012958228187976
+  }
+ },
+ {
+  "zz_khz": 54.0,
+  "crosstalk": 0.014,
+  "tau_us": 1.0,
+  "data_start": "start 20",
+  "ramsey": {
+   "power": 0.1506113805772971,
+   "zeta_ratio": 1.1261813693711566
+  },
+  "ramsey_xy": {
+   "power": 0.1413293148378285,
+   "zeta_ratio": 0.999748967420494
+  }
+ },
+ {
+  "zz_khz": 54.0,
+  "crosstalk": 0.014,
+  "tau_us": 1.0,
+  "data_start": "uniform",
+  "ramsey": {
+   "power": 0.05169656940799709,
+   "zeta_ratio": 1.0022252842490424
+  },
+  "ramsey_xy": {
+   "power": 0.05121208525654397,
+   "zeta_ratio": 1.002225228519997
+  }
+ },
+ {
+  "zz_khz": 54.0,
+  "crosstalk": 0.045,
+  "tau_us": 0.2,
+  "data_start": "start 0",
+  "ramsey": {
+   "power": 1.0,
+   "zeta_ratio": 1.0361767655531011
+  },
+  "ramsey_xy": {
+   "power": 1.0,
+   "zeta_ratio": 1.035079228759937
+  }
+ },
+ {
+  "zz_khz": 54.0,
+  "crosstalk": 0.045,
+  "tau_us": 0.2,
+  "data_start": "start 1",
+  "ramsey": {
+   "power": 1.0,
+   "zeta_ratio": 1.0324834316354714
+  },
+  "ramsey_xy": {
+   "power": 1.0,
+   "zeta_ratio": 1.0311359012235555
+  }
+ },
+ {
+  "zz_khz": 54.0,
+  "crosstalk": 0.045,
+  "tau_us": 0.2,
+  "data_start": "start 2",
+  "ramsey": {
+   "power": 1.0,
+   "zeta_ratio": 1.0287644954300605
+  },
+  "ramsey_xy": {
+   "power": 1.0,
+   "zeta_ratio": 1.027219553840922
+  }
+ },
+ {
+  "zz_khz": 54.0,
+  "crosstalk": 0.045,
+  "tau_us": 0.2,
+  "data_start": "start 3",
+  "ramsey": {
+   "power": 1.0,
+   "zeta_ratio": 1.0248208745601992
+  },
+  "ramsey_xy": {
+   "power": 1.0,
+   "zeta_ratio": 1.023547801256605
+  }
+ },
+ {
+  "zz_khz": 54.0,
+  "crosstalk": 0.045,
+  "tau_us": 0.2,
+  "data_start": "start 4",
+  "ramsey": {
+   "power": 1.0,
+   "zeta_ratio": 1.021163339030887
+  },
+  "ramsey_xy": {
+   "power": 1.0,
+   "zeta_ratio": 1.0198493613365993
+  }
+ },
+ {
+  "zz_khz": 54.0,
+  "crosstalk": 0.045,
+  "tau_us": 0.2,
+  "data_start": "uniform",
+  "ramsey": {
+   "power": 1.0,
+   "zeta_ratio": 1.0286734407281322
+  },
+  "ramsey_xy": {
+   "power": 1.0,
+   "zeta_ratio": 1.0273456491560236
+  }
+ },
+ {
+  "zz_khz": 54.0,
+  "crosstalk": 0.045,
+  "tau_us": 1.0,
+  "data_start": "start 0",
+  "ramsey": {
+   "power": 0.4395139224650415,
+   "zeta_ratio": 1.0112857846978596
+  },
+  "ramsey_xy": {
+   "power": 0.30401792069786776,
+   "zeta_ratio": 1.0119605419560822
+  }
+ },
+ {
+  "zz_khz": 54.0,
+  "crosstalk": 0.045,
+  "tau_us": 1.0,
+  "data_start": "start 5",
+  "ramsey": {
+   "power": 0.19590227222377485,
+   "zeta_ratio": 1.0094915317925934
+  },
+  "ramsey_xy": {
+   "power": 0.15010507681309582,
+   "zeta_ratio": 1.009580066446415
+  }
+ },
+ {
+  "zz_khz": 54.0,
+  "crosstalk": 0.045,
+  "tau_us": 1.0,
+  "data_start": "start 10",
+  "ramsey": {
+   "power": 0.11960722267219336,
+   "zeta_ratio": 1.0077477801122472
+  },
+  "ramsey_xy": {
+   "power": 0.09745739126359779,
+   "zeta_ratio": 1.0077318910238835
+  }
+ },
+ {
+  "zz_khz": 54.0,
+  "crosstalk": 0.045,
+  "tau_us": 1.0,
+  "data_start": "start 15",
+  "ramsey": {
+   "power": 0.1614476697170003,
+   "zeta_ratio": 1.0059859109371838
+  },
+  "ramsey_xy": {
+   "power": 0.11220173568333504,
+   "zeta_ratio": 1.0058998548132614
+  }
+ },
+ {
+  "zz_khz": 54.0,
+  "crosstalk": 0.045,
+  "tau_us": 1.0,
+  "data_start": "start 20",
+  "ramsey": {
+   "power": 0.2688086889598116,
+   "zeta_ratio": 1.1589903562834951
+  },
+  "ramsey_xy": {
+   "power": 0.202602120463529,
+   "zeta_ratio": 1.0040568892609616
+  }
+ },
+ {
+  "zz_khz": 54.0,
+  "crosstalk": 0.045,
+  "tau_us": 1.0,
+  "data_start": "uniform",
+  "ramsey": {
+   "power": 0.10758208863397899,
+   "zeta_ratio": 1.0070188140734937
+  },
+  "ramsey_xy": {
+   "power": 0.08818568700413683,
+   "zeta_ratio": 1.0070027820124334
+  }
+ }
+]

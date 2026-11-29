@@ -1,0 +1,20 @@
+M's frequency shift from each configuration / ZZ (rad/us over 0.00565); independence: max |C_both - C_N1 C_N2 / C_idle| and LR power at 100000 shots (ramsey_xy); median [min-max] over 16 samples
+  opposite  xt=0.000 shift/ZZ: N1 +0.5031 [+0.5012 +0.5080] N2 +0.4963 [+0.4934 +0.5104] simultaneous +0.9989 [+0.9985 +1.0146] staggered +0.9988 [+0.9984 +1.0203]
+                      simultaneous max|resid| 2.03e-06 (max 2.67e-03)  shift - sum / ZZ +0.0000 [-0.0038 +0.0000]  power 0.050 (max 0.081)
+                      staggered    max|resid| 8.90e-05 (max 2.36e-03)  shift - sum / ZZ -0.0000 [-0.0000 +0.0020]  power 0.051 (max 0.070)
+  opposite  xt=0.014 shift/ZZ: N1 +0.5703 [+0.5694 +0.5735] N2 +0.4593 [+0.4550 +0.4756] simultaneous +1.0293 [+1.0266 +1.0452] staggered +1.0293 [+1.0264 +1.0504]
+                      simultaneous max|resid| 1.67e-05 (max 2.78e-03)  shift - sum / ZZ +0.0000 [-0.0039 +0.0001]  power 0.050 (max 0.082)
+                      staggered    max|resid| 7.59e-05 (max 1.75e-03)  shift - sum / ZZ -0.0000 [-0.0008 +0.0013]  power 0.051 (max 0.067)
+  opposite  xt=0.045 shift/ZZ: N1 +1.1500 [+1.1428 +1.1978] N2 +0.1408 [+0.1241 +0.1835] simultaneous +1.2908 [+1.2677 +1.3067] staggered +1.2907 [+1.2664 +1.3474]
+                      simultaneous max|resid| 1.29e-04 (max 6.48e-03)  shift - sum / ZZ +0.0001 [-0.0773 +0.0015]  power 0.051 (max 0.124)
+                      staggered    max|resid| 1.35e-04 (max 4.46e-03)  shift - sum / ZZ -0.0001 [-0.0339 +0.0035]  power 0.052 (max 0.099)
+  same side xt=0.000 shift/ZZ: N1 +0.5031 [+0.5012 +0.5080] N2 +0.5041 [+0.5005 +0.5077] simultaneous +1.0078 [+1.0005 +1.0147] staggered +1.0072 [+1.0017 +1.0140]
+                      simultaneous max|resid| 2.59e-03 (max 3.38e-03)  shift - sum / ZZ +0.0004 [-0.0028 +0.0019]  power 0.083 (max 0.098)
+                      staggered    max|resid| 9.17e-05 (max 8.38e-04)  shift - sum / ZZ -0.0000 [-0.0001 +0.0005]  power 0.051 (max 0.057)
+  same side xt=0.014 shift/ZZ: N1 +0.5704 [+0.5694 +0.5735] N2 +0.5609 [+0.5573 +0.5645] simultaneous +1.1328 [+1.1156 +1.1473] staggered +1.1312 [+1.1265 +1.1426]
+                      simultaneous max|resid| 5.42e-03 (max 7.02e-03)  shift - sum / ZZ +0.0016 [-0.0118 +0.0113]  power 0.142 (max 0.183)
+                      staggered    max|resid| 1.33e-04 (max 1.51e-03)  shift - sum / ZZ -0.0000 [-0.0005 +0.0072]  power 0.052 (max 0.058)
+  same side xt=0.045 shift/ZZ: N1 +1.1501 [+1.1428 +1.1978] N2 +1.0525 [+1.0486 +1.0557] simultaneous +2.2139 [+2.0989 +2.2913] staggered +2.2015 [+2.1912 +2.2091]
+                      simultaneous max|resid| 2.81e-02 (max 3.64e-02)  shift - sum / ZZ +0.0143 [-0.1475 +0.0917]  power 0.883 (max 0.981)
+                      staggered    max|resid| 9.87e-04 (max 6.01e-03)  shift - sum / ZZ -0.0000 [-0.0552 +0.0035]  power 0.061 (max 0.121)
+2972 s on 12 processes; per job median 348 s

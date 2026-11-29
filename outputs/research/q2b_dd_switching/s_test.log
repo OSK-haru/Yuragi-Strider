@@ -1,0 +1,79 @@
+﻿alpha 0.05, 100000 shots per curve, S = question 1's S with N running DD
+
+=== ZZ 0.9 kHz (device 0.900), xt 1.4 %
+  ramsey_xy: Delta 0.511 kHz, extra decay 6.95e-05/us, on_fit_err 2.4e-03
+    always off                 power 0.050  ZZ x0.000  decay x1.000
+    always on                  power 0.050  ZZ x1.136  decay x1.006
+    slow, exact F mixture                 power 0.068  ZZ x0.564  decay x1.038
+    symmetric        1/1       power 0.050  ZZ x0.568  decay x1.005
+    symmetric       10/10      power 0.050  ZZ x0.568  decay x1.007
+    symmetric      100/100     power 0.050  ZZ x0.566  decay x1.017
+    symmetric     1000/1000    power 0.058  ZZ x0.564  decay x1.035
+    symmetric    10000/10000   power 0.065  ZZ x0.563  decay x1.039  slow_check 1.2e-03
+    symmetric  1000000/1000000 power 0.066  ZZ x0.563  decay x1.040  slow_check 1.2e-03
+    shot-like        5/250     power 0.050  ZZ x0.022  decay x1.000
+    shot-like       20/250     power 0.050  ZZ x0.084  decay x1.002
+  echo_xy: Delta 0.511 kHz, extra decay 3.27e-05/us, on_fit_err 1.8e-03
+    always off                 power 0.050  ZZ x0.797  decay x1.000
+    always on                  power 0.050  ZZ x-0.008  decay x1.002
+    slow, exact F mixture                 power 0.050  ZZ x-0.005  decay x1.001
+    symmetric        1/1       power 0.050  ZZ x1.037  decay x1.003
+    symmetric       10/10      power 0.050  ZZ x1.034  decay x1.004
+    symmetric      100/100     power 0.051  ZZ x1.034  decay x1.008
+    symmetric     1000/1000    power 0.050  ZZ x1.035  decay x1.005
+    symmetric    10000/10000   power 0.050  ZZ x0.632  decay x1.003  slow_check 9.5e-04
+    symmetric  1000000/1000000 power 0.050  ZZ x1.033  decay x1.002  slow_check 9.0e-04
+    shot-like        5/250     power 0.050  ZZ x1.055  decay x1.000
+    shot-like       20/250     power 0.050  ZZ x1.042  decay x1.002
+
+=== ZZ 0.9 kHz (device 0.900), xt 4.5 %
+  ramsey_xy: Delta 1.028 kHz, extra decay 7.23e-04/us, on_fit_err 2.6e-02
+    always off                 power 0.050  ZZ x0.000  decay x1.000
+    always on                  power 0.066  ZZ x2.284  decay x1.057
+    slow, exact F mixture                 power 0.523  ZZ x1.077  decay x1.160
+    symmetric        1/1       power 0.050  ZZ x1.142  decay x1.052
+    symmetric       10/10      power 0.050  ZZ x1.139  decay x1.059
+    symmetric      100/100     power 0.055  ZZ x1.113  decay x1.101
+    symmetric     1000/1000    power 0.204  ZZ x1.065  decay x1.165
+    symmetric    10000/10000   power 0.359  ZZ x1.051  decay x1.181  slow_check 1.3e-02
+    symmetric  1000000/1000000 power 0.385  ZZ x1.049  decay x1.183  slow_check 1.3e-02
+    shot-like        5/250     power 0.050  ZZ x0.044  decay x1.003
+    shot-like       20/250     power 0.050  ZZ x0.164  decay x1.014
+  echo_xy: Delta 1.028 kHz, extra decay 3.13e-04/us, on_fit_err 1.7e-02
+    always off                 power 0.050  ZZ x0.797  decay x1.000
+    always on                  power 0.056  ZZ x1.042  decay x1.014
+    slow, exact F mixture                 power 0.052  ZZ x1.042  decay x1.007
+    symmetric        1/1       power 0.050  ZZ x1.045  decay x1.023
+    symmetric       10/10      power 0.050  ZZ x1.056  decay x1.029
+    symmetric      100/100     power 0.059  ZZ x1.047  decay x1.046
+    symmetric     1000/1000    power 0.054  ZZ x1.036  decay x1.031
+    symmetric    10000/10000   power 0.050  ZZ x1.045  decay x1.023  slow_check 8.7e-03
+    symmetric  1000000/1000000 power 0.050  ZZ x1.025  decay x1.022  slow_check 8.6e-03
+    shot-like        5/250     power 0.050  ZZ x1.030  decay x1.001
+    shot-like       20/250     power 0.050  ZZ x1.035  decay x1.008
+
+=== ZZ 54.0 kHz (device 54.000), xt 0.0 %
+  ramsey_xy: Delta 27.062 kHz, extra decay 3.39e-04/us, on_fit_err 1.3e-02
+    always off                 power 0.050  ZZ x-0.000  decay x1.000
+    always on                  power 0.051  ZZ x1.002  decay x1.028
+    slow, exact F mixture                 power 1.000  ZZ x1.001  decay x3.185
+    symmetric        1/1       power 0.050  ZZ x0.501  decay x1.539
+    symmetric       10/10      power 0.126  ZZ x0.639  decay x5.731
+    symmetric      100/100     power 1.000  ZZ x0.929  decay x8.270
+    symmetric     1000/1000    power 1.000  ZZ x0.998  decay x3.771
+    symmetric    10000/10000   power 1.000  ZZ x1.000  decay x3.337  slow_check 1.2e-02
+    symmetric  1000000/1000000 power 1.000  ZZ x1.001  decay x3.288  slow_check 6.3e-03
+    shot-like        5/250     power 0.051  ZZ x0.012  decay x1.234
+    shot-like       20/250     power 0.119  ZZ x0.009  decay x1.649
+  echo_xy: Delta 27.062 kHz, extra decay 1.50e-04/us, on_fit_err 2.0e-02
+    always off                 power 0.050  ZZ x0.000  decay x1.000
+    always on                  power 0.050  ZZ x0.986  decay x1.007
+    slow, exact F mixture                 power 0.050  ZZ x0.498  decay x1.004
+    symmetric        1/1       power 0.051  ZZ x0.000  decay x1.518
+    symmetric       10/10      power 0.629  ZZ x0.000  decay x4.157
+    symmetric      100/100     power 0.287  ZZ x0.000  decay x2.318
+    symmetric     1000/1000    power 0.053  ZZ x-0.000  decay x1.152
+    symmetric    10000/10000   power 0.050  ZZ x-0.000  decay x1.025  slow_check 1.2e-02
+    symmetric  1000000/1000000 power 0.050  ZZ x-0.000  decay x1.011  slow_check 1.0e-02
+    shot-like        5/250     power 0.053  ZZ x0.000  decay x1.218
+    shot-like       20/250     power 0.077  ZZ x-0.000  decay x1.576

@@ -1,0 +1,9 @@
+A: ZZ 0.9 kHz, crosstalk 0.045, df 61, critical deviance 80.2; asymptotic lambda 1.45, power 0.066
+   data from null: rejection rate 0.045 +- 0.015 (expected 0.050); deviance mean 62.1 (expected 61.0), KS p = 0.07; fitted ZZ / device ZZ median 2.312
+   data from F   : rejection rate 0.090 +- 0.020 (expected 0.066); deviance mean 64.1 (expected 62.4), KS p = 0.04; fitted ZZ / device ZZ median 2.284
+   AICc on F data: chosen S 0.975, S+shift 0.025, saturated 0.000 over 40 replicates; AICc(S) - AICc(S+shift) median -2.00
+B: ZZ 54.0 kHz, crosstalk 0.014, df 559, critical deviance 615.1; asymptotic lambda 68.70, power 0.625
+   data from null: rejection rate 0.060 +- 0.017 (expected 0.050); deviance mean 559.2 (expected 559.0), KS p = 0.97; fitted ZZ / device ZZ median 1.006
+   data from F   : rejection rate 0.605 +- 0.035 (expected 0.625); deviance mean 627.9 (expected 627.7), KS p = 0.50; fitted ZZ / device ZZ median 1.006
+   AICc on F data: chosen S 1.000, S+shift 0.000, saturated 0.000 over 40 replicates; AICc(S) - AICc(S+shift) median -2.00
+6250 s on 12 processes, 200 replicates per case

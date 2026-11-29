@@ -1,0 +1,21 @@
+ZZ[kHz] Tphi_A[us] victim attacker | max over t<=100us of  D(rho0||rho1) / bound   (must be <= 1); bound at 100 us
+     1    100  static  idle           | 0.365   (D=9.643e-03 at t=31.2 us)   bound(100us)=6.180e-02
+     1    100  XX      idle           | 0.000   (D=2.077e-13 at t=33.6 us)   bound(100us)=6.180e-02
+     1    100  XX      synchronised   | 0.365   (D=9.647e-03 at t=31.2 us)   bound(100us)=6.180e-02
+     1    300  static  idle           | 0.279   (D=3.943e-02 at t=64.8 us)   bound(100us)=1.854e-01
+     1    300  XX      idle           | 0.000   (D=8.589e-13 at t=69.6 us)   bound(100us)=1.854e-01
+     1    300  XX      synchronised   | 0.280   (D=4.057e-02 at t=67.2 us)   bound(100us)=1.854e-01
+
+    10    100  static  idle           | 0.288   (D=4.961e-01 at t=19.2 us)   bound(100us)=6.180e+00
+    10    100  XX      idle           | 0.000   (D=1.960e-11 at t=31.2 us)   bound(100us)=6.180e+00
+    10    100  XX      synchronised   | 0.293   (D=5.047e-01 at t=19.2 us)   bound(100us)=6.180e+00
+    10    300  static  idle           | 0.152   (D=8.744e-01 at t=21.6 us)   bound(100us)=1.854e+01
+    10    300  XX      idle           | 0.000   (D=8.599e-11 at t=69.6 us)   bound(100us)=1.854e+01
+    10    300  XX      synchronised   | 0.160   (D=1.011e+00 at t=24.0 us)   bound(100us)=1.854e+01
+
+   100    100  static  idle           | 0.080   (D=1.863e+00 at t=2.4 us)   bound(100us)=6.180e+02
+   100    100  XX      idle           | 0.000   (D=1.925e-09 at t=31.2 us)   bound(100us)=6.180e+02
+   100    100  XX      synchronised   | 0.082   (D=1.912e+00 at t=2.4 us)   bound(100us)=6.180e+02
+   100    300  static  idle           | 0.031   (D=2.211e+00 at t=2.4 us)   bound(100us)=1.854e+03
+   100    300  XX      idle           | 0.000   (D=8.429e-09 at t=69.6 us)   bound(100us)=1.854e+03
+   100    300  XX      synchronised   | 0.033   (D=2.326e+00 at t=2.4 us)   bound(100us)=1.854e+03

@@ -1,0 +1,12 @@
+period ZZ, spectators |0>, c = -1.00 x theta_0/pi: max|XY4-XX| = 0.068
+period ZZ, spectators |0>, c = -0.50 x theta_0/pi: max|XY4-XX| = 0.024
+period ZZ, spectators |0>, c = +0.00 x theta_0/pi: max|XY4-XX| = 0.011
+period ZZ, spectators |0>, c = +0.25 x theta_0/pi: max|XY4-XX| = 0.011
+period ZZ, spectators |0>, c = +0.50 x theta_0/pi: max|XY4-XX| = 0.015
+period ZZ, spectators |0>, c = +1.00 x theta_0/pi: max|XY4-XX| = 0.045
+period ZZ, spectators |+>, c = -1.00 x theta_0/pi: max|XY4-XX| = 0.212
+period ZZ, spectators |+>, c = -0.50 x theta_0/pi: max|XY4-XX| = 0.121
+period ZZ, spectators |+>, c = +0.00 x theta_0/pi: max|XY4-XX| = 0.026
+period ZZ, spectators |+>, c = +0.25 x theta_0/pi: max|XY4-XX| = 0.022
+period ZZ, spectators |+>, c = +0.50 x theta_0/pi: max|XY4-XX| = 0.070
+period ZZ, spectators |+>, c = +1.00 x theta_0/pi: max|XY4-XX| = 0.164

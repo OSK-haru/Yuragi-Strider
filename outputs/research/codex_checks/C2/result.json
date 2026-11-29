@@ -1,0 +1,2261 @@
+[
+  {
+    "model": "qutrit",
+    "zz_khz": 0.9,
+    "xt": 0.0,
+    "omega_over_gamma_half": 0.006499523535717592,
+    "stroboscopic": {
+      "phase_end_rad": 1.8133225617653275,
+      "early_phase_slope_rad_per_us": 0.002832885930830843,
+      "phase_residual_max_rad_above_floor": 0.0002755660335880261,
+      "max_abs_imaginary_c": 0.9989657760725743,
+      "min_interval_rate_per_us": -2.0037036918252554e-08,
+      "min_rate_interval_us": [
+        1.2,
+        1.6
+      ],
+      "backflow_c": 1.0922519777523121e-08,
+      "blp_pair_lower_bound": 0.0,
+      "distance_max_step_increase": 0.0
+    },
+    "grid": {
+      "phase_end_rad": 1.8133225617653275,
+      "early_phase_slope_rad_per_us": 0.0028310872724972513,
+      "phase_residual_max_rad_above_floor": 0.0014267073670866104,
+      "max_abs_imaginary_c": 0.9989657760725743,
+      "min_interval_rate_per_us": -4.436172116665959e-07,
+      "min_rate_interval_us": [
+        1.08,
+        1.12
+      ],
+      "backflow_c": 7.546055259544104e-07,
+      "blp_pair_lower_bound": 0.0,
+      "distance_max_step_increase": 0.0
+    },
+    "max_ramsey_transfer_difference": 4.976669433999123e-08
+  },
+  {
+    "model": "qutrit",
+    "zz_khz": 0.9,
+    "xt": 0.014,
+    "omega_over_gamma_half": 0.23587629465855897,
+    "stroboscopic": {
+      "phase_end_rad": 2.05512634264513,
+      "early_phase_slope_rad_per_us": 0.003211874663172742,
+      "phase_residual_max_rad_above_floor": 0.0004734417854246331,
+      "max_abs_imaginary_c": 0.9662260502432292,
+      "min_interval_rate_per_us": 1.6960361663088816e-07,
+      "min_rate_interval_us": [
+        0.0,
+        0.4
+      ],
+      "backflow_c": 0.0,
+      "blp_pair_lower_bound": 0.0,
+      "distance_max_step_increase": 0.0
+    },
+    "grid": {
+      "phase_end_rad": 2.05512634264513,
+      "early_phase_slope_rad_per_us": 0.0032098112615341996,
+      "phase_residual_max_rad_above_floor": 0.0008471352632422047,
+      "max_abs_imaginary_c": 0.9662260502432292,
+      "min_interval_rate_per_us": -1.5583903751995512e-07,
+      "min_rate_interval_us": [
+        0.32,
+        0.36
+      ],
+      "backflow_c": 1.357667345214253e-08,
+      "blp_pair_lower_bound": 0.0,
+      "distance_max_step_increase": 0.0
+    },
+    "max_ramsey_transfer_difference": 1.217606774886869e-06
+  },
+  {
+    "model": "qutrit",
+    "zz_khz": 0.9,
+    "xt": 0.045,
+    "omega_over_gamma_half": 0.7437820021448505,
+    "stroboscopic": {
+      "phase_end_rad": 4.135059165504565,
+      "early_phase_slope_rad_per_us": 0.00646524409731261,
+      "phase_residual_max_rad_above_floor": 0.0026970567755055797,
+      "max_abs_imaginary_c": 0.8896492958592498,
+      "min_interval_rate_per_us": 1.3452027311324358e-06,
+      "min_rate_interval_us": [
+        0.0,
+        0.4
+      ],
+      "backflow_c": 0.0,
+      "blp_pair_lower_bound": 0.0,
+      "distance_max_step_increase": 0.0
+    },
+    "grid": {
+      "phase_end_rad": 4.135059165504565,
+      "early_phase_slope_rad_per_us": 0.006460774353076964,
+      "phase_residual_max_rad_above_floor": 0.0005278941550757033,
+      "max_abs_imaginary_c": 0.8896492958592498,
+      "min_interval_rate_per_us": -1.5987926293173003e-06,
+      "min_rate_interval_us": [
+        0.16,
+        0.2
+      ],
+      "backflow_c": 6.58427815602991e-08,
+      "blp_pair_lower_bound": 0.0,
+      "distance_max_step_increase": 0.0
+    },
+    "max_ramsey_transfer_difference": 8.795105246975373e-06
+  },
+  {
+    "model": "qutrit",
+    "zz_khz": 10.0,
+    "xt": 0.0,
+    "omega_over_gamma_half": 0.07613389423472869,
+    "stroboscopic": {
+      "phase_end_rad": 20.152486636996024,
+      "early_phase_slope_rad_per_us": 0.03148287379718477,
+      "phase_residual_max_rad_above_floor": 0.0034474067977683376,
+      "max_abs_imaginary_c": 0.9997976616797611,
+      "min_interval_rate_per_us": -6.425554931176982e-06,
+      "min_rate_interval_us": [
+        17.6,
+        18.0
+      ],
+      "backflow_c": 5.314596561345475e-05,
+      "blp_pair_lower_bound": 0.0,
+      "distance_max_step_increase": 0.0
+    },
+    "grid": {
+      "phase_end_rad": 20.152486636996024,
+      "early_phase_slope_rad_per_us": 0.03146277834426145,
+      "phase_residual_max_rad_above_floor": 0.016308496668695938,
+      "max_abs_imaginary_c": 0.9997976616797611,
+      "min_interval_rate_per_us": -5.924358058151783e-05,
+      "min_rate_interval_us": [
+        17.48,
+        17.52
+      ],
+      "backflow_c": 0.0004875281570342338,
+      "blp_pair_lower_bound": 0.0,
+      "distance_max_step_increase": 0.0
+    },
+    "max_ramsey_transfer_difference": 4.902970990532971e-07
+  },
+  {
+    "model": "qutrit",
+    "zz_khz": 10.0,
+    "xt": 0.014,
+    "omega_over_gamma_half": 0.8407285671364095,
+    "stroboscopic": {
+      "phase_end_rad": 20.450726458089058,
+      "early_phase_slope_rad_per_us": 0.031953671176344754,
+      "phase_residual_max_rad_above_floor": 0.0007565078717721718,
+      "max_abs_imaginary_c": 0.9908081652298364,
+      "min_interval_rate_per_us": 2.708790711252741e-06,
+      "min_rate_interval_us": [
+        0.0,
+        0.4
+      ],
+      "backflow_c": 0.0,
+      "blp_pair_lower_bound": 0.0,
+      "distance_max_step_increase": 0.0
+    },
+    "grid": {
+      "phase_end_rad": 20.450726458089058,
+      "early_phase_slope_rad_per_us": 0.03193392352470637,
+      "phase_residual_max_rad_above_floor": 0.013015402276980836,
+      "max_abs_imaginary_c": 0.9908081652298364,
+      "min_interval_rate_per_us": -4.586712884548124e-05,
+      "min_rate_interval_us": [
+        0.28,
+        0.32
+      ],
+      "backflow_c": 2.445067725054262e-05,
+      "blp_pair_lower_bound": 0.0,
+      "distance_max_step_increase": 0.0
+    },
+    "max_ramsey_transfer_difference": 3.461491112538115e-05
+  },
+  {
+    "model": "qutrit",
+    "zz_khz": 10.0,
+    "xt": 0.045,
+    "omega_over_gamma_half": 2.53375962856156,
+    "stroboscopic": {
+      "phase_end_rad": 16.51999006560791,
+      "early_phase_slope_rad_per_us": 0.03541250664290929,
+      "phase_residual_max_rad_above_floor": 6.1440141858540365,
+      "max_abs_imaginary_c": 0.9354387125992039,
+      "min_interval_rate_per_us": -1.3495304382753137,
+      "min_rate_interval_us": [
+        245.20000000000002,
+        245.6
+      ],
+      "backflow_c": 0.2616617727957103,
+      "blp_pair_lower_bound": 0.03945590367642457,
+      "distance_max_step_increase": 0.0003979882084278689
+    },
+    "grid": {
+      "phase_end_rad": 16.51999006560791,
+      "early_phase_slope_rad_per_us": 0.035391401811042035,
+      "phase_residual_max_rad_above_floor": 6.130507093458991,
+      "max_abs_imaginary_c": 0.9354387125992039,
+      "min_interval_rate_per_us": -1.3495304382753137,
+      "min_rate_interval_us": [
+        245.20000000000002,
+        245.6
+      ],
+      "backflow_c": 0.26166409303929344,
+      "blp_pair_lower_bound": 0.03945590367642457,
+      "distance_max_step_increase": 0.0003979882084278689
+    },
+    "max_ramsey_transfer_difference": 0.00010995252487882018
+  },
+  {
+    "model": "qutrit",
+    "zz_khz": 54.0,
+    "xt": 0.0,
+    "omega_over_gamma_half": 0.5133945844393294,
+    "stroboscopic": {
+      "phase_end_rad": 108.8219605199708,
+      "early_phase_slope_rad_per_us": 0.1700318889588672,
+      "phase_residual_max_rad_above_floor": 0.0015515862957897752,
+      "max_abs_imaginary_c": 0.9997978221891051,
+      "min_interval_rate_per_us": -4.501532074898525e-05,
+      "min_rate_interval_us": [
+        2.8000000000000003,
+        3.2
+      ],
+      "backflow_c": 7.773662560828232e-05,
+      "blp_pair_lower_bound": 0.0,
+      "distance_max_step_increase": 0.0
+    },
+    "grid": {
+      "phase_end_rad": 108.8219605199708,
+      "early_phase_slope_rad_per_us": 0.1699266013343982,
+      "phase_residual_max_rad_above_floor": 0.06893566595596212,
+      "max_abs_imaginary_c": 0.9997978221891051,
+      "min_interval_rate_per_us": -0.0015428386533029152,
+      "min_rate_interval_us": [
+        2.68,
+        2.72
+      ],
+      "backflow_c": 0.014626800902815651,
+      "blp_pair_lower_bound": 0.0,
+      "distance_max_step_increase": 0.0
+    },
+    "max_ramsey_transfer_difference": 3.6419351244856054e-05
+  },
+  {
+    "model": "qutrit",
+    "zz_khz": 54.0,
+    "xt": 0.014,
+    "omega_over_gamma_half": 2.2902131254393883,
+    "stroboscopic": {
+      "phase_end_rad": 106.0819163251605,
+      "early_phase_slope_rad_per_us": 0.170662511967184,
+      "phase_residual_max_rad_above_floor": 3.142091333837243,
+      "max_abs_imaginary_c": 0.9973326323513045,
+      "min_interval_rate_per_us": -0.5196900130793615,
+      "min_rate_interval_us": [
+        283.2,
+        283.6
+      ],
+      "backflow_c": 0.21468718062396352,
+      "blp_pair_lower_bound": 0.025816149201814343,
+      "distance_max_step_increase": 0.00024783882660682054
+    },
+    "grid": {
+      "phase_end_rad": 106.0819163251605,
+      "early_phase_slope_rad_per_us": 0.170565644205353,
+      "phase_residual_max_rad_above_floor": 3.0867320964295786,
+      "max_abs_imaginary_c": 0.9973547423704752,
+      "min_interval_rate_per_us": -0.5196900130793615,
+      "min_rate_interval_us": [
+        283.2,
+        283.6
+      ],
+      "backflow_c": 0.218390040163715,
+      "blp_pair_lower_bound": 0.025816149201814347,
+      "distance_max_step_increase": 0.00024783882660682054
+    },
+    "max_ramsey_transfer_difference": 0.00022758439646826346
+  },
+  {
+    "model": "qutrit",
+    "zz_khz": 54.0,
+    "xt": 0.045,
+    "omega_over_gamma_half": 6.224597037653804,
+    "stroboscopic": {
+      "phase_end_rad": 99.13027852137739,
+      "early_phase_slope_rad_per_us": 0.1744817630596742,
+      "phase_residual_max_rad_above_floor": 12.538049836814096,
+      "max_abs_imaginary_c": 0.9817244815445321,
+      "min_interval_rate_per_us": -1.848027737708549,
+      "min_rate_interval_us": [
+        228.8,
+        229.20000000000002
+      ],
+      "backflow_c": 1.2926453481442075,
+      "blp_pair_lower_bound": 0.3917361466407215,
+      "distance_max_step_increase": 0.004133694226268837
+    },
+    "grid": {
+      "phase_end_rad": 99.13027852137739,
+      "early_phase_slope_rad_per_us": 0.17439941099795758,
+      "phase_residual_max_rad_above_floor": 12.485344517315468,
+      "max_abs_imaginary_c": 0.9818433070983672,
+      "min_interval_rate_per_us": -1.848027737708549,
+      "min_rate_interval_us": [
+        228.8,
+        229.20000000000002
+      ],
+      "backflow_c": 1.2930965297946624,
+      "blp_pair_lower_bound": 0.3917361466407215,
+      "distance_max_step_increase": 0.004133694226268837
+    },
+    "max_ramsey_transfer_difference": 0.0003744474840409116
+  },
+  {
+    "model": "two_level_A",
+    "zz_khz": 0.9,
+    "pattern": "XX",
+    "mode": "N only",
+    "pulses": 4,
+    "omega_over_gamma_half": 4.347755318765001e-05,
+    "stroboscopic": {
+      "phase_end_rad": 0.10854115002301958,
+      "early_phase_slope_rad_per_us": 0.0028265924485161346,
+      "phase_residual_max_rad_above_floor": 1.3877787807814457e-17,
+      "max_abs_imaginary_c": 0.10832724529835953,
+      "min_interval_rate_per_us": 2.1789717145535297e-07,
+      "min_rate_interval_us": [
+        0.0,
+        38.4
+      ],
+      "backflow_c": 0.0,
+      "blp_pair_lower_bound": 0.0,
+      "distance_max_step_increase": 0.0
+    },
+    "grid": {
+      "phase_end_rad": 0.10854115002301958,
+      "early_phase_slope_rad_per_us": 0.0018771166436967817,
+      "phase_residual_max_rad_above_floor": 0.04367109979737133,
+      "max_abs_imaginary_c": 0.10832724529835953,
+      "min_interval_rate_per_us": -9.247414337140757e-06,
+      "min_rate_interval_us": [
+        33.64,
+        33.68
+      ],
+      "backflow_c": 4.3850498551600836e-05,
+      "blp_pair_lower_bound": 0.0,
+      "distance_max_step_increase": 0.0
+    }
+  },
+  {
+    "model": "two_level_A",
+    "zz_khz": 0.9,
+    "pattern": "XX",
+    "mode": "N only",
+    "pulses": 16,
+    "omega_over_gamma_half": 4.328900888359926e-05,
+    "stroboscopic": {
+      "phase_end_rad": 0.10856463962309763,
+      "early_phase_slope_rad_per_us": 0.0028271931869399865,
+      "phase_residual_max_rad_above_floor": 4.212446021584215e-07,
+      "max_abs_imaginary_c": 0.10835144562616203,
+      "min_interval_rate_per_us": 1.3798383491588424e-08,
+      "min_rate_interval_us": [
+        28.8,
+        38.4
+      ],
+      "backflow_c": 0.0,
+      "blp_pair_lower_bound": 0.0,
+      "distance_max_step_increase": 0.0
+    },
+    "grid": {
+      "phase_end_rad": 0.10856463962309763,
+      "early_phase_slope_rad_per_us": 0.002867486933284991,
+      "phase_residual_max_rad_above_floor": 0.004415145504136964,
+      "max_abs_imaginary_c": 0.10835144562616203,
+      "min_interval_rate_per_us": -2.2262185279378704e-06,
+      "min_rate_interval_us": [
+        37.24,
+        37.28
+      ],
+      "backflow_c": 1.0918043096164176e-05,
+      "blp_pair_lower_bound": 0.0,
+      "distance_max_step_increase": 0.0
+    }
+  },
+  {
+    "model": "two_level_A",
+    "zz_khz": 0.9,
+    "pattern": "XX",
+    "mode": "N only",
+    "pulses": 64,
+    "omega_over_gamma_half": 4.246911616646328e-05,
+    "stroboscopic": {
+      "phase_end_rad": 0.10857333326029675,
+      "early_phase_slope_rad_per_us": 0.002827430445983589,
+      "phase_residual_max_rad_above_floor": 4.134526929155946e-09,
+      "max_abs_imaginary_c": 0.10836014171004955,
+      "min_interval_rate_per_us": 9.087713462041307e-10,
+      "min_rate_interval_us": [
+        0.0,
+        2.4
+      ],
+      "backflow_c": 0.0,
+      "blp_pair_lower_bound": 0.0,
+      "distance_max_step_increase": 0.0
+    },
+    "grid": {
+      "phase_end_rad": 0.10857333326029675,
+      "early_phase_slope_rad_per_us": 0.0028249385681483998,
+      "phase_residual_max_rad_above_floor": 0.000790982799081552,
+      "max_abs_imaginary_c": 0.10836014171004955,
+      "min_interval_rate_per_us": -5.040311232521827e-07,
+      "min_rate_interval_us": [
+        38.12,
+        38.160000000000004
+      ],
+      "backflow_c": 2.5670285825896144e-06,
+      "blp_pair_lower_bound": 0.0,
+      "distance_max_step_increase": 0.0
+    }
+  },
+  {
+    "model": "two_level_A",
+    "zz_khz": 0.9,
+    "pattern": "XX",
+    "mode": "sync",
+    "pulses": 4,
+    "omega_over_gamma_half": 0.8109094835921659,
+    "stroboscopic": {
+      "phase_end_rad": -0.10111129843511237,
+      "early_phase_slope_rad_per_us": -0.0026331067300810512,
+      "phase_residual_max_rad_above_floor": 0.0,
+      "max_abs_imaginary_c": 0.1008931688827301,
+      "min_interval_rate_per_us": 1.185298944486311e-05,
+      "min_rate_interval_us": [
+        0.0,
+        38.4
+      ],
+      "backflow_c": 0.0,
+      "blp_pair_lower_bound": 0.0,
+      "distance_max_step_increase": 0.0
+    },
+    "grid": {
+      "phase_end_rad": -0.10111129843511237,
+      "early_phase_slope_rad_per_us": -0.0018510923085696127,
+      "phase_residual_max_rad_above_floor": 0.040555902461497984,
+      "max_abs_imaginary_c": 0.10261445101392068,
+      "min_interval_rate_per_us": -1.1102230246251496e-14,
+      "min_rate_interval_us": [
+        4.36,
+        4.4
+      ],
+      "backflow_c": 9.769962616701378e-15,
+      "blp_pair_lower_bound": 0.0,
+      "distance_max_step_increase": 0.0
+    }
+  },
+  {
+    "model": "two_level_A",
+    "zz_khz": 0.9,
+    "pattern": "XX",
+    "mode": "sync",
+    "pulses": 16,
+    "omega_over_gamma_half": 0.8007548741621359,
+    "stroboscopic": {
+      "phase_end_rad": -0.09983023797370563,
+      "early_phase_slope_rad_per_us": -0.0027336143734439638,
+      "phase_residual_max_rad_above_floor": 0.005140553966542574,
+      "max_abs_imaginary_c": 0.09961806939007858,
+      "min_interval_rate_per_us": 7.815759749499533e-07,
+      "min_rate_interval_us": [
+        0.0,
+        9.6
+      ],
+      "backflow_c": 0.0,
+      "blp_pair_lower_bound": 0.0,
+      "distance_max_step_increase": 0.0
+    },
+    "grid": {
+      "phase_end_rad": -0.09983023797370563,
+      "early_phase_slope_rad_per_us": -0.0027799684767764797,
+      "phase_residual_max_rad_above_floor": 0.00926915785708185,
+      "max_abs_imaginary_c": 0.10003645192485883,
+      "min_interval_rate_per_us": -5.5511151231257985e-15,
+      "min_rate_interval_us": [
+        1.12,
+        1.16
+      ],
+      "backflow_c": 2.6645352591003757e-15,
+      "blp_pair_lower_bound": 0.0,
+      "distance_max_step_increase": 0.0
+    }
+  },
+  {
+    "model": "two_level_A",
+    "zz_khz": 0.9,
+    "pattern": "XX",
+    "mode": "sync",
+    "pulses": 64,
+    "omega_over_gamma_half": 0.7604478712230821,
+    "stroboscopic": {
+      "phase_end_rad": -0.09464370573308034,
+      "early_phase_slope_rad_per_us": -0.002601224921084235,
+      "phase_residual_max_rad_above_floor": 0.00524333123655428,
+      "max_abs_imaginary_c": 0.09446157388391378,
+      "min_interval_rate_per_us": 5.526641007025164e-08,
+      "min_rate_interval_us": [
+        0.0,
+        2.4
+      ],
+      "backflow_c": 0.0,
+      "blp_pair_lower_bound": 0.0,
+      "distance_max_step_increase": 0.0
+    },
+    "grid": {
+      "phase_end_rad": -0.09464370573308034,
+      "early_phase_slope_rad_per_us": -0.002592888089133878,
+      "phase_residual_max_rad_above_floor": 0.005618434115810492,
+      "max_abs_imaginary_c": 0.09456394831150686,
+      "min_interval_rate_per_us": -5.5511151231257835e-15,
+      "min_rate_interval_us": [
+        0.2,
+        0.24
+      ],
+      "backflow_c": 6.661338147750939e-16,
+      "blp_pair_lower_bound": 0.0,
+      "distance_max_step_increase": 0.0
+    }
+  },
+  {
+    "model": "two_level_A",
+    "zz_khz": 0.9,
+    "pattern": "XX",
+    "mode": "staggered",
+    "pulses": 4,
+    "omega_over_gamma_half": 0.0037526654396569875,
+    "stroboscopic": {
+      "phase_end_rad": -0.001286114661750211,
+      "early_phase_slope_rad_per_us": -3.349256931641174e-05,
+      "phase_residual_max_rad_above_floor": 2.168404344971009e-19,
+      "max_abs_imaginary_c": 0.0012861049869389279,
+      "min_interval_rate_per_us": 1.8872023806729674e-07,
+      "min_rate_interval_us": [
+        0.0,
+        38.4
+      ],
+      "backflow_c": 0.0,
+      "blp_pair_lower_bound": 0.0,
+      "distance_max_step_increase": 0.0
+    },
+    "grid": {
+      "phase_end_rad": -0.001286114661750211,
+      "early_phase_slope_rad_per_us": 0.0018482994550719862,
+      "phase_residual_max_rad_above_floor": 0.07226081373651448,
+      "max_abs_imaginary_c": 0.026799393172311163,
+      "min_interval_rate_per_us": -4.669083828824411e-06,
+      "min_rate_interval_us": [
+        33.64,
+        33.68
+      ],
+      "backflow_c": 1.943062452547384e-05,
+      "blp_pair_lower_bound": 0.0,
+      "distance_max_step_increase": 0.0
+    }
+  },
+  {
+    "model": "two_level_A",
+    "zz_khz": 0.9,
+    "pattern": "XX",
+    "mode": "staggered",
+    "pulses": 16,
+    "omega_over_gamma_half": 0.01501315292424502,
+    "stroboscopic": {
+      "phase_end_rad": -0.001909127426049396,
+      "early_phase_slope_rad_per_us": -5.22890469537182e-05,
+      "phase_residual_max_rad_above_floor": 9.877197697338294e-05,
+      "max_abs_imaginary_c": 0.001909125155223847,
+      "min_interval_rate_per_us": 1.3353600598105053e-08,
+      "min_rate_interval_us": [
+        0.0,
+        9.6
+      ],
+      "backflow_c": 0.0,
+      "blp_pair_lower_bound": 0.0,
+      "distance_max_step_increase": 0.0
+    },
+    "grid": {
+      "phase_end_rad": -0.001909127426049396,
+      "early_phase_slope_rad_per_us": 0.00018607273107833688,
+      "phase_residual_max_rad_above_floor": 0.009054320299457531,
+      "max_abs_imaginary_c": 0.006658645713869708,
+      "min_interval_rate_per_us": -1.6408613847131523e-06,
+      "min_rate_interval_us": [
+        37.24,
+        37.28
+      ],
+      "backflow_c": 6.145348154795727e-06,
+      "blp_pair_lower_bound": 0.0,
+      "distance_max_step_increase": 0.0
+    }
+  },
+  {
+    "model": "two_level_A",
+    "zz_khz": 0.9,
+    "pattern": "XX",
+    "mode": "staggered",
+    "pulses": 64,
+    "omega_over_gamma_half": 0.02568038275311506,
+    "stroboscopic": {
+      "phase_end_rad": -5.586283014999439e-05,
+      "early_phase_slope_rad_per_us": -1.5420896039625059e-06,
+      "phase_residual_max_rad_above_floor": 3.353410642165833e-06,
+      "max_abs_imaginary_c": 5.5862527870049715e-05,
+      "min_interval_rate_per_us": 1.039018259395078e-08,
+      "min_rate_interval_us": [
+        0.0,
+        2.4
+      ],
+      "backflow_c": 0.0,
+      "blp_pair_lower_bound": 0.0,
+      "distance_max_step_increase": 0.0
+    },
+    "grid": {
+      "phase_end_rad": -5.586283014999439e-05,
+      "early_phase_slope_rad_per_us": 5.9742464809843296e-05,
+      "phase_residual_max_rad_above_floor": 0.002349973478847977,
+      "max_abs_imaginary_c": 0.0016955198673993118,
+      "min_interval_rate_per_us": -2.5293930560215213e-07,
+      "min_rate_interval_us": [
+        37.800000000000004,
+        37.84
+      ],
+      "backflow_c": 1.2620424112430584e-06,
+      "blp_pair_lower_bound": 0.0,
+      "distance_max_step_increase": 0.0
+    }
+  },
+  {
+    "model": "two_level_A",
+    "zz_khz": 0.9,
+    "pattern": "XXbar",
+    "mode": "N only",
+    "pulses": 4,
+    "omega_over_gamma_half": 0.0016033063774370207,
+    "stroboscopic": {
+      "phase_end_rad": 0.10854112522514361,
+      "early_phase_slope_rad_per_us": 0.0028265918027381154,
+      "phase_residual_max_rad_above_floor": 1.3877787807814457e-17,
+      "max_abs_imaginary_c": 0.10832721838593788,
+      "min_interval_rate_per_us": 2.1844063546687407e-07,
+      "min_rate_interval_us": [
+        0.0,
+        38.4
+      ],
+      "backflow_c": 0.0,
+      "blp_pair_lower_bound": 0.0,
+      "distance_max_step_increase": 0.0
+    },
+    "grid": {
+      "phase_end_rad": 0.10854112522514361,
+      "early_phase_slope_rad_per_us": 0.0018771166436967817,
+      "phase_residual_max_rad_above_floor": 0.04367107497391294,
+      "max_abs_imaginary_c": 0.10832721838593788,
+      "min_interval_rate_per_us": -9.247479355290008e-06,
+      "min_rate_interval_us": [
+        33.64,
+        33.68
+      ],
+      "backflow_c": 4.384822740066685e-05,
+      "blp_pair_lower_bound": 0.0,
+      "distance_max_step_increase": 0.0
+    }
+  },
+  {
+    "model": "two_level_A",
+    "zz_khz": 0.9,
+    "pattern": "XXbar",
+    "mode": "N only",
+    "pulses": 16,
+    "omega_over_gamma_half": 0.006419054114989646,
+    "stroboscopic": {
+      "phase_end_rad": 0.10856422289920713,
+      "early_phase_slope_rad_per_us": 0.0028271903588853904,
+      "phase_residual_max_rad_above_floor": 1.1311800814095552e-07,
+      "max_abs_imaginary_c": 0.10835099497353591,
+      "min_interval_rate_per_us": 1.613169050897555e-08,
+      "min_rate_interval_us": [
+        0.0,
+        9.6
+      ],
+      "backflow_c": 0.0,
+      "blp_pair_lower_bound": 0.0,
+      "distance_max_step_increase": 0.0
+    },
+    "grid": {
+      "phase_end_rad": 0.10856422289920713,
+      "early_phase_slope_rad_per_us": 0.00286748478281944,
+      "phase_residual_max_rad_above_floor": 0.004415439623700043,
+      "max_abs_imaginary_c": 0.10835099497353591,
+      "min_interval_rate_per_us": -2.2272584657433094e-06,
+      "min_rate_interval_us": [
+        37.24,
+        37.28
+      ],
+      "backflow_c": 1.0908386672392467e-05,
+      "blp_pair_lower_bound": 0.0,
+      "distance_max_step_increase": 0.0
+    }
+  },
+  {
+    "model": "two_level_A",
+    "zz_khz": 0.9,
+    "pattern": "XXbar",
+    "mode": "N only",
+    "pulses": 64,
+    "omega_over_gamma_half": 0.025680382753262686,
+    "stroboscopic": {
+      "phase_end_rad": 0.10856662024014496,
+      "early_phase_slope_rad_per_us": 0.0028273917394193,
+      "phase_residual_max_rad_above_floor": 5.222553556158416e-06,
+      "max_abs_imaginary_c": 0.10835288538850099,
+      "min_interval_rate_per_us": 1.0396032266694856e-08,
+      "min_rate_interval_us": [
+        0.0,
+        2.4
+      ],
+      "backflow_c": 0.0,
+      "blp_pair_lower_bound": 0.0,
+      "distance_max_step_increase": 0.0
+    },
+    "grid": {
+      "phase_end_rad": 0.10856662024014496,
+      "early_phase_slope_rad_per_us": 0.00282490216213969,
+      "phase_residual_max_rad_above_floor": 0.0007909726053991132,
+      "max_abs_imaginary_c": 0.10835288538850099,
+      "min_interval_rate_per_us": -5.205970366440909e-07,
+      "min_rate_interval_us": [
+        38.12,
+        38.160000000000004
+      ],
+      "backflow_c": 2.526767207466918e-06,
+      "blp_pair_lower_bound": 0.0,
+      "distance_max_step_increase": 0.0
+    }
+  },
+  {
+    "model": "two_level_A",
+    "zz_khz": 0.9,
+    "pattern": "XXbar",
+    "mode": "sync",
+    "pulses": 4,
+    "omega_over_gamma_half": 0.8109078937182933,
+    "stroboscopic": {
+      "phase_end_rad": -0.10111128548474302,
+      "early_phase_slope_rad_per_us": -0.002633106392831849,
+      "phase_residual_max_rad_above_floor": 1.3877787807814457e-17,
+      "max_abs_imaginary_c": 0.10089315801107099,
+      "min_interval_rate_per_us": 1.1852471491669317e-05,
+      "min_rate_interval_us": [
+        0.0,
+        38.4
+      ],
+      "backflow_c": 0.0,
+      "blp_pair_lower_bound": 0.0,
+      "distance_max_step_increase": 0.0
+    },
+    "grid": {
+      "phase_end_rad": -0.10111128548474302,
+      "early_phase_slope_rad_per_us": -0.0018510923085696127,
+      "phase_residual_max_rad_above_floor": 0.04055589001779003,
+      "max_abs_imaginary_c": 0.10261444069533131,
+      "min_interval_rate_per_us": -2.8821335704571556e-08,
+      "min_rate_interval_us": [
+        14.4,
+        14.44
+      ],
+      "backflow_c": 1.7273064090161938e-09,
+      "blp_pair_lower_bound": 0.0,
+      "distance_max_step_increase": 0.0
+    }
+  },
+  {
+    "model": "two_level_A",
+    "zz_khz": 0.9,
+    "pattern": "XXbar",
+    "mode": "sync",
+    "pulses": 16,
+    "omega_over_gamma_half": 0.8007291335630699,
+    "stroboscopic": {
+      "phase_end_rad": -0.0998301746898569,
+      "early_phase_slope_rad_per_us": -0.0027336130139659414,
+      "phase_residual_max_rad_above_floor": 0.005140565046435244,
+      "max_abs_imaginary_c": 0.09961803955517583,
+      "min_interval_rate_per_us": 7.792741719751125e-07,
+      "min_rate_interval_us": [
+        0.0,
+        9.6
+      ],
+      "backflow_c": 0.0,
+      "blp_pair_lower_bound": 0.0,
+      "distance_max_step_increase": 0.0
+    },
+    "grid": {
+      "phase_end_rad": -0.0998301746898569,
+      "early_phase_slope_rad_per_us": -0.0027799676952924624,
+      "phase_residual_max_rad_above_floor": 0.009269138689211212,
+      "max_abs_imaginary_c": 0.10003642420375194,
+      "min_interval_rate_per_us": -3.4030273374820495e-08,
+      "min_rate_interval_us": [
+        3.6,
+        3.64
+      ],
+      "backflow_c": 5.4993991582819035e-09,
+      "blp_pair_lower_bound": 0.0,
+      "distance_max_step_increase": 0.0
+    }
+  },
+  {
+    "model": "two_level_A",
+    "zz_khz": 0.9,
+    "pattern": "XXbar",
+    "mode": "sync",
+    "pulses": 64,
+    "omega_over_gamma_half": 0.7600140929025431,
+    "stroboscopic": {
+      "phase_end_rad": -0.09464329513673632,
+      "early_phase_slope_rad_per_us": -0.002601220195340197,
+      "phase_residual_max_rad_above_floor": 0.005243560364327243,
+      "max_abs_imaginary_c": 0.09446167231046788,
+      "min_interval_rate_per_us": 4.5807683129662444e-08,
+      "min_rate_interval_us": [
+        0.0,
+        2.4
+      ],
+      "backflow_c": 0.0,
+      "blp_pair_lower_bound": 0.0,
+      "distance_max_step_increase": 0.0
+    },
+    "grid": {
+      "phase_end_rad": -0.09464329513673632,
+      "early_phase_slope_rad_per_us": -0.002592886081505607,
+      "phase_residual_max_rad_above_floor": 0.00561854749667684,
+      "max_abs_imaginary_c": 0.09456405486282965,
+      "min_interval_rate_per_us": -1.8354027038844369e-07,
+      "min_rate_interval_us": [
+        37.480000000000004,
+        37.52
+      ],
+      "backflow_c": 7.860712458729324e-08,
+      "blp_pair_lower_bound": 0.0,
+      "distance_max_step_increase": 0.0
+    }
+  },
+  {
+    "model": "two_level_A",
+    "zz_khz": 0.9,
+    "pattern": "XXbar",
+    "mode": "staggered",
+    "pulses": 4,
+    "omega_over_gamma_half": 0.0033931986097459465,
+    "stroboscopic": {
+      "phase_end_rad": -0.0012861042944077845,
+      "early_phase_slope_rad_per_us": -3.349229933353606e-05,
+      "phase_residual_max_rad_above_floor": 0.0,
+      "max_abs_imaginary_c": 0.001286094646497472,
+      "min_interval_rate_per_us": 1.881772249122863e-07,
+      "min_rate_interval_us": [
+        0.0,
+        38.4
+      ],
+      "backflow_c": 0.0,
+      "blp_pair_lower_bound": 0.0,
+      "distance_max_step_increase": 0.0
+    },
+    "grid": {
+      "phase_end_rad": -0.0012861042944077845,
+      "early_phase_slope_rad_per_us": 0.0018482994550719862,
+      "phase_residual_max_rad_above_floor": 0.07226080336917205,
+      "max_abs_imaginary_c": 0.026799393172311163,
+      "min_interval_rate_per_us": -4.669105112189767e-06,
+      "min_rate_interval_us": [
+        33.64,
+        33.68
+      ],
+      "backflow_c": 1.9432997199975155e-05,
+      "blp_pair_lower_bound": 0.0,
+      "distance_max_step_increase": 0.0
+    }
+  },
+  {
+    "model": "two_level_A",
+    "zz_khz": 0.9,
+    "pattern": "XXbar",
+    "mode": "staggered",
+    "pulses": 16,
+    "omega_over_gamma_half": 0.013571749263008963,
+    "stroboscopic": {
+      "phase_end_rad": -0.0019090986277886949,
+      "early_phase_slope_rad_per_us": -5.2287762788104655e-05,
+      "phase_residual_max_rad_above_floor": 9.8751463274524e-05,
+      "max_abs_imaginary_c": 0.0019090969979711177,
+      "min_interval_rate_per_us": 3.5056067024909155e-09,
+      "min_rate_interval_us": [
+        28.8,
+        38.4
+      ],
+      "backflow_c": 0.0,
+      "blp_pair_lower_bound": 0.0,
+      "distance_max_step_increase": 0.0
+    },
+    "grid": {
+      "phase_end_rad": -0.0019090986277886949,
+      "early_phase_slope_rad_per_us": 0.00018607346853445256,
+      "phase_residual_max_rad_above_floor": 0.009054319819511672,
+      "max_abs_imaginary_c": 0.006658645713869708,
+      "min_interval_rate_per_us": -1.6408767211538332e-06,
+      "min_rate_interval_us": [
+        37.24,
+        37.28
+      ],
+      "backflow_c": 6.155063936641447e-06,
+      "blp_pair_lower_bound": 0.0,
+      "distance_max_step_increase": 0.0
+    }
+  },
+  {
+    "model": "two_level_A",
+    "zz_khz": 0.9,
+    "pattern": "XXbar",
+    "mode": "staggered",
+    "pulses": 64,
+    "omega_over_gamma_half": 4.2469099079190134e-05,
+    "stroboscopic": {
+      "phase_end_rad": -5.596242042368539e-05,
+      "early_phase_slope_rad_per_us": -1.5380988171502384e-06,
+      "phase_residual_max_rad_above_floor": 3.10057415488376e-06,
+      "max_abs_imaginary_c": 5.59624186250898e-05,
+      "min_interval_rate_per_us": 7.499340730806764e-10,
+      "min_rate_interval_us": [
+        36.0,
+        38.4
+      ],
+      "backflow_c": 0.0,
+      "blp_pair_lower_bound": 0.0,
+      "distance_max_step_increase": 0.0
+    },
+    "grid": {
+      "phase_end_rad": -5.596242042368539e-05,
+      "early_phase_slope_rad_per_us": 5.9743844095153604e-05,
+      "phase_residual_max_rad_above_floor": 0.002350126033677584,
+      "max_abs_imaginary_c": 0.0016955198673993118,
+      "min_interval_rate_per_us": -2.5449945624842676e-07,
+      "min_rate_interval_us": [
+        37.800000000000004,
+        37.84
+      ],
+      "backflow_c": 1.3032597259154954e-06,
+      "blp_pair_lower_bound": 0.0,
+      "distance_max_step_increase": 0.0
+    }
+  },
+  {
+    "model": "two_level_A",
+    "zz_khz": 0.9,
+    "pattern": "XY4",
+    "mode": "N only",
+    "pulses": 4,
+    "omega_over_gamma_half": 4.2747299604548496e-08,
+    "stroboscopic": {
+      "phase_end_rad": 0.10854114478832874,
+      "early_phase_slope_rad_per_us": 0.0028265923121960613,
+      "phase_residual_max_rad_above_floor": 1.3877787807814457e-17,
+      "max_abs_imaginary_c": 0.1083272400466574,
+      "min_interval_rate_per_us": 2.179086769084765e-07,
+      "min_rate_interval_us": [
+        0.0,
+        38.4
+      ],
+      "backflow_c": 0.0,
+      "blp_pair_lower_bound": 0.0,
+      "distance_max_step_increase": 0.0
+    },
+    "grid": {
+      "phase_end_rad": 0.10854114478832874,
+      "early_phase_slope_rad_per_us": 0.0018771166436967817,
+      "phase_residual_max_rad_above_floor": 0.043671094647116285,
+      "max_abs_imaginary_c": 0.1083272400466574,
+      "min_interval_rate_per_us": -9.24741311712456e-06,
+      "min_rate_interval_us": [
+        33.64,
+        33.68
+      ],
+      "backflow_c": 4.385024319020214e-05,
+      "blp_pair_lower_bound": 0.0,
+      "distance_max_step_increase": 0.0
+    }
+  },
+  {
+    "model": "two_level_A",
+    "zz_khz": 0.9,
+    "pattern": "XY4",
+    "mode": "N only",
+    "pulses": 16,
+    "omega_over_gamma_half": 1.7161248654012007e-07,
+    "stroboscopic": {
+      "phase_end_rad": 0.1085646191052996,
+      "early_phase_slope_rad_per_us": 0.0028271926281577347,
+      "phase_residual_max_rad_above_floor": 4.2218404260052633e-07,
+      "max_abs_imaginary_c": 0.10835142518289588,
+      "min_interval_rate_per_us": 1.3808468674930559e-08,
+      "min_rate_interval_us": [
+        28.8,
+        38.4
+      ],
+      "backflow_c": 0.0,
+      "blp_pair_lower_bound": 0.0,
+      "distance_max_step_increase": 0.0
+    },
+    "grid": {
+      "phase_end_rad": 0.1085646191052996,
+      "early_phase_slope_rad_per_us": 0.002867486174806448,
+      "phase_residual_max_rad_above_floor": 0.004415141862950722,
+      "max_abs_imaginary_c": 0.10835142518289588,
+      "min_interval_rate_per_us": -2.2262120673630377e-06,
+      "min_rate_interval_us": [
+        37.24,
+        37.28
+      ],
+      "backflow_c": 1.0917284241074299e-05,
+      "blp_pair_lower_bound": 0.0,
+      "distance_max_step_increase": 0.0
+    }
+  },
+  {
+    "model": "two_level_A",
+    "zz_khz": 0.9,
+    "pattern": "XY4",
+    "mode": "N only",
+    "pulses": 64,
+    "omega_over_gamma_half": 6.868957073471905e-07,
+    "stroboscopic": {
+      "phase_end_rad": 0.10857325171645144,
+      "early_phase_slope_rad_per_us": 0.0028274282171244984,
+      "phase_residual_max_rad_above_floor": 8.178870705699559e-09,
+      "max_abs_imaginary_c": 0.10836006060058877,
+      "min_interval_rate_per_us": 9.189498550945504e-10,
+      "min_rate_interval_us": [
+        36.0,
+        38.4
+      ],
+      "backflow_c": 0.0,
+      "blp_pair_lower_bound": 0.0,
+      "distance_max_step_increase": 0.0
+    },
+    "grid": {
+      "phase_end_rad": 0.10857325171645144,
+      "early_phase_slope_rad_per_us": 0.0028249360888977907,
+      "phase_residual_max_rad_above_floor": 0.0007909821048913815,
+      "max_abs_imaginary_c": 0.10836006060058877,
+      "min_interval_rate_per_us": -5.040033984141967e-07,
+      "min_rate_interval_us": [
+        38.12,
+        38.160000000000004
+      ],
+      "backflow_c": 2.564264454441023e-06,
+      "blp_pair_lower_bound": 0.0,
+      "distance_max_step_increase": 0.0
+    }
+  },
+  {
+    "model": "two_level_A",
+    "zz_khz": 0.9,
+    "pattern": "XY4",
+    "mode": "sync",
+    "pulses": 4,
+    "omega_over_gamma_half": 0.8109078940164399,
+    "stroboscopic": {
+      "phase_end_rad": -0.10111129183263291,
+      "early_phase_slope_rad_per_us": -0.0026331065581414823,
+      "phase_residual_max_rad_above_floor": 0.0,
+      "max_abs_imaginary_c": 0.10089316431898829,
+      "min_interval_rate_per_us": 1.1852472699034023e-05,
+      "min_rate_interval_us": [
+        0.0,
+        38.4
+      ],
+      "backflow_c": 0.0,
+      "blp_pair_lower_bound": 0.0,
+      "distance_max_step_increase": 0.0
+    },
+    "grid": {
+      "phase_end_rad": -0.10111129183263291,
+      "early_phase_slope_rad_per_us": -0.0018510923085696127,
+      "phase_residual_max_rad_above_floor": 0.04055589601024005,
+      "max_abs_imaginary_c": 0.10261444664099671,
+      "min_interval_rate_per_us": -3.2935892548155006e-08,
+      "min_rate_interval_us": [
+        33.6,
+        33.64
+      ],
+      "backflow_c": 2.187212189141974e-09,
+      "blp_pair_lower_bound": 0.0,
+      "distance_max_step_increase": 0.0
+    }
+  },
+  {
+    "model": "two_level_A",
+    "zz_khz": 0.9,
+    "pattern": "XY4",
+    "mode": "sync",
+    "pulses": 16,
+    "omega_over_gamma_half": 0.8007291338299816,
+    "stroboscopic": {
+      "phase_end_rad": -0.09983021078796311,
+      "early_phase_slope_rad_per_us": -0.0027336137367340837,
+      "phase_residual_max_rad_above_floor": 0.005140556702625698,
+      "max_abs_imaginary_c": 0.09961807560878236,
+      "min_interval_rate_per_us": 7.79274605902089e-07,
+      "min_rate_interval_us": [
+        0.0,
+        9.6
+      ],
+      "backflow_c": 0.0,
+      "blp_pair_lower_bound": 0.0,
+      "distance_max_step_increase": 0.0
+    },
+    "grid": {
+      "phase_end_rad": -0.09983021078796311,
+      "early_phase_slope_rad_per_us": -0.0027799676582964217,
+      "phase_residual_max_rad_above_floor": 0.009269154265814997,
+      "max_abs_imaginary_c": 0.10003645915451452,
+      "min_interval_rate_per_us": -3.544413180300049e-08,
+      "min_rate_interval_us": [
+        8.4,
+        8.44
+      ],
+      "backflow_c": 9.938670997300392e-09,
+      "blp_pair_lower_bound": 0.0,
+      "distance_max_step_increase": 0.0
+    }
+  },
+  {
+    "model": "two_level_A",
+    "zz_khz": 0.9,
+    "pattern": "XY4",
+    "mode": "sync",
+    "pulses": 64,
+    "omega_over_gamma_half": 0.7600140931239967,
+    "stroboscopic": {
+      "phase_end_rad": -0.09464356862986167,
+      "early_phase_slope_rad_per_us": -0.002601223310837979,
+      "phase_residual_max_rad_above_floor": 0.005243406506316703,
+      "max_abs_imaginary_c": 0.09446194593654436,
+      "min_interval_rate_per_us": 4.580838034979856e-08,
+      "min_rate_interval_us": [
+        0.0,
+        2.4
+      ],
+      "backflow_c": 0.0,
+      "blp_pair_lower_bound": 0.0,
+      "distance_max_step_increase": 0.0
+    },
+    "grid": {
+      "phase_end_rad": -0.09464356862986167,
+      "early_phase_slope_rad_per_us": -0.002592886313693952,
+      "phase_residual_max_rad_above_floor": 0.0056184950764434916,
+      "max_abs_imaginary_c": 0.09456432452416569,
+      "min_interval_rate_per_us": -3.5696836982366114e-08,
+      "min_rate_interval_us": [
+        2.08,
+        2.12
+      ],
+      "backflow_c": 4.091245342507932e-08,
+      "blp_pair_lower_bound": 0.0,
+      "distance_max_step_increase": 0.0
+    }
+  },
+  {
+    "model": "two_level_A",
+    "zz_khz": 0.9,
+    "pattern": "XY4",
+    "mode": "staggered",
+    "pulses": 4,
+    "omega_over_gamma_half": 0.0033929200587201926,
+    "stroboscopic": {
+      "phase_end_rad": -0.0012861093844752705,
+      "early_phase_slope_rad_per_us": -3.349243188737684e-05,
+      "phase_residual_max_rad_above_floor": 0.0,
+      "max_abs_imaginary_c": 0.0012860997360164257,
+      "min_interval_rate_per_us": 1.8818750190764624e-07,
+      "min_rate_interval_us": [
+        0.0,
+        38.4
+      ],
+      "backflow_c": 0.0,
+      "blp_pair_lower_bound": 0.0,
+      "distance_max_step_increase": 0.0
+    },
+    "grid": {
+      "phase_end_rad": -0.0012861093844752705,
+      "early_phase_slope_rad_per_us": 0.0018482994550719862,
+      "phase_residual_max_rad_above_floor": 0.07226080845923953,
+      "max_abs_imaginary_c": 0.026799393172311163,
+      "min_interval_rate_per_us": -4.669093953203867e-06,
+      "min_rate_interval_us": [
+        33.64,
+        33.68
+      ],
+      "backflow_c": 1.9432719774670204e-05,
+      "blp_pair_lower_bound": 0.0,
+      "distance_max_step_increase": 0.0
+    }
+  },
+  {
+    "model": "two_level_A",
+    "zz_khz": 0.9,
+    "pattern": "XY4",
+    "mode": "staggered",
+    "pulses": 16,
+    "omega_over_gamma_half": 0.013571680234474979,
+    "stroboscopic": {
+      "phase_end_rad": -0.0019091211839593206,
+      "early_phase_slope_rad_per_us": -5.2288450924102336e-05,
+      "phase_residual_max_rad_above_floor": 9.875533152620911e-05,
+      "max_abs_imaginary_c": 0.0019091195533362591,
+      "min_interval_rate_per_us": 3.514729524068746e-09,
+      "min_rate_interval_us": [
+        28.8,
+        38.4
+      ],
+      "backflow_c": 0.0,
+      "blp_pair_lower_bound": 0.0,
+      "distance_max_step_increase": 0.0
+    },
+    "grid": {
+      "phase_end_rad": -0.0019091211839593206,
+      "early_phase_slope_rad_per_us": 0.00018607352529931713,
+      "phase_residual_max_rad_above_floor": 0.009054344555453099,
+      "max_abs_imaginary_c": 0.006658645713869708,
+      "min_interval_rate_per_us": -1.6408259067640123e-06,
+      "min_rate_interval_us": [
+        37.24,
+        37.28
+      ],
+      "backflow_c": 6.15493034428205e-06,
+      "blp_pair_lower_bound": 0.0,
+      "distance_max_step_increase": 0.0
+    }
+  },
+  {
+    "model": "two_level_A",
+    "zz_khz": 0.9,
+    "pattern": "XY4",
+    "mode": "staggered",
+    "pulses": 64,
+    "omega_over_gamma_half": 4.212929367434661e-14,
+    "stroboscopic": {
+      "phase_end_rad": -5.605403161582694e-05,
+      "early_phase_slope_rad_per_us": -1.5409312594872993e-06,
+      "phase_residual_max_rad_above_floor": 3.1177287484853485e-06,
+      "max_abs_imaginary_c": 5.605402979091051e-05,
+      "min_interval_rate_per_us": 7.594484999635488e-10,
+      "min_rate_interval_us": [
+        36.0,
+        38.4
+      ],
+      "backflow_c": 0.0,
+      "blp_pair_lower_bound": 0.0,
+      "distance_max_step_increase": 0.0
+    },
+    "grid": {
+      "phase_end_rad": -5.605403161582694e-05,
+      "early_phase_slope_rad_per_us": 5.9743853049607535e-05,
+      "phase_residual_max_rad_above_floor": 0.0023502179887207562,
+      "max_abs_imaginary_c": 0.0016955198673993118,
+      "min_interval_rate_per_us": -2.541911834571593e-07,
+      "min_rate_interval_us": [
+        37.800000000000004,
+        37.84
+      ],
+      "backflow_c": 1.3027007238486377e-06,
+      "blp_pair_lower_bound": 0.0,
+      "distance_max_step_increase": 0.0
+    }
+  },
+  {
+    "model": "two_level_A",
+    "zz_khz": 54.0,
+    "pattern": "XX",
+    "mode": "N only",
+    "pulses": 4,
+    "omega_over_gamma_half": 0.09611214357821063,
+    "stroboscopic": {
+      "phase_end_rad": 0.23003575049176608,
+      "early_phase_slope_rad_per_us": 0.005990514335723075,
+      "phase_residual_max_rad_above_floor": 2.7755575615628914e-17,
+      "max_abs_imaginary_c": 0.22206301561765365,
+      "min_interval_rate_per_us": 0.0006885031620401719,
+      "min_rate_interval_us": [
+        0.0,
+        38.4
+      ],
+      "backflow_c": 0.0,
+      "blp_pair_lower_bound": 0.0,
+      "distance_max_step_increase": 0.0
+    },
+    "grid": {
+      "phase_end_rad": 6.513221057671353,
+      "early_phase_slope_rad_per_us": 0.11273528099801679,
+      "phase_residual_max_rad_above_floor": 2.6796877239908685,
+      "max_abs_imaginary_c": 0.9940472288937277,
+      "min_interval_rate_per_us": -0.014366349652488205,
+      "min_rate_interval_us": [
+        33.64,
+        33.68
+      ],
+      "backflow_c": 0.07824427428636072,
+      "blp_pair_lower_bound": 0.02112252695566441,
+      "distance_max_step_increase": 0.0002881637912111046
+    }
+  },
+  {
+    "model": "two_level_A",
+    "zz_khz": 54.0,
+    "pattern": "XX",
+    "mode": "N only",
+    "pulses": 16,
+    "omega_over_gamma_half": 0.1516241491906082,
+    "stroboscopic": {
+      "phase_end_rad": 6.513837956138111,
+      "early_phase_slope_rad_per_us": 0.16963047717564395,
+      "phase_residual_max_rad_above_floor": 2.7632593383231097e-05,
+      "max_abs_imaginary_c": 0.9978538266759767,
+      "min_interval_rate_per_us": 5.056626420680735e-05,
+      "min_rate_interval_us": [
+        0.0,
+        9.6
+      ],
+      "backflow_c": 0.0,
+      "blp_pair_lower_bound": 0.0,
+      "distance_max_step_increase": 0.0
+    },
+    "grid": {
+      "phase_end_rad": 6.513837956138111,
+      "early_phase_slope_rad_per_us": 0.17205522574619794,
+      "phase_residual_max_rad_above_floor": 0.26619426001919955,
+      "max_abs_imaginary_c": 0.9985211855140319,
+      "min_interval_rate_per_us": -0.0076881724467179075,
+      "min_rate_interval_us": [
+        37.24,
+        37.28
+      ],
+      "backflow_c": 0.03774971140667116,
+      "blp_pair_lower_bound": 0.0009938327656674462,
+      "distance_max_step_increase": 8.225885527690657e-05
+    }
+  },
+  {
+    "model": "two_level_A",
+    "zz_khz": 54.0,
+    "pattern": "XX",
+    "mode": "N only",
+    "pulses": 64,
+    "omega_over_gamma_half": 0.15263773954613713,
+    "stroboscopic": {
+      "phase_end_rad": 6.514340934015561,
+      "early_phase_slope_rad_per_us": 0.16964416944952232,
+      "phase_residual_max_rad_above_floor": 4.827153904152226e-06,
+      "max_abs_imaginary_c": 0.9982867783587795,
+      "min_interval_rate_per_us": 3.604782110482613e-06,
+      "min_rate_interval_us": [
+        0.0,
+        2.4
+      ],
+      "backflow_c": 0.0,
+      "blp_pair_lower_bound": 0.0,
+      "distance_max_step_increase": 0.0
+    },
+    "grid": {
+      "phase_end_rad": 6.514340934015561,
+      "early_phase_slope_rad_per_us": 0.16949542293924486,
+      "phase_residual_max_rad_above_floor": 0.047458718422988565,
+      "max_abs_imaginary_c": 0.9999311920580333,
+      "min_interval_rate_per_us": -0.0018090630148454062,
+      "min_rate_interval_us": [
+        38.12,
+        38.160000000000004
+      ],
+      "backflow_c": 0.009123231456895975,
+      "blp_pair_lower_bound": 0.0,
+      "distance_max_step_increase": 0.0
+    }
+  },
+  {
+    "model": "two_level_A",
+    "zz_khz": 54.0,
+    "pattern": "XX",
+    "mode": "sync",
+    "pulses": 4,
+    "omega_over_gamma_half": 1.5305719565052471,
+    "stroboscopic": {
+      "phase_end_rad": -0.21269014343367193,
+      "early_phase_slope_rad_per_us": -0.005538805818585207,
+      "phase_residual_max_rad_above_floor": 2.7755575615628914e-17,
+      "max_abs_imaginary_c": 0.18906386163662534,
+      "min_interval_rate_per_us": 0.002869807626295628,
+      "min_rate_interval_us": [
+        0.0,
+        38.4
+      ],
+      "backflow_c": 0.0,
+      "blp_pair_lower_bound": 0.0,
+      "distance_max_step_increase": 0.0
+    },
+    "grid": {
+      "phase_end_rad": -6.4958754506132586,
+      "early_phase_slope_rad_per_us": -0.11117377284645041,
+      "phase_residual_max_rad_above_floor": 2.705635092281395,
+      "max_abs_imaginary_c": 0.9939062888176908,
+      "min_interval_rate_per_us": -0.006958437814435068,
+      "min_rate_interval_us": [
+        23.36,
+        23.400000000000002
+      ],
+      "backflow_c": 0.037503085113371415,
+      "blp_pair_lower_bound": 0.004163593494954432,
+      "distance_max_step_increase": 6.093105834137358e-05
+    }
+  },
+  {
+    "model": "two_level_A",
+    "zz_khz": 54.0,
+    "pattern": "XX",
+    "mode": "sync",
+    "pulses": 16,
+    "omega_over_gamma_half": 46.20266000569558,
+    "stroboscopic": {
+      "phase_end_rad": -6.405486321476564,
+      "early_phase_slope_rad_per_us": -0.16561077925610312,
+      "phase_residual_max_rad_above_floor": 0.046032398042204825,
+      "max_abs_imaginary_c": 0.9827101193652507,
+      "min_interval_rate_per_us": 0.0015384073108209492,
+      "min_rate_interval_us": [
+        28.8,
+        38.4
+      ],
+      "backflow_c": 0.0,
+      "blp_pair_lower_bound": 0.0,
+      "distance_max_step_increase": 0.0
+    },
+    "grid": {
+      "phase_end_rad": -6.405486321476564,
+      "early_phase_slope_rad_per_us": -0.1677248933360002,
+      "phase_residual_max_rad_above_floor": 0.2511787768106162,
+      "max_abs_imaginary_c": 0.9874688410691919,
+      "min_interval_rate_per_us": -0.0003755531110278484,
+      "min_rate_interval_us": [
+        27.6,
+        27.64
+      ],
+      "backflow_c": 0.0003514636447621289,
+      "blp_pair_lower_bound": 0.0,
+      "distance_max_step_increase": 0.0
+    }
+  },
+  {
+    "model": "two_level_A",
+    "zz_khz": 54.0,
+    "pattern": "XX",
+    "mode": "sync",
+    "pulses": 64,
+    "omega_over_gamma_half": 45.62672332746816,
+    "stroboscopic": {
+      "phase_end_rad": -6.082825056926254,
+      "early_phase_slope_rad_per_us": -0.15719661247424788,
+      "phase_residual_max_rad_above_floor": 0.046475137915135356,
+      "max_abs_imaginary_c": 0.9810442189604757,
+      "min_interval_rate_per_us": 6.893477712805364e-05,
+      "min_rate_interval_us": [
+        19.2,
+        21.6
+      ],
+      "backflow_c": 0.0,
+      "blp_pair_lower_bound": 0.0,
+      "distance_max_step_increase": 0.0
+    },
+    "grid": {
+      "phase_end_rad": -6.082825056926253,
+      "early_phase_slope_rad_per_us": -0.15654304674133027,
+      "phase_residual_max_rad_above_floor": 0.11520252015262145,
+      "max_abs_imaginary_c": 0.9820612109374192,
+      "min_interval_rate_per_us": -0.0020588431781298857,
+      "min_rate_interval_us": [
+        29.68,
+        29.72
+      ],
+      "backflow_c": 0.0016021608145780908,
+      "blp_pair_lower_bound": 0.0,
+      "distance_max_step_increase": 0.0
+    }
+  },
+  {
+    "model": "two_level_A",
+    "zz_khz": 54.0,
+    "pattern": "XX",
+    "mode": "staggered",
+    "pulses": 4,
+    "omega_over_gamma_half": 0.20364370427461212,
+    "stroboscopic": {
+      "phase_end_rad": -0.06828081237354022,
+      "early_phase_slope_rad_per_us": -0.0017781461555609432,
+      "phase_residual_max_rad_above_floor": 0.0,
+      "max_abs_imaginary_c": 0.0666480200698492,
+      "min_interval_rate_per_us": 0.0006100596365850811,
+      "min_rate_interval_us": [
+        0.0,
+        38.4
+      ],
+      "backflow_c": 0.0,
+      "blp_pair_lower_bound": 0.0,
+      "distance_max_step_increase": 0.0
+    },
+    "grid": {
+      "phase_end_rad": -0.06828081237354022,
+      "early_phase_slope_rad_per_us": 0.1109951443152594,
+      "phase_residual_max_rad_above_floor": 4.330494354079502,
+      "max_abs_imaginary_c": 0.9940472288937277,
+      "min_interval_rate_per_us": -0.014070123747404172,
+      "min_rate_interval_us": [
+        33.64,
+        33.68
+      ],
+      "backflow_c": 0.05951452369318566,
+      "blp_pair_lower_bound": 0.010928382837920747,
+      "distance_max_step_increase": 0.0002914569959799884
+    }
+  },
+  {
+    "model": "two_level_A",
+    "zz_khz": 54.0,
+    "pattern": "XX",
+    "mode": "staggered",
+    "pulses": 16,
+    "omega_over_gamma_half": 0.8879386038456861,
+    "stroboscopic": {
+      "phase_end_rad": -0.11414431955462517,
+      "early_phase_slope_rad_per_us": -0.003130763061258092,
+      "phase_residual_max_rad_above_floor": 0.006076981997685554,
+      "max_abs_imaginary_c": 0.11367452140534963,
+      "min_interval_rate_per_us": 4.56167068507457e-05,
+      "min_rate_interval_us": [
+        9.6,
+        19.2
+      ],
+      "backflow_c": 0.0,
+      "blp_pair_lower_bound": 0.0,
+      "distance_max_step_increase": 0.0
+    },
+    "grid": {
+      "phase_end_rad": -0.11414431955462517,
+      "early_phase_slope_rad_per_us": 0.011165928461411618,
+      "phase_residual_max_rad_above_floor": 0.5429159724728313,
+      "max_abs_imaginary_c": 0.3889425848815811,
+      "min_interval_rate_per_us": -0.005873402579954643,
+      "min_rate_interval_us": [
+        37.24,
+        37.28
+      ],
+      "backflow_c": 0.022048136913045413,
+      "blp_pair_lower_bound": 4.246939011953721e-05,
+      "distance_max_step_increase": 2.284896252380264e-05
+    }
+  },
+  {
+    "model": "two_level_A",
+    "zz_khz": 54.0,
+    "pattern": "XX",
+    "mode": "staggered",
+    "pulses": 64,
+    "omega_over_gamma_half": 1.5332452845289062,
+    "stroboscopic": {
+      "phase_end_rad": -0.0015406282591034052,
+      "early_phase_slope_rad_per_us": -8.153690807771197e-05,
+      "phase_residual_max_rad_above_floor": 0.0015903890110807344,
+      "max_abs_imaginary_c": 0.0015277459415128842,
+      "min_interval_rate_per_us": 3.707012030724546e-05,
+      "min_rate_interval_us": [
+        0.0,
+        2.4
+      ],
+      "backflow_c": 0.0,
+      "blp_pair_lower_bound": 0.0,
+      "distance_max_step_increase": 0.0
+    },
+    "grid": {
+      "phase_end_rad": -0.0015406282591034052,
+      "early_phase_slope_rad_per_us": 0.0035921505922821744,
+      "phase_residual_max_rad_above_floor": 0.13947921100273888,
+      "max_abs_imaginary_c": 0.10155518728642525,
+      "min_interval_rate_per_us": -0.0010972324251634828,
+      "min_rate_interval_us": [
+        38.12,
+        38.160000000000004
+      ],
+      "backflow_c": 0.004416605411582175,
+      "blp_pair_lower_bound": 0.0,
+      "distance_max_step_increase": 0.0
+    }
+  },
+  {
+    "model": "two_level_A",
+    "zz_khz": 54.0,
+    "pattern": "XXbar",
+    "mode": "N only",
+    "pulses": 4,
+    "omega_over_gamma_half": 0.0053616529603101246,
+    "stroboscopic": {
+      "phase_end_rad": 0.23003248707100038,
+      "early_phase_slope_rad_per_us": 0.005990429350807301,
+      "phase_residual_max_rad_above_floor": 2.7755575615628914e-17,
+      "max_abs_imaginary_c": 0.22207670377383523,
+      "min_interval_rate_per_us": 0.0006865350754264815,
+      "min_rate_interval_us": [
+        0.0,
+        38.4
+      ],
+      "backflow_c": 0.0,
+      "blp_pair_lower_bound": 0.0,
+      "distance_max_step_increase": 0.0
+    },
+    "grid": {
+      "phase_end_rad": 6.513217794250586,
+      "early_phase_slope_rad_per_us": 0.11273528099801679,
+      "phase_residual_max_rad_above_floor": 2.679685499085603,
+      "max_abs_imaginary_c": 0.9940472288937277,
+      "min_interval_rate_per_us": -0.014365913811595661,
+      "min_rate_interval_us": [
+        33.64,
+        33.68
+      ],
+      "backflow_c": 0.07825520831868082,
+      "blp_pair_lower_bound": 0.021122542123455768,
+      "distance_max_step_increase": 0.0002881723149401605
+    }
+  },
+  {
+    "model": "two_level_A",
+    "zz_khz": 54.0,
+    "pattern": "XXbar",
+    "mode": "N only",
+    "pulses": 16,
+    "omega_over_gamma_half": 0.3540528147195056,
+    "stroboscopic": {
+      "phase_end_rad": 6.513922739432674,
+      "early_phase_slope_rad_per_us": 0.16963334656922952,
+      "phase_residual_max_rad_above_floor": 2.23117426134678e-06,
+      "max_abs_imaginary_c": 0.9977967243441309,
+      "min_interval_rate_per_us": 5.6361725875521106e-05,
+      "min_rate_interval_us": [
+        0.0,
+        9.6
+      ],
+      "backflow_c": 0.0,
+      "blp_pair_lower_bound": 0.0,
+      "distance_max_step_increase": 0.0
+    },
+    "grid": {
+      "phase_end_rad": 6.513922739432674,
+      "early_phase_slope_rad_per_us": 0.17205690872085613,
+      "phase_residual_max_rad_above_floor": 0.26625893204199613,
+      "max_abs_imaginary_c": 0.998493159008556,
+      "min_interval_rate_per_us": -0.007695468898933051,
+      "min_rate_interval_us": [
+        37.24,
+        37.28
+      ],
+      "backflow_c": 0.037750768532594736,
+      "blp_pair_lower_bound": 0.0009972126167842044,
+      "distance_max_step_increase": 8.242843801320454e-05
+    }
+  },
+  {
+    "model": "two_level_A",
+    "zz_khz": 54.0,
+    "pattern": "XXbar",
+    "mode": "N only",
+    "pulses": 64,
+    "omega_over_gamma_half": 1.533245363504867,
+    "stroboscopic": {
+      "phase_end_rad": 6.514052937386521,
+      "early_phase_slope_rad_per_us": 0.16964516748011582,
+      "phase_residual_max_rad_above_floor": 0.0003214938499267461,
+      "max_abs_imaginary_c": 0.9970238277171097,
+      "min_interval_rate_per_us": 3.7089960367624926e-05,
+      "min_rate_interval_us": [
+        0.0,
+        2.4
+      ],
+      "backflow_c": 0.0,
+      "blp_pair_lower_bound": 0.0,
+      "distance_max_step_increase": 0.0
+    },
+    "grid": {
+      "phase_end_rad": 6.514052937386521,
+      "early_phase_slope_rad_per_us": 0.1694950219791828,
+      "phase_residual_max_rad_above_floor": 0.04745860615417119,
+      "max_abs_imaginary_c": 0.9988224157109379,
+      "min_interval_rate_per_us": -0.0018812125069420623,
+      "min_rate_interval_us": [
+        38.12,
+        38.160000000000004
+      ],
+      "backflow_c": 0.009017936190898745,
+      "blp_pair_lower_bound": 0.0,
+      "distance_max_step_increase": 0.0
+    }
+  },
+  {
+    "model": "two_level_A",
+    "zz_khz": 54.0,
+    "pattern": "XXbar",
+    "mode": "sync",
+    "pulses": 4,
+    "omega_over_gamma_half": 1.5305722035505613,
+    "stroboscopic": {
+      "phase_end_rad": -0.21268806737947482,
+      "early_phase_slope_rad_per_us": -0.005538751754673824,
+      "phase_residual_max_rad_above_floor": 2.7755575615628914e-17,
+      "max_abs_imaginary_c": 0.18906189910724797,
+      "min_interval_rate_per_us": 0.0028698275989480484,
+      "min_rate_interval_us": [
+        0.0,
+        38.4
+      ],
+      "backflow_c": 0.0,
+      "blp_pair_lower_bound": 0.0,
+      "distance_max_step_increase": 0.0
+    },
+    "grid": {
+      "phase_end_rad": -6.495873374559061,
+      "early_phase_slope_rad_per_us": -0.11117377284645041,
+      "phase_residual_max_rad_above_floor": 2.705634159714516,
+      "max_abs_imaginary_c": 0.9939062888176908,
+      "min_interval_rate_per_us": -0.0069580022918092925,
+      "min_rate_interval_us": [
+        23.36,
+        23.400000000000002
+      ],
+      "backflow_c": 0.037504403000309106,
+      "blp_pair_lower_bound": 0.004159475401212864,
+      "distance_max_step_increase": 6.091498490767844e-05
+    }
+  },
+  {
+    "model": "two_level_A",
+    "zz_khz": 54.0,
+    "pattern": "XXbar",
+    "mode": "sync",
+    "pulses": 16,
+    "omega_over_gamma_half": 46.204579574644555,
+    "stroboscopic": {
+      "phase_end_rad": -6.405482481214832,
+      "early_phase_slope_rad_per_us": -0.16560409991261682,
+      "phase_residual_max_rad_above_floor": 0.04628504457034577,
+      "max_abs_imaginary_c": 0.9827371157161346,
+      "min_interval_rate_per_us": 0.0015377865179182508,
+      "min_rate_interval_us": [
+        28.8,
+        38.4
+      ],
+      "backflow_c": 0.0,
+      "blp_pair_lower_bound": 0.0,
+      "distance_max_step_increase": 0.0
+    },
+    "grid": {
+      "phase_end_rad": -6.405482481214831,
+      "early_phase_slope_rad_per_us": -0.16772061838213578,
+      "phase_residual_max_rad_above_floor": 0.25103263050775837,
+      "max_abs_imaginary_c": 0.9874835204235698,
+      "min_interval_rate_per_us": -0.0003863183593152699,
+      "min_rate_interval_us": [
+        20.400000000000002,
+        20.44
+      ],
+      "backflow_c": 0.00033438231891258496,
+      "blp_pair_lower_bound": 0.0,
+      "distance_max_step_increase": 0.0
+    }
+  },
+  {
+    "model": "two_level_A",
+    "zz_khz": 54.0,
+    "pattern": "XXbar",
+    "mode": "sync",
+    "pulses": 64,
+    "omega_over_gamma_half": 45.600440688368934,
+    "stroboscopic": {
+      "phase_end_rad": -6.082760595840334,
+      "early_phase_slope_rad_per_us": -0.15710818583987396,
+      "phase_residual_max_rad_above_floor": 0.049806259589174395,
+      "max_abs_imaginary_c": 0.9811562713783751,
+      "min_interval_rate_per_us": 5.126321369298329e-05,
+      "min_rate_interval_us": [
+        19.2,
+        21.6
+      ],
+      "backflow_c": 0.0,
+      "blp_pair_lower_bound": 0.0,
+      "distance_max_step_increase": 0.0
+    },
+    "grid": {
+      "phase_end_rad": -6.082760595840334,
+      "early_phase_slope_rad_per_us": -0.1564615531286095,
+      "phase_residual_max_rad_above_floor": 0.11822779049446286,
+      "max_abs_imaginary_c": 0.9822718513897369,
+      "min_interval_rate_per_us": -0.0004891277369403514,
+      "min_rate_interval_us": [
+        19.48,
+        19.52
+      ],
+      "backflow_c": 0.0003720956126096464,
+      "blp_pair_lower_bound": 0.0,
+      "distance_max_step_increase": 0.0
+    }
+  },
+  {
+    "model": "two_level_A",
+    "zz_khz": 54.0,
+    "pattern": "XXbar",
+    "mode": "staggered",
+    "pulses": 4,
+    "omega_over_gamma_half": 0.22512277246387252,
+    "stroboscopic": {
+      "phase_end_rad": -0.0682785422270232,
+      "early_phase_slope_rad_per_us": -0.0017780870371620625,
+      "phase_residual_max_rad_above_floor": 0.0,
+      "max_abs_imaginary_c": 0.06664076416715438,
+      "min_interval_rate_per_us": 0.0006120304396878613,
+      "min_rate_interval_us": [
+        0.0,
+        38.4
+      ],
+      "backflow_c": 0.0,
+      "blp_pair_lower_bound": 0.0,
+      "distance_max_step_increase": 0.0
+    },
+    "grid": {
+      "phase_end_rad": -0.0682785422270232,
+      "early_phase_slope_rad_per_us": 0.1109951443152594,
+      "phase_residual_max_rad_above_floor": 4.330492083932985,
+      "max_abs_imaginary_c": 0.9940472288937277,
+      "min_interval_rate_per_us": -0.01404605930471242,
+      "min_rate_interval_us": [
+        33.64,
+        33.68
+      ],
+      "backflow_c": 0.05944007917363581,
+      "blp_pair_lower_bound": 0.010889430415163548,
+      "distance_max_step_increase": 0.00029066595163473874
+    }
+  },
+  {
+    "model": "two_level_A",
+    "zz_khz": 54.0,
+    "pattern": "XXbar",
+    "mode": "staggered",
+    "pulses": 16,
+    "omega_over_gamma_half": 0.8282895632760913,
+    "stroboscopic": {
+      "phase_end_rad": -0.1148784515227993,
+      "early_phase_slope_rad_per_us": -0.003136531890770576,
+      "phase_residual_max_rad_above_floor": 0.005564373082790813,
+      "max_abs_imaginary_c": 0.11450902468977209,
+      "min_interval_rate_per_us": 1.8077714211748397e-05,
+      "min_rate_interval_us": [
+        28.8,
+        38.4
+      ],
+      "backflow_c": 0.0,
+      "blp_pair_lower_bound": 0.0,
+      "distance_max_step_increase": 0.0
+    },
+    "grid": {
+      "phase_end_rad": -0.1148784515227993,
+      "early_phase_slope_rad_per_us": 0.011162415187407413,
+      "phase_residual_max_rad_above_floor": 0.5435151947192439,
+      "max_abs_imaginary_c": 0.3889425848815811,
+      "min_interval_rate_per_us": -0.005746152118712525,
+      "min_rate_interval_us": [
+        37.24,
+        37.28
+      ],
+      "backflow_c": 0.021671066289420615,
+      "blp_pair_lower_bound": 2.946709428741645e-05,
+      "distance_max_step_increase": 1.869118760677857e-05
+    }
+  },
+  {
+    "model": "two_level_A",
+    "zz_khz": 54.0,
+    "pattern": "XXbar",
+    "mode": "staggered",
+    "pulses": 64,
+    "omega_over_gamma_half": 0.152636960825065,
+    "stroboscopic": {
+      "phase_end_rad": -0.005147573312444685,
+      "early_phase_slope_rad_per_us": -0.00010312851355341829,
+      "phase_residual_max_rad_above_floor": 0.0011874383919934228,
+      "max_abs_imaginary_c": 0.0051460536297089875,
+      "min_interval_rate_per_us": 3.582646902832953e-06,
+      "min_rate_interval_us": [
+        0.0,
+        2.4
+      ],
+      "backflow_c": 0.0,
+      "blp_pair_lower_bound": 0.0,
+      "distance_max_step_increase": 0.0
+    },
+    "grid": {
+      "phase_end_rad": -0.005147573312444685,
+      "early_phase_slope_rad_per_us": 0.003577038672508954,
+      "phase_residual_max_rad_above_floor": 0.14250585833678853,
+      "max_abs_imaginary_c": 0.10155518728642525,
+      "min_interval_rate_per_us": -0.0014374465188223462,
+      "min_rate_interval_us": [
+        37.800000000000004,
+        37.84
+      ],
+      "backflow_c": 0.005627790146203515,
+      "blp_pair_lower_bound": 0.0,
+      "distance_max_step_increase": 0.0
+    }
+  },
+  {
+    "model": "two_level_A",
+    "zz_khz": 54.0,
+    "pattern": "XY4",
+    "mode": "N only",
+    "pulses": 4,
+    "omega_over_gamma_half": 0.00015362174420649412,
+    "stroboscopic": {
+      "phase_end_rad": 0.23005409212823905,
+      "early_phase_slope_rad_per_us": 0.005990991982506225,
+      "phase_residual_max_rad_above_floor": 2.7755575615628914e-17,
+      "max_abs_imaginary_c": 0.22209689603357008,
+      "min_interval_rate_per_us": 0.0006865698203482788,
+      "min_rate_interval_us": [
+        0.0,
+        38.4
+      ],
+      "backflow_c": 0.0,
+      "blp_pair_lower_bound": 0.0,
+      "distance_max_step_increase": 0.0
+    },
+    "grid": {
+      "phase_end_rad": 6.5132393993078255,
+      "early_phase_slope_rad_per_us": 0.11273528099801679,
+      "phase_residual_max_rad_above_floor": 2.6797082471611695,
+      "max_abs_imaginary_c": 0.9940472288937277,
+      "min_interval_rate_per_us": -0.014365867759663255,
+      "min_rate_interval_us": [
+        33.64,
+        33.68
+      ],
+      "backflow_c": 0.07825382935070868,
+      "blp_pair_lower_bound": 0.021122930996453126,
+      "distance_max_step_increase": 0.00028817024846616857
+    }
+  },
+  {
+    "model": "two_level_A",
+    "zz_khz": 54.0,
+    "pattern": "XY4",
+    "mode": "N only",
+    "pulses": 16,
+    "omega_over_gamma_half": 0.00042628864583454186,
+    "stroboscopic": {
+      "phase_end_rad": 6.513839266577963,
+      "early_phase_slope_rad_per_us": 0.1696305392629161,
+      "phase_residual_max_rad_above_floor": 2.6558881985216942e-05,
+      "max_abs_imaginary_c": 0.997865535368098,
+      "min_interval_rate_per_us": 4.9319101540127563e-05,
+      "min_rate_interval_us": [
+        28.8,
+        38.4
+      ],
+      "backflow_c": 0.0,
+      "blp_pair_lower_bound": 0.0,
+      "distance_max_step_increase": 0.0
+    },
+    "grid": {
+      "phase_end_rad": 6.513839266577963,
+      "early_phase_slope_rad_per_us": 0.17205454779909102,
+      "phase_residual_max_rad_above_floor": 0.26622052851025835,
+      "max_abs_imaginary_c": 0.9985271182070921,
+      "min_interval_rate_per_us": -0.007687630455941495,
+      "min_rate_interval_us": [
+        37.24,
+        37.28
+      ],
+      "backflow_c": 0.03781506086324882,
+      "blp_pair_lower_bound": 0.0009940754862323153,
+      "distance_max_step_increase": 8.225631987202053e-05
+    }
+  },
+  {
+    "model": "two_level_A",
+    "zz_khz": 54.0,
+    "pattern": "XY4",
+    "mode": "N only",
+    "pulses": 64,
+    "omega_over_gamma_half": 0.0024242896652752924,
+    "stroboscopic": {
+      "phase_end_rad": 6.5140983818942875,
+      "early_phase_slope_rad_per_us": 0.16963753697384124,
+      "phase_residual_max_rad_above_floor": 1.6962098784212287e-05,
+      "max_abs_imaginary_c": 0.9983025870642551,
+      "min_interval_rate_per_us": 3.3130878405261557e-06,
+      "min_rate_interval_us": [
+        36.0,
+        38.4
+      ],
+      "backflow_c": 0.0,
+      "blp_pair_lower_bound": 0.0,
+      "distance_max_step_increase": 0.0
+    },
+    "grid": {
+      "phase_end_rad": 6.5140983818942875,
+      "early_phase_slope_rad_per_us": 0.1694879749670898,
+      "phase_residual_max_rad_above_floor": 0.047456632990785154,
+      "max_abs_imaginary_c": 0.9999417556119272,
+      "min_interval_rate_per_us": -0.0018034858754251313,
+      "min_rate_interval_us": [
+        38.12,
+        38.160000000000004
+      ],
+      "backflow_c": 0.009235735184048965,
+      "blp_pair_lower_bound": 0.0,
+      "distance_max_step_increase": 0.0
+    }
+  },
+  {
+    "model": "two_level_A",
+    "zz_khz": 54.0,
+    "pattern": "XY4",
+    "mode": "sync",
+    "pulses": 4,
+    "omega_over_gamma_half": 1.533604729399916,
+    "stroboscopic": {
+      "phase_end_rad": -0.21269888624211045,
+      "early_phase_slope_rad_per_us": -0.005539033495888293,
+      "phase_residual_max_rad_above_floor": 0.0,
+      "max_abs_imaginary_c": 0.18905662262373607,
+      "min_interval_rate_per_us": 0.0028718589993773583,
+      "min_rate_interval_us": [
+        0.0,
+        38.4
+      ],
+      "backflow_c": 0.0,
+      "blp_pair_lower_bound": 0.0,
+      "distance_max_step_increase": 0.0
+    },
+    "grid": {
+      "phase_end_rad": -6.495884193421697,
+      "early_phase_slope_rad_per_us": -0.11117377284645041,
+      "phase_residual_max_rad_above_floor": 2.70559820554646,
+      "max_abs_imaginary_c": 0.9939062888176908,
+      "min_interval_rate_per_us": -0.006961499966357894,
+      "min_rate_interval_us": [
+        23.36,
+        23.400000000000002
+      ],
+      "backflow_c": 0.037517772794196214,
+      "blp_pair_lower_bound": 0.0041757251626769465,
+      "distance_max_step_increase": 6.103517597333408e-05
+    }
+  },
+  {
+    "model": "two_level_A",
+    "zz_khz": 54.0,
+    "pattern": "XY4",
+    "mode": "sync",
+    "pulses": 16,
+    "omega_over_gamma_half": 46.20440521299574,
+    "stroboscopic": {
+      "phase_end_rad": -6.40525690551306,
+      "early_phase_slope_rad_per_us": -0.16560467530129588,
+      "phase_residual_max_rad_above_floor": 0.046037373943297766,
+      "max_abs_imaginary_c": 0.982757514285585,
+      "min_interval_rate_per_us": 0.0015402461478688405,
+      "min_rate_interval_us": [
+        28.8,
+        38.4
+      ],
+      "backflow_c": 0.0,
+      "blp_pair_lower_bound": 0.0,
+      "distance_max_step_increase": 0.0
+    },
+    "grid": {
+      "phase_end_rad": -6.40525690551306,
+      "early_phase_slope_rad_per_us": -0.1677208323220781,
+      "phase_residual_max_rad_above_floor": 0.25125006648882575,
+      "max_abs_imaginary_c": 0.9874865053568723,
+      "min_interval_rate_per_us": -0.0002344776856537526,
+      "min_rate_interval_us": [
+        8.4,
+        8.44
+      ],
+      "backflow_c": 0.00029426920938080414,
+      "blp_pair_lower_bound": 0.0,
+      "distance_max_step_increase": 0.0
+    }
+  },
+  {
+    "model": "two_level_A",
+    "zz_khz": 54.0,
+    "pattern": "XY4",
+    "mode": "sync",
+    "pulses": 64,
+    "omega_over_gamma_half": 45.60050240436277,
+    "stroboscopic": {
+      "phase_end_rad": -6.07920208052428,
+      "early_phase_slope_rad_per_us": -0.1571290224111922,
+      "phase_residual_max_rad_above_floor": 0.04544761993449953,
+      "max_abs_imaginary_c": 0.981612482295595,
+      "min_interval_rate_per_us": 6.421169926565089e-05,
+      "min_rate_interval_us": [
+        19.2,
+        21.6
+      ],
+      "backflow_c": 0.0,
+      "blp_pair_lower_bound": 0.0,
+      "distance_max_step_increase": 0.0
+    },
+    "grid": {
+      "phase_end_rad": -6.07920208052428,
+      "early_phase_slope_rad_per_us": -0.15648160692951346,
+      "phase_residual_max_rad_above_floor": 0.11390982392512328,
+      "max_abs_imaginary_c": 0.9826791543941151,
+      "min_interval_rate_per_us": -0.0001919858560445467,
+      "min_rate_interval_us": [
+        4.48,
+        4.5200000000000005
+      ],
+      "backflow_c": 0.00013149448005222997,
+      "blp_pair_lower_bound": 0.0,
+      "distance_max_step_increase": 0.0
+    }
+  },
+  {
+    "model": "two_level_A",
+    "zz_khz": 54.0,
+    "pattern": "XY4",
+    "mode": "staggered",
+    "pulses": 4,
+    "omega_over_gamma_half": 0.20357357264201306,
+    "stroboscopic": {
+      "phase_end_rad": -0.06827936703289539,
+      "early_phase_slope_rad_per_us": -0.0017781085164816507,
+      "phase_residual_max_rad_above_floor": 0.0,
+      "max_abs_imaginary_c": 0.06664654096132647,
+      "min_interval_rate_per_us": 0.0006100871930354796,
+      "min_rate_interval_us": [
+        0.0,
+        38.4
+      ],
+      "backflow_c": 0.0,
+      "blp_pair_lower_bound": 0.0,
+      "distance_max_step_increase": 0.0
+    },
+    "grid": {
+      "phase_end_rad": -0.06827936703289539,
+      "early_phase_slope_rad_per_us": 0.1109951443152594,
+      "phase_residual_max_rad_above_floor": 4.330492908738856,
+      "max_abs_imaginary_c": 0.9940472288937277,
+      "min_interval_rate_per_us": -0.014057861124864209,
+      "min_rate_interval_us": [
+        33.64,
+        33.68
+      ],
+      "backflow_c": 0.05949064101246759,
+      "blp_pair_lower_bound": 0.010910384436511267,
+      "distance_max_step_increase": 0.0002910648698920548
+    }
+  },
+  {
+    "model": "two_level_A",
+    "zz_khz": 54.0,
+    "pattern": "XY4",
+    "mode": "staggered",
+    "pulses": 16,
+    "omega_over_gamma_half": 0.8142960405525186,
+    "stroboscopic": {
+      "phase_end_rad": -0.11448827438115244,
+      "early_phase_slope_rad_per_us": -0.00313353897435581,
+      "phase_residual_max_rad_above_floor": 0.00583962223411065,
+      "max_abs_imaginary_c": 0.1141375117841538,
+      "min_interval_rate_per_us": 1.2610610595667977e-05,
+      "min_rate_interval_us": [
+        28.8,
+        38.4
+      ],
+      "backflow_c": 0.0,
+      "blp_pair_lower_bound": 0.0,
+      "distance_max_step_increase": 0.0
+    },
+    "grid": {
+      "phase_end_rad": -0.11448827438115244,
+      "early_phase_slope_rad_per_us": 0.011164562133727783,
+      "phase_residual_max_rad_above_floor": 0.5432074603162993,
+      "max_abs_imaginary_c": 0.3889425848815811,
+      "min_interval_rate_per_us": -0.005808400581585329,
+      "min_rate_interval_us": [
+        37.24,
+        37.28
+      ],
+      "backflow_c": 0.021878017315755782,
+      "blp_pair_lower_bound": 3.581218633763594e-05,
+      "distance_max_step_increase": 2.0738545989051893e-05
+    }
+  },
+  {
+    "model": "two_level_A",
+    "zz_khz": 54.0,
+    "pattern": "XY4",
+    "mode": "staggered",
+    "pulses": 64,
+    "omega_over_gamma_half": 4.6185475847793827e-10,
+    "stroboscopic": {
+      "phase_end_rad": -0.003358423231558983,
+      "early_phase_slope_rad_per_us": -9.231525966186837e-05,
+      "phase_residual_max_rad_above_floor": 0.00018648273945676228,
+      "max_abs_imaginary_c": 0.0033580306809955053,
+      "min_interval_rate_per_us": 2.7273393788989324e-06,
+      "min_rate_interval_us": [
+        36.0,
+        38.4
+      ],
+      "backflow_c": 0.0,
+      "blp_pair_lower_bound": 0.0,
+      "distance_max_step_increase": 0.0
+    },
+    "grid": {
+      "phase_end_rad": -0.003358423231558983,
+      "early_phase_slope_rad_per_us": 0.0035850091772888833,
+      "phase_residual_max_rad_above_floor": 0.14102277563945212,
+      "max_abs_imaginary_c": 0.10155518728642525,
+      "min_interval_rate_per_us": -0.0009143445149513,
+      "min_rate_interval_us": [
+        37.800000000000004,
+        37.84
+      ],
+      "backflow_c": 0.004669782187749605,
+      "blp_pair_lower_bound": 0.0,
+      "distance_max_step_increase": 0.0
+    }
+  }
+]

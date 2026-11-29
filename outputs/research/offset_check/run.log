@@ -1,0 +1,74 @@
+S averaged uniformly over the neighbour's DD start; data with one fixed start (or uniform)
+  ZZ=  0.9 xt=0.000 tau=0.2 start 0   ramsey P 0.05 ZZ x1.002 | ramsey_xy P 0.05 ZZ x1.002
+  ZZ=  0.9 xt=0.000 tau=0.2 start 1   ramsey P 0.05 ZZ x1.002 | ramsey_xy P 0.05 ZZ x1.002
+  ZZ=  0.9 xt=0.000 tau=0.2 start 2   ramsey P 0.05 ZZ x1.002 | ramsey_xy P 0.05 ZZ x1.002
+  ZZ=  0.9 xt=0.000 tau=0.2 start 3   ramsey P 0.05 ZZ x1.002 | ramsey_xy P 0.05 ZZ x1.002
+  ZZ=  0.9 xt=0.000 tau=0.2 start 4   ramsey P 0.05 ZZ x1.002 | ramsey_xy P 0.05 ZZ x1.005
+  ZZ=  0.9 xt=0.000 tau=0.2 uniform   ramsey P 0.05 ZZ x1.002 | ramsey_xy P 0.05 ZZ x1.002
+  ZZ=  0.9 xt=0.000 tau=1.0 start 0   ramsey P 0.05 ZZ x1.001 | ramsey_xy P 0.05 ZZ x1.001
+  ZZ=  0.9 xt=0.000 tau=1.0 start 5   ramsey P 0.05 ZZ x1.001 | ramsey_xy P 0.05 ZZ x1.001
+  ZZ=  0.9 xt=0.000 tau=1.0 start 10  ramsey P 0.05 ZZ x1.000 | ramsey_xy P 0.05 ZZ x1.000
+  ZZ=  0.9 xt=0.000 tau=1.0 start 15  ramsey P 0.05 ZZ x1.000 | ramsey_xy P 0.05 ZZ x1.001
+  ZZ=  0.9 xt=0.000 tau=1.0 start 20  ramsey P 0.05 ZZ x1.000 | ramsey_xy P 0.05 ZZ x1.002
+  ZZ=  0.9 xt=0.000 tau=1.0 uniform   ramsey P 0.05 ZZ x1.000 | ramsey_xy P 0.05 ZZ x1.001
+  ZZ=  0.9 xt=0.014 tau=0.2 start 0   ramsey P 0.05 ZZ x1.143 | ramsey_xy P 0.05 ZZ x1.136
+  ZZ=  0.9 xt=0.014 tau=0.2 start 1   ramsey P 0.05 ZZ x1.143 | ramsey_xy P 0.05 ZZ x1.136
+  ZZ=  0.9 xt=0.014 tau=0.2 start 2   ramsey P 0.05 ZZ x1.143 | ramsey_xy P 0.05 ZZ x1.136
+  ZZ=  0.9 xt=0.014 tau=0.2 start 3   ramsey P 0.05 ZZ x1.143 | ramsey_xy P 0.05 ZZ x1.135
+  ZZ=  0.9 xt=0.014 tau=0.2 start 4   ramsey P 0.05 ZZ x1.142 | ramsey_xy P 0.05 ZZ x1.135
+  ZZ=  0.9 xt=0.014 tau=0.2 uniform   ramsey P 0.05 ZZ x1.143 | ramsey_xy P 0.05 ZZ x1.136
+  ZZ=  0.9 xt=0.014 tau=1.0 start 0   ramsey P 0.05 ZZ x1.028 | ramsey_xy P 0.05 ZZ x1.028
+  ZZ=  0.9 xt=0.014 tau=1.0 start 5   ramsey P 0.05 ZZ x1.028 | ramsey_xy P 0.05 ZZ x1.028
+  ZZ=  0.9 xt=0.014 tau=1.0 start 10  ramsey P 0.05 ZZ x1.028 | ramsey_xy P 0.05 ZZ x1.027
+  ZZ=  0.9 xt=0.014 tau=1.0 start 15  ramsey P 0.05 ZZ x1.027 | ramsey_xy P 0.05 ZZ x1.027
+  ZZ=  0.9 xt=0.014 tau=1.0 start 20  ramsey P 0.05 ZZ x1.027 | ramsey_xy P 0.05 ZZ x1.026
+  ZZ=  0.9 xt=0.014 tau=1.0 uniform   ramsey P 0.05 ZZ x1.027 | ramsey_xy P 0.05 ZZ x1.027
+  ZZ=  0.9 xt=0.045 tau=0.2 start 0   ramsey P 0.08 ZZ x2.269 | ramsey_xy P 0.07 ZZ x2.284
+  ZZ=  0.9 xt=0.045 tau=0.2 start 1   ramsey P 0.08 ZZ x2.269 | ramsey_xy P 0.07 ZZ x2.284
+  ZZ=  0.9 xt=0.045 tau=0.2 start 2   ramsey P 0.08 ZZ x2.269 | ramsey_xy P 0.07 ZZ x2.284
+  ZZ=  0.9 xt=0.045 tau=0.2 start 3   ramsey P 0.08 ZZ x2.269 | ramsey_xy P 0.07 ZZ x2.284
+  ZZ=  0.9 xt=0.045 tau=0.2 start 4   ramsey P 0.08 ZZ x2.269 | ramsey_xy P 0.07 ZZ x2.284
+  ZZ=  0.9 xt=0.045 tau=0.2 uniform   ramsey P 0.08 ZZ x2.269 | ramsey_xy P 0.07 ZZ x2.284
+  ZZ=  0.9 xt=0.045 tau=1.0 start 0   ramsey P 0.05 ZZ x1.260 | ramsey_xy P 0.05 ZZ x1.258
+  ZZ=  0.9 xt=0.045 tau=1.0 start 5   ramsey P 0.05 ZZ x1.260 | ramsey_xy P 0.05 ZZ x1.258
+  ZZ=  0.9 xt=0.045 tau=1.0 start 10  ramsey P 0.05 ZZ x1.259 | ramsey_xy P 0.05 ZZ x1.257
+  ZZ=  0.9 xt=0.045 tau=1.0 start 15  ramsey P 0.05 ZZ x1.259 | ramsey_xy P 0.05 ZZ x1.257
+  ZZ=  0.9 xt=0.045 tau=1.0 start 20  ramsey P 0.05 ZZ x1.258 | ramsey_xy P 0.05 ZZ x1.256
+  ZZ=  0.9 xt=0.045 tau=1.0 uniform   ramsey P 0.05 ZZ x1.259 | ramsey_xy P 0.05 ZZ x1.257
+  ZZ= 54.0 xt=0.000 tau=0.2 start 0   ramsey P 0.06 ZZ x1.003 | ramsey_xy P 0.05 ZZ x1.003
+  ZZ= 54.0 xt=0.000 tau=0.2 start 1   ramsey P 0.05 ZZ x1.003 | ramsey_xy P 0.05 ZZ x1.003
+  ZZ= 54.0 xt=0.000 tau=0.2 start 2   ramsey P 0.05 ZZ x1.002 | ramsey_xy P 0.05 ZZ x1.002
+  ZZ= 54.0 xt=0.000 tau=0.2 start 3   ramsey P 0.05 ZZ x1.002 | ramsey_xy P 0.05 ZZ x1.002
+  ZZ= 54.0 xt=0.000 tau=0.2 start 4   ramsey P 0.06 ZZ x1.002 | ramsey_xy P 0.05 ZZ x1.002
+  ZZ= 54.0 xt=0.000 tau=0.2 uniform   ramsey P 0.05 ZZ x1.002 | ramsey_xy P 0.05 ZZ x1.002
+  ZZ= 54.0 xt=0.000 tau=1.0 start 0   ramsey P 0.41 ZZ x1.005 | ramsey_xy P 0.25 ZZ x1.005
+  ZZ= 54.0 xt=0.000 tau=1.0 start 5   ramsey P 0.14 ZZ x1.003 | ramsey_xy P 0.10 ZZ x1.003
+  ZZ= 54.0 xt=0.000 tau=1.0 start 10  ramsey P 0.06 ZZ x1.002 | ramsey_xy P 0.06 ZZ x1.002
+  ZZ= 54.0 xt=0.000 tau=1.0 start 15  ramsey P 0.07 ZZ x1.001 | ramsey_xy P 0.07 ZZ x1.000
+  ZZ= 54.0 xt=0.000 tau=1.0 start 20  ramsey P 0.14 ZZ x1.158 | ramsey_xy P 0.14 ZZ x0.999
+  ZZ= 54.0 xt=0.000 tau=1.0 uniform   ramsey P 0.05 ZZ x1.001 | ramsey_xy P 0.05 ZZ x1.001
+  ZZ= 54.0 xt=0.014 tau=0.2 start 0   ramsey P 0.84 ZZ x1.007 | ramsey_xy P 0.63 ZZ x1.007
+  ZZ= 54.0 xt=0.014 tau=0.2 start 1   ramsey P 0.84 ZZ x1.007 | ramsey_xy P 0.63 ZZ x1.007
+  ZZ= 54.0 xt=0.014 tau=0.2 start 2   ramsey P 0.84 ZZ x1.006 | ramsey_xy P 0.63 ZZ x1.006
+  ZZ= 54.0 xt=0.014 tau=0.2 start 3   ramsey P 0.84 ZZ x1.005 | ramsey_xy P 0.63 ZZ x1.005
+  ZZ= 54.0 xt=0.014 tau=0.2 start 4   ramsey P 0.85 ZZ x1.005 | ramsey_xy P 0.63 ZZ x1.005
+  ZZ= 54.0 xt=0.014 tau=0.2 uniform   ramsey P 0.84 ZZ x1.006 | ramsey_xy P 0.63 ZZ x1.006
+  ZZ= 54.0 xt=0.014 tau=1.0 start 0   ramsey P 0.39 ZZ x1.006 | ramsey_xy P 0.25 ZZ x1.006
+  ZZ= 54.0 xt=0.014 tau=1.0 start 5   ramsey P 0.13 ZZ x1.004 | ramsey_xy P 0.10 ZZ x1.004
+  ZZ= 54.0 xt=0.014 tau=1.0 start 10  ramsey P 0.06 ZZ x1.003 | ramsey_xy P 0.06 ZZ x1.003
+  ZZ= 54.0 xt=0.014 tau=1.0 start 15  ramsey P 0.08 ZZ x1.001 | ramsey_xy P 0.07 ZZ x1.001
+  ZZ= 54.0 xt=0.014 tau=1.0 start 20  ramsey P 0.15 ZZ x1.126 | ramsey_xy P 0.14 ZZ x1.000
+  ZZ= 54.0 xt=0.014 tau=1.0 uniform   ramsey P 0.05 ZZ x1.002 | ramsey_xy P 0.05 ZZ x1.002
+  ZZ= 54.0 xt=0.045 tau=0.2 start 0   ramsey P 1.00 ZZ x1.036 | ramsey_xy P 1.00 ZZ x1.035
+  ZZ= 54.0 xt=0.045 tau=0.2 start 1   ramsey P 1.00 ZZ x1.032 | ramsey_xy P 1.00 ZZ x1.031
+  ZZ= 54.0 xt=0.045 tau=0.2 start 2   ramsey P 1.00 ZZ x1.029 | ramsey_xy P 1.00 ZZ x1.027
+  ZZ= 54.0 xt=0.045 tau=0.2 start 3   ramsey P 1.00 ZZ x1.025 | ramsey_xy P 1.00 ZZ x1.024
+  ZZ= 54.0 xt=0.045 tau=0.2 start 4   ramsey P 1.00 ZZ x1.021 | ramsey_xy P 1.00 ZZ x1.020
+  ZZ= 54.0 xt=0.045 tau=0.2 uniform   ramsey P 1.00 ZZ x1.029 | ramsey_xy P 1.00 ZZ x1.027
+  ZZ= 54.0 xt=0.045 tau=1.0 start 0   ramsey P 0.44 ZZ x1.011 | ramsey_xy P 0.30 ZZ x1.012
+  ZZ= 54.0 xt=0.045 tau=1.0 start 5   ramsey P 0.20 ZZ x1.009 | ramsey_xy P 0.15 ZZ x1.010
+  ZZ= 54.0 xt=0.045 tau=1.0 start 10  ramsey P 0.12 ZZ x1.008 | ramsey_xy P 0.10 ZZ x1.008
+  ZZ= 54.0 xt=0.045 tau=1.0 start 15  ramsey P 0.16 ZZ x1.006 | ramsey_xy P 0.11 ZZ x1.006
+  ZZ= 54.0 xt=0.045 tau=1.0 start 20  ramsey P 0.27 ZZ x1.159 | ramsey_xy P 0.20 ZZ x1.004
+  ZZ= 54.0 xt=0.045 tau=1.0 uniform   ramsey P 0.11 ZZ x1.007 | ramsey_xy P 0.09 ZZ x1.007
+3400 s on 12 processes
