@@ -56,6 +56,17 @@ export type TutorialCondition =
   | 'attack-result-seen'
   | 'attack-victim-submitted'
   | 'attack-answered'
+  /*
+   * 攻撃シミュレーター（クロストーク課題）。「attack-plain-submitted」は、
+   * 交互観測を付けない普通の送信が受け付けられたという出来事。提出は Reset 課題と同じ
+   * 「attack-answered」で、採点まで進んだ提出だけを数える（被害者の実行待ちで返ったものは数えない）。
+   */
+  | 'attack-crosstalk-selected'
+  | 'attack-crosstalk-env'
+  | 'attack-drive-ready'
+  | 'attack-plain-submitted'
+  /* ターミナルから python でスクリプトを走らせた（出来事）。 */
+  | 'attack-script-started'
 
 export type TutorialBeat = {
   id: string
@@ -89,7 +100,7 @@ export type TutorialBeat = {
   opensPanel?: 'advanced-settings' | 'metric-timeline'
 }
 
-export type TutorialCourseId = 'first-circuit' | 'noise-parameters' | 'reset-challenge'
+export type TutorialCourseId = 'first-circuit' | 'noise-parameters' | 'reset-challenge' | 'crosstalk-challenge'
 
 export type TutorialCourse = {
   id: TutorialCourseId

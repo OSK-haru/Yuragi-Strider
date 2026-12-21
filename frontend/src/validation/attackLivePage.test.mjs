@@ -106,7 +106,8 @@ check('circuit submission is a terminal command, not a button', () => {
   assert.deepEqual(terminal.parseTerminalCommand('answer --message two  words'),
     { kind: 'answer', submission: { message: 'two words' } })
   assert.equal(terminal.parseTerminalCommand('answer --message').kind, 'error')
-  for (const bad of ['answer', 'answer --threshold 0.1', 'answer --threshold 1.5 --direction ge',
+  assert.deepEqual(terminal.parseTerminalCommand('answer'), { kind: 'answer', submission: { disruption: true } })
+  for (const bad of ['answer --threshold 0.1', 'answer --threshold 1.5 --direction ge',
     'answer --threshold -1 --direction ge', 'answer --threshold abc --direction ge',
     'answer --threshold 0.1 --direction up', 'answer --threshold 0.1 --threshold 0.2 --direction ge']) {
     assert.equal(terminal.parseTerminalCommand(bad).kind, 'error', bad)

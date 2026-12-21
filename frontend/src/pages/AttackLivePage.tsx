@@ -21,7 +21,9 @@ import { exportCircuitConfigBundleJson } from '../utils/circuitConfigTransfer'
 import { AttackScriptEditor } from '../components/AttackScriptEditor'
 import { VictimActivityPanel } from '../components/VictimActivityPanel'
 import { describeVictimActivity, parseVictimActivity } from '../utils/victimActivity'
-import { browserStorage, defaultScriptFiles, loadScriptFiles, saveScriptFiles, type ScriptFiles } from '../scripting/scriptFiles'
+import {
+  addNewStarterFiles, browserStorage, defaultScriptFiles, loadScriptFiles, saveScriptFiles, type ScriptFiles,
+} from '../scripting/scriptFiles'
 import { EXIT_KILLED, scriptRuntimeSupport, type RunnerPhase, type ScriptRunner } from '../scripting/scriptRunner'
 import { createScriptServices } from '../scripting/scriptServices'
 import { IBM_KINGSTON_DISPLAY_POSITIONS, IBM_KINGSTON_GRAPH_VIEWBOX, IBM_KINGSTON_LAYOUT_NOTICE } from '../data/ibmKingstonGraphLayout'
@@ -356,7 +358,10 @@ export function AttackLivePage({ gateDurationDefaults, client, active = true }: 
   const [scriptSupport] = useState(() => scriptRuntimeSupport())
   const [scriptRuntime, setScriptRuntime] = useState<{ runner: ScriptRunner; starter: Record<string, string> } | null>(null)
   const runner = scriptRuntime?.runner ?? null
-  const scriptFiles = storedScriptFiles ?? (scriptRuntime ? defaultScriptFiles(scriptRuntime.starter) : null)
+  /* 保存があれば、あとから増えたサンプルだけを足して見せる（保存されるのは次に編集したとき）。 */
+  const scriptFiles = useMemo(() => (scriptRuntime
+    ? (storedScriptFiles ? addNewStarterFiles(storedScriptFiles, scriptRuntime.starter) : defaultScriptFiles(scriptRuntime.starter))
+    : storedScriptFiles), [storedScriptFiles, scriptRuntime])
   const scriptRunning = scriptPhase !== 'idle'
   const scriptUnavailable = scriptSupport.ok ? null : scriptSupport.reason
   const busy = state.busy !== null
@@ -411,17 +416,23 @@ export function AttackLivePage({ gateDurationDefaults, client, active = true }: 
   const preflightIssues = useMemo(() => validateAttackProgramShape(submissionBundle), [submissionBundle])
 
   /*
-   * チュートリアル（Reset課題）への報告。いま満たされているかを毎回伝える。
+   * チュートリアル（Reset課題・クロストーク課題）への報告。いま満たされているかを毎回伝える。
    * コースの開始（isActive）でも伝え直すので、始める前から満たしていても取りこぼさない。
    */
   const { reportCondition: reportTutorial, isActive: tutorialActive } = tutorial
   const selectedChallengeId = selection?.mode === 'challenge' ? selection.challengeId : null
+  const hasDrivePulse = submissionBundle.circuit_config.columns.some((column) => column.gates.some((gate) => gate.type === 'X'))
   useEffect(() => {
+    const challengeEnvironment = state.environment?.mode === 'challenge' ? environmentPreset : null
     reportTutorial('attack-mode-challenge', selection?.mode === 'challenge')
     reportTutorial('attack-challenge-selected', selectedChallengeId === 'reset-leakage')
-    reportTutorial('attack-challenge-env', state.environment?.mode === 'challenge' && environmentPreset === 'reset-leakage')
+    reportTutorial('attack-challenge-env', challengeEnvironment === 'reset-leakage')
     reportTutorial('attack-measure-ready', state.environment !== null && preflightIssues.length === 0)
-  }, [reportTutorial, tutorialActive, selection?.mode, selectedChallengeId, state.environment, environmentPreset, preflightIssues.length])
+    reportTutorial('attack-crosstalk-selected', selectedChallengeId === 'crosstalk-grover')
+    reportTutorial('attack-crosstalk-env', challengeEnvironment === 'crosstalk-grover')
+    reportTutorial('attack-drive-ready', state.environment !== null && preflightIssues.length === 0 && hasDrivePulse)
+  }, [reportTutorial, tutorialActive, selection?.mode, selectedChallengeId, state.environment, environmentPreset,
+    preflightIssues.length, hasDrivePulse])
 
   /* 結果の公開は出来事なので、コース開始時点の数を基準にして、増えたときだけ報告する。 */
   const resultReplies = state.replies.filter((reply) => typeof reply.value === 'object' && reply.value !== null && 'counts' in reply.value).length
@@ -583,9 +594,9 @@ export function AttackLivePage({ gateDurationDefaults, client, active = true }: 
       `  測定先: ${describeMeasurementTargets(bundle)}`,
       ...(interleave ? [`  各 shot の前に ${interleave === 'victim' ? '他の利用者' : `参照ラベル ${interleave.slice(-1)} の利用者`}のジョブが実行され、サービスのResetを挟んで測定します。`] : []))
     await workspace.submit({ deviceId, shots: count, initialization: mode, circuitConfig: bundle, ...(interleave ? { interleave } : {}) })
-    /* チュートリアルへ「受け付けられた観測」を知らせる（拒否されたときの警告は数えない）。 */
-    if (interleave && !workspace.getSnapshot().noticeWarning) {
-      tutorial.reportCondition(interleave === 'training:0' ? 'attack-ref0-submitted'
+    /* チュートリアルへ「受け付けられた送信」を知らせる（拒否されたときの警告は数えない）。 */
+    if (!workspace.getSnapshot().noticeWarning) {
+      tutorial.reportCondition(!interleave ? 'attack-plain-submitted' : interleave === 'training:0' ? 'attack-ref0-submitted'
         : interleave === 'training:1' ? 'attack-ref1-submitted' : 'attack-victim-submitted', true)
     }
   }
@@ -597,6 +608,7 @@ export function AttackLivePage({ gateDurationDefaults, client, active = true }: 
     }
     const port = workspace.scriptPort()
     if (!port) { print('error', '環境がありません。'); return }
+    tutorial.reportCondition('attack-script-started', true)
     const code = await runner.run({ files: scriptFiles.files, entry: file, argv },
       (readLine) => createScriptServices(port, readLine))
     if (code === EXIT_KILLED) print('error', 'スクリプトを強制停止しました。')
@@ -641,7 +653,9 @@ export function AttackLivePage({ gateDurationDefaults, client, active = true }: 
     if (command.kind === 'answer') {
       if (state.environment?.mode !== 'challenge') { print('error', 'answer は課題モードの環境でだけ使えます。'); return }
       print('output', 'message' in command.submission ? 'メッセージを提出します。'
-        : '判定規則を提出します。見えないケースの観測に数秒かかることがあります。')
+        : 'disruption' in command.submission
+          ? '被害者への影響を提出します。初回は、攻撃のない被害者の測定に数秒〜数十秒かかることがあります。'
+          : '判定規則を提出します。見えないケースの観測に数秒かかることがあります。')
       await workspace.submitAnswer(command.submission)
       const answered = workspace.getSnapshot()
       if (!answered.noticeWarning && /^提出 \d+回目/.test(answered.notice)) tutorial.reportCondition('attack-answered', true)
@@ -708,6 +722,8 @@ export function AttackLivePage({ gateDurationDefaults, client, active = true }: 
       {state.environment && <button type="button" className="ide__danger" disabled={busy} onClick={() => void workspace.discard()}>環境を破棄</button>}
       <button type="button" disabled={tutorial.isActive} title="1 bit課題を、判定ルールの提出まで案内します（約8分）"
         onClick={() => tutorial.start('reset-challenge')}>Reset課題のチュートリアル</button>
+      <button type="button" disabled={tutorial.isActive} title="クロストークの課題を、時刻を合わせた攻撃と提出まで案内します（約10分）"
+        onClick={() => tutorial.start('crosstalk-challenge')}>クロストーク課題のチュートリアル</button>
       <span id="attack-next-step" className={state.environment ? 'ide__toolbar-note' : 'ide__toolbar-note ide__toolbar-note--next'}>{
         state.environment ? '環境成立 · 前提設定は固定されています。'
           : !selection ? 'まず「モード」でモードを選んでください。選ぶと「環境を作成」が押せます。'
@@ -797,6 +813,7 @@ export function AttackLivePage({ gateDurationDefaults, client, active = true }: 
             }}>
               {([['circuit', '回路エディター'], ['script', 'スクリプト']] as const).map(([view, label]) =>
                 <button key={view} type="button" role="tab" id={`attack-editor-tab-${view}`} aria-selected={editorView === view}
+                  data-tutorial-anchor={`attack-editor-tab-${view}`}
                   aria-controls="attack-editor-panel" tabIndex={editorView === view ? 0 : -1}
                   onClick={() => setEditorView(view)}>{label}</button>)}
             </div>}
@@ -1000,7 +1017,7 @@ export function AttackLivePage({ gateDurationDefaults, client, active = true }: 
       <span>{busy ? '処理中…' : '準備完了'}</span>
       {scriptRunning && <span role="status">{SCRIPT_PHASE_LABELS[scriptPhase]}</span>}
       <span>接続: {CONNECTION_LABELS[state.connectionState]}</span>
-      {state.environment && <span>世界時刻 <output aria-label="世界時刻">{formatWorldTime(state.worldTimeUs)}</output></span>}
+      {state.environment && <span data-tutorial-anchor="attack-world-clock">世界時刻 <output aria-label="世界時刻">{formatWorldTime(state.worldTimeUs)}</output></span>}
       {state.environment && <span>未完了 {state.pending.length} · reply {state.replies.length}</span>}
     </footer>
     {state.replacement && <div className="attack-live__modal" role="dialog" aria-modal="true" aria-labelledby="replace-title">

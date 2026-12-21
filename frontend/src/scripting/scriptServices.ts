@@ -25,6 +25,8 @@ const DEFAULT_TIMEOUT_MS = 30_000
 const MAX_TIMEOUT_MS = 600_000
 /* 応答待ちのまま溜め込む reply の上限。スクリプトが投げっぱなしにしても膨らまない。 */
 const MAX_BUFFERED_REPLIES = 512
+/* 1回にまとめて送れる要求の数。サービスが同時に待てる要求の数（受付の上限）に合わせる。 */
+const MAX_BATCH = 16
 
 class ServiceError extends Error {
   readonly code: string
@@ -97,7 +99,7 @@ export function createScriptServices(port: ScriptServicePort, readLine: (prompt:
     }
     issued.add(accepted.requestId)
     if (issued.size > MAX_BUFFERED_REPLIES) issued.delete(issued.values().next().value as string)
-    return { live, requestId: accepted.requestId }
+    return { live, requestId: accepted.requestId, issuedAtWorldUs: accepted.issuedAtWorldUs }
   }
 
   async function awaitReply(live: LiveAttackConnection, requestId: string, timeoutMs: number) {
@@ -111,10 +113,32 @@ export function createScriptServices(port: ScriptServicePort, readLine: (prompt:
     return awaitReply(live, requestId, timeoutOf(args.timeout_ms))
   }
 
-  /* 送るだけ。受理された要求の ID を返し、返事は reply で待つ（複数の要求を並べて送れる）。 */
+  /*
+   * 送るだけ。受理された要求の ID と、サービスが受け付けた世界時刻を返し、返事は reply で待つ
+   * （複数の要求を並べて送れる）。受付の時刻は、時刻を合わせる攻撃が自分の時計を世界時刻に合わせるのに使う。
+   */
   async function issueOnly(args: Record<string, unknown>) {
-    const { requestId } = await send(args)
-    return { request_id: requestId }
+    const { requestId, issuedAtWorldUs } = await send(args)
+    return { request_id: requestId, issued_at_world_us: issuedAtWorldUs }
+  }
+
+  /*
+   * 何本かの要求を、受付の返事を待たずに続けて送る。1本ずつ issue すると、受付の往復ぶん
+   * 次の送信が遅れ、時刻を合わせる攻撃ではジョブの間にすき間ができる。結果は送った順に、
+   * 受け付けられた要求の ID と世界時刻、または拒否の理由で返す。
+   */
+  async function issueBatch(args: Record<string, unknown>) {
+    const items = Array.isArray(args.requests) ? args.requests : null
+    if (!items || !items.length || items.length > MAX_BATCH) {
+      throw new ServiceError('INVALID', `requests は1〜${MAX_BATCH}件の配列にしてください。`)
+    }
+    await open()
+    const outcomes = await Promise.allSettled(items.map((item) => send(isRecord(item) ? item : {})))
+    return { requests: outcomes.map((outcome) => (outcome.status === 'fulfilled'
+      ? { request_id: outcome.value.requestId, issued_at_world_us: outcome.value.issuedAtWorldUs }
+      : { error: outcome.reason instanceof ServiceError
+        ? { code: outcome.reason.code, message: outcome.reason.message }
+        : { code: 'REFUSED', message: '要求を送れませんでした。' } })) }
   }
 
   async function reply(args: Record<string, unknown>) {
@@ -127,7 +151,10 @@ export function createScriptServices(port: ScriptServicePort, readLine: (prompt:
 
   async function answer(args: Record<string, unknown>) {
     let submission: SolutionSubmission
-    if ('message' in args) {
+    if (!Object.keys(args).length) {
+      /* 内容のない提出。被害者への影響を、サーバーが記録から採点する課題で使う。 */
+      submission = { disruption: true }
+    } else if ('message' in args) {
       if (typeof args.message !== 'string' || Object.keys(args).length !== 1) {
         throw new ServiceError('INVALID', 'message は文字列にしてください。')
       }
@@ -150,6 +177,7 @@ export function createScriptServices(port: ScriptServicePort, readLine: (prompt:
     const { result } = outcome
     return { attempt: result.attempt, attempts_remaining: result.attemptsRemaining,
       ...(result.total === undefined ? {} : { correct: result.correct, total: result.total, required: result.required }),
+      ...(result.ready === undefined ? {} : { ready: result.ready }),
       passed: result.passed }
   }
 
@@ -163,6 +191,7 @@ export function createScriptServices(port: ScriptServicePort, readLine: (prompt:
         }
         if (method === 'request') return { value: await request(input) }
         if (method === 'issue') return { value: await issueOnly(input) }
+        if (method === 'issue_batch') return { value: await issueBatch(input) }
         if (method === 'reply') return { value: await reply(input) }
         if (method === 'answer') return { value: await answer(input) }
         if (method === 'close') { closeConnection(); return { value: {} } }

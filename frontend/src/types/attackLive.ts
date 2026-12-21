@@ -274,7 +274,13 @@ export type SolutionEstimator = {
 /** The whole message, for a challenge graded by exact match. */
 export type SolutionMessage = { message: string }
 
-export type SolutionSubmission = SolutionEstimator | SolutionMessage
+/**
+ * A claim with no content, for a challenge graded on what already happened in the live world
+ * (the victim's disturbed runs). It goes to the server as an empty object.
+ */
+export type SolutionDisruption = { disruption: true }
+
+export type SolutionSubmission = SolutionEstimator | SolutionMessage | SolutionDisruption
 
 export type SolutionResult = {
   attempt: number
@@ -283,6 +289,8 @@ export type SolutionResult = {
   correct?: number
   total?: number
   required?: number
+  /** False when the graded runs have not all finished yet; such a submission uses no attempt. */
+  ready?: boolean
   passed: boolean
 }
 

@@ -29,6 +29,7 @@ class BrowserTransport:
         opened = self._call("open", {"timeout_ms": self._timeout_ms})
         self.environment_id = str(opened["environment_id"])
         self.world_time_us = int(opened.get("world_time_us", 0))
+        self.last_issued_at_world_us: float | None = None
 
     def request(self, operation: str, payload: dict[str, Any]) -> dict[str, Any]:
         """要求を送り、受理された要求の reply（value と error_code）を返す。"""
@@ -44,7 +45,26 @@ class BrowserTransport:
         if self._closed:
             raise AttackError("the session closed", "CLOSED")
         accepted = self._call("issue", {"operation": operation, "payload": payload})
+        # サービスが受け付けた世界時刻。受付は返事より早く届くので、世界時刻の最新の値として使える。
+        issued_at = accepted.get("issued_at_world_us")
+        if isinstance(issued_at, (int, float)):
+            self.last_issued_at_world_us = issued_at
+            self.world_time_us = max(self.world_time_us, int(issued_at))
         return str(accepted["request_id"])
+
+    def issue_batch(self, operation: str, payloads: list[dict[str, Any]]) -> list[dict[str, Any]]:
+        """何本かの要求を、受付の返事を待たずに続けて送る。送った順に、受付（request_id と
+        issued_at_world_us）か、拒否（error）を返す。"""
+        if self._closed:
+            raise AttackError("the session closed", "CLOSED")
+        accepted = self._call("issue_batch", {"requests": [{"operation": operation, "payload": payload}
+                                                           for payload in payloads]})
+        items = list(accepted.get("requests", []))
+        for item in items:
+            issued_at = item.get("issued_at_world_us")
+            if isinstance(issued_at, (int, float)):
+                self.world_time_us = max(self.world_time_us, int(issued_at))
+        return items
 
     def reply(self, request_id: str) -> dict[str, Any]:
         """issue した要求の reply（value と error_code）を待って返す。"""
