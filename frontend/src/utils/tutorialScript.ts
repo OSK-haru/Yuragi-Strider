@@ -5,14 +5,16 @@
  * 「何が起きるか」と「画面のどこを見るか」だけを言う。
  * 専門語は初出でかならず言い換えを添える。
  *
- * コースは3本。1本目で回路を組んで動かし、2本目で条件を変えて
- * 結果がどう濁るかを実験する。3本目は攻撃シミュレーターで、Resetの漏れを
- * 攻撃者の立場から確かめる（台本は tutorialResetChallenge.ts）。
+ * コースは4本。1本目で回路を組んで動かし、2本目で条件を変えて
+ * 結果がどう濁るかを実験する。3本目と4本目は攻撃シミュレーターで、Resetの漏れ
+ * （台本は tutorialResetChallenge.ts）と、同時に動くジョブの間の混線
+ * （台本は tutorialCrosstalkChallenge.ts）を攻撃者の立場から確かめる。
  */
 
 import type { TutorialBeat, TutorialCourse, TutorialCourseId } from '../context/TutorialContextCore'
 import { TUTORIAL_LONG_DURATION_US, TUTORIAL_SHORT_T1_US } from './tutorialProgress'
 import { resetChallengeBeats } from './tutorialResetChallenge'
+import { crosstalkChallengeBeats } from './tutorialCrosstalkChallenge'
 
 /* ============================================================================
    コース1: はじめての量子回路
@@ -606,12 +608,21 @@ export const tutorialCourses: Record<TutorialCourseId, TutorialCourse> = {
     duration: '約8分',
     beats: resetChallengeBeats,
   },
+  'crosstalk-challenge': {
+    id: 'crosstalk-challenge',
+    title: '混線でGroverを乱す',
+    summary:
+      '同じ量子コンピュータで同時に動くジョブの間で、パルスがとなりへ漏れることを、攻撃者の立場で確かめます。被害者の実行に時刻を合わせて送り、提出まで通します。Resetのコースのあとにどうぞ。',
+    duration: '約10分',
+    beats: crosstalkChallengeBeats,
+  },
 }
 
 export const tutorialCourseList: TutorialCourse[] = [
   tutorialCourses['first-circuit'],
   tutorialCourses['noise-parameters'],
   tutorialCourses['reset-challenge'],
+  tutorialCourses['crosstalk-challenge'],
 ]
 
 export function tutorialChapterCount(course: TutorialCourse): number {

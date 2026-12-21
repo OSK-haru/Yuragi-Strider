@@ -31,6 +31,11 @@ const emptyConditions: Record<TutorialCondition, boolean> = {
   'attack-result-seen': false,
   'attack-victim-submitted': false,
   'attack-answered': false,
+  'attack-crosstalk-selected': false,
+  'attack-crosstalk-env': false,
+  'attack-drive-ready': false,
+  'attack-plain-submitted': false,
+  'attack-script-started': false,
 }
 
 type TutorialProviderProps = {
@@ -61,7 +66,7 @@ function readCompletedCourses(): TutorialCourseId[] {
   return stored
     .split(',')
     .filter((id): id is TutorialCourseId => (
-      id === 'first-circuit' || id === 'noise-parameters' || id === 'reset-challenge'
+      id === 'first-circuit' || id === 'noise-parameters' || id === 'reset-challenge' || id === 'crosstalk-challenge'
     ))
 }
 

@@ -4,7 +4,8 @@
  */
 
 const sources = import.meta.glob('../../../attack_client/*.py', { query: '?raw', import: 'default', eager: true }) as Record<string, string>
-const sample = import.meta.glob('../../../examples/reset_leakage_attack.py', { query: '?raw', import: 'default', eager: true }) as Record<string, string>
+const sample = import.meta.glob(['../../../examples/reset_leakage_attack.py', '../../../examples/crosstalk_grover_attack.py'],
+  { query: '?raw', import: 'default', eager: true }) as Record<string, string>
 
 export const ATTACK_CLIENT_SDK: Record<string, string> = Object.fromEntries(Object.entries(sources)
   .map(([path, text]) => [`attack_client/${path.split('/').pop()}`, text]))

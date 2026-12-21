@@ -140,4 +140,56 @@ check('the Reset course hands over no ready-made answer: the threshold is an exa
   assert.match(answer.waitingHint, /自分の値/)
 })
 
+const crosstalk = tutorialCourses['crosstalk-challenge'].beats
+
+check('the crosstalk course stays on the attack simulator and goes back to setup only to recreate the environment', () => {
+  for (const beat of crosstalk) {
+    assert.equal(beat.route, 'attack-simulator', beat.id)
+    assert.ok(beat.attackView === 'setup' || beat.attackView === 'workspace', beat.id)
+  }
+  const firstWorkspace = crosstalk.findIndex((beat) => beat.attackView === 'workspace')
+  assert.ok(crosstalk.slice(0, firstWorkspace).every((beat) => beat.attackView === 'setup'), 'setup beats come first')
+  const laterSetup = crosstalk.slice(firstWorkspace).filter((beat) => beat.attackView === 'setup').map((beat) => beat.id)
+  assert.deepEqual(laterSetup, ['xt-recreate'], 'the only return to setup is the recreate step')
+  const recreate = crosstalk.findIndex((beat) => beat.id === 'xt-recreate')
+  assert.equal(crosstalk[recreate + 1].waitFor, 'attack-script-started', 'the attack runs right after the recreate')
+})
+
+check('every command the crosstalk course tells the user to type is accepted by the real terminal parser', () => {
+  const quoted = []
+  for (const beat of crosstalk) {
+    for (const text of [beat.text, beat.waitingHint ?? '']) {
+      for (const match of text.matchAll(/「((?:submit|answer|result|python)[^」]*)」/g)) quoted.push([beat.id, match[1]])
+      for (const match of text.matchAll(/例: (python [^）]+)）/g)) quoted.push([beat.id, match[1]])
+    }
+  }
+  const parsed = quoted.map(([id, command]) => {
+    const result = parseTerminalCommand(command)
+    assert.notEqual(result.kind, 'error', `${id}: "${command}" -> ${result.message}`)
+    return result
+  })
+  const kinds = new Set(parsed.map((result) => result.kind))
+  for (const kind of ['submit', 'job', 'python', 'answer']) assert.ok(kinds.has(kind), kind)
+  assert.ok(parsed.every((result) => result.kind !== 'submit' || !result.interleave), 'the challenge has no interleaved observation')
+  assert.ok(parsed.some((result) => result.kind === 'answer' && 'disruption' in result.submission), 'the answer is the empty claim')
+  assert.ok(parsed.filter((result) => result.kind === 'python').every((result) => result.file === 'crosstalk_grover_attack.py'))
+})
+
+check('the crosstalk course names the sample script that the page offers', () => {
+  const sample = readFileSync(path.join(sourceRoot, '..', '..', 'examples', 'crosstalk_grover_attack.py'), 'utf8')
+  const sdk = readFileSync(path.join(sourceRoot, 'scripting', 'pythonSdk.ts'), 'utf8')
+  assert.ok(sdk.includes('examples/crosstalk_grover_attack.py'), 'the page offers the sample')
+  for (const flag of ['--jobs', '--qubits', '--lead-ms']) assert.ok(sample.includes(flag), flag)
+  assert.ok(crosstalk.some((beat) => beat.text.includes('--jobs')), 'the course shows how to pass an argument')
+})
+
+check('the crosstalk course does not reveal grading values, the leak strength, the marked item or the neighbouring qubit', () => {
+  const all = crosstalk.map((beat) => `${beat.text}\n${beat.waitingHint ?? ''}${beat.anchorLabel ?? ''}`).join('\n')
+  assert.doesNotMatch(all, /0\.1\b|0\.25|3\s*σ|3倍|400|標準偏差/, 'grading rule or leak strength')
+  assert.doesNotMatch(all, /1011/, 'the marked item')
+  assert.doesNotMatch(all, /[0-9]\s*回まで/, 'the submission budget')
+  assert.doesNotMatch(all, /q0|量子ビット\s*0|5\s*[-–]\s*6/, 'which attacker qubit neighbours the victim')
+  assert.doesNotMatch(all, /30\s*秒|10\s*秒|8\s*回/, 'schedule numbers belong to the challenge description')
+})
+
 console.log(`tutorialScript: ${checks.length} checks passed`)
