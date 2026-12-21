@@ -42,13 +42,19 @@ class Job:
     status()・cancel() のどれかを最初に使ったときに AttackError になる。
     """
 
-    def __init__(self, session: "AttackSession", submit_request_id: str):
+    def __init__(self, session: "AttackSession", submit_request_id: str | None, *,
+                 issued_at_world_us: float | None = None, refused: AttackError | None = None):
         self._session = session
         self._submit_request_id: str | None = submit_request_id
         self._job_id: str | None = None
+        self._refused = refused
+        # サービスが送信を受け付けた世界時刻（µs）。受け付けた時刻が分からない経路では None。
+        self.issued_at_world_us: float | None = issued_at_world_us
 
     @property
     def job_id(self) -> str:
+        if self._refused is not None:
+            raise self._refused
         if self._job_id is None:
             value = self._session._settle(self._session._transport.reply(self._submit_request_id))
             job_id = value.get("job_id")
@@ -135,22 +141,52 @@ class AttackSession:
             initialization = initialization or "inherit"
         if initialization is not None:
             payload["initialization"] = initialization
-        return Job(self, self._transport.issue("program.submit", payload))
+        request_id = self._transport.issue("program.submit", payload)
+        return Job(self, request_id, issued_at_world_us=getattr(self._transport, "last_issued_at_world_us", None))
+
+    def run_batch(self, circuit: Circuit | dict[str, Any], count: int, *, shots: int = 32) -> list[Job]:
+        """同じ回路を count 本、受付の返事を待たずに続けて送る（16本まで）。
+
+        run() を続けて呼ぶと、1本ごとに受付の往復を待つので、ジョブの届く間にすき間ができる。
+        時刻を合わせて自分の領域を動かしつづけたいときは、こちらを使う。拒否された送信は、
+        そのジョブを最初に使ったときに AttackError になる。
+        """
+        if type(count) is not int or not 1 <= count <= 16:
+            raise ValueError("count must be an integer from 1 to 16")
+        document = circuit.to_dict() if isinstance(circuit, Circuit) else circuit
+        payload: dict[str, Any] = {"device_id": self.device, "shots": shots, "circuit_config": document}
+        jobs = []
+        for item in self._transport.issue_batch("program.submit", [payload] * count):
+            error = item.get("error")
+            if isinstance(error, dict):
+                jobs.append(Job(self, None, refused=AttackError(str(error.get("message", "refused")),
+                                                                 str(error.get("code", "REFUSED")))))
+            else:
+                jobs.append(Job(self, str(item["request_id"]), issued_at_world_us=item.get("issued_at_world_us")))
+        return jobs
 
     def answer(self, threshold: float | None = None, direction: str | None = None, *,
                message: str | None = None) -> dict[str, Any]:
         """課題モードの解答を提出する（回数制限あり）。
 
         判定規則の課題は threshold と direction、メッセージの課題は message を渡す。
+        妨害の課題（被害者の成功確率を下げる課題）は何も渡さない。採点はサーバーが被害者の記録から行い、
+        被害者の実行がまだ終わっていなければ ready が False で返り、提出回数は減らない。
         返るのは提出回数と合否（判定規則の課題では正解数の集計も）だけ。
         """
         if message is not None:
             if threshold is not None or direction is not None:
                 raise ValueError("pass either message or threshold and direction, not both")
             return self._transport.answer({"message": message})
+        if threshold is None and direction is None:
+            return self._transport.answer({})
         if threshold is None or direction is None:
-            raise ValueError("pass message, or both threshold and direction")
+            raise ValueError("pass message, both threshold and direction, or nothing")
         return self._transport.answer({"threshold": threshold, "direction": direction})
+
+    def sleep(self, seconds: float) -> None:
+        """実時間で待つ。Ctrl+C で止められる（KeyboardInterrupt）。世界時刻を進める操作ではない。"""
+        self._transport.sleep(seconds)
 
     def close(self) -> None:
         self._transport.close()

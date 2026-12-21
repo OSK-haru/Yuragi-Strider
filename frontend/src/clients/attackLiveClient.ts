@@ -136,7 +136,8 @@ export function createAttackEnvironmentClient(
           method: 'POST', credentials: 'same-origin', signal,
           headers: { Accept: 'application/json', 'Content-Type': 'application/json', [CSRF_HEADER]: CSRF_VALUE },
           body: JSON.stringify('message' in submission ? { message: submission.message }
-            : { threshold: submission.threshold, direction: submission.direction }),
+            : 'disruption' in submission ? {}
+              : { threshold: submission.threshold, direction: submission.direction }),
         })
       } catch {
         return { ok: false, reason: 'unavailable' }
@@ -158,10 +159,12 @@ export function createAttackEnvironmentClient(
             || aggregates.some((key) => !count(body[key])))) {
           return { ok: false, reason: 'unavailable' }
         }
+        if ('ready' in body && typeof body.ready !== 'boolean') return { ok: false, reason: 'unavailable' }
         return { ok: true, result: {
           attempt: body.attempt as number, attemptsRemaining: body.attempts_remaining as number,
           ...(present.length ? { correct: body.correct as number, total: body.total as number,
             required: body.required as number } : {}),
+          ...(typeof body.ready === 'boolean' ? { ready: body.ready } : {}),
           passed: body.passed,
         } }
       } catch {

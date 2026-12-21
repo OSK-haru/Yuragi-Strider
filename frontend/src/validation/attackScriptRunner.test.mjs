@@ -155,12 +155,34 @@ await check('issue sends without waiting and reply collects that request only', 
   const second = await services.call('issue', { operation: 'program.submit', payload })
   assert.equal(fake.sent.length, 2)
   assert.notEqual(first.value.request_id, second.value.request_id)
+  assert.equal(first.value.issued_at_world_us, 0, 'the accepted world time comes back with the id')
   const later = await services.call('reply', { request_id: second.value.request_id })
   const earlier = await services.call('reply', { request_id: first.value.request_id })
   assert.equal(later.value.value.kind, 'submit')
   assert.equal(earlier.value.value.kind, 'submit')
   assert.equal((await services.call('reply', { request_id: first.value.request_id })).error.code, 'UNKNOWN_REQUEST')
   assert.equal((await services.call('reply', { request_id: 'someone-else' })).error.code, 'UNKNOWN_REQUEST')
+})
+await check('issue_batch sends every request before any acceptance comes back, and keeps their order', async () => {
+  const fake = fakeConnection()
+  const accepts = []
+  const submit = fake.connection.submit
+  /* Hold every acceptance until all three submits have been called. */
+  fake.connection.submit = (program) => new Promise((resolve) => { accepts.push(() => resolve(submit(program))) })
+  const services = createScriptServices(portFor(fake).port, async () => null)
+  const payload = { device_id: 'ibm_kingston', shots: 8, circuit_config: { columns: [] } }
+  const pending = services.call('issue_batch', { requests: [1, 2, 3].map(() => ({ operation: 'program.submit', payload })) })
+  while (accepts.length < 3) await new Promise((resolve) => setTimeout(resolve, 0))
+  assert.equal(accepts.length, 3, 'all three went out while none was accepted')
+  for (const accept of accepts) accept()
+  const outcome = await pending
+  assert.equal(outcome.value.requests.length, 3)
+  assert.equal(new Set(outcome.value.requests.map((item) => item.request_id)).size, 3)
+  assert.ok(outcome.value.requests.every((item) => item.issued_at_world_us === 0))
+  for (const item of outcome.value.requests) assert.equal((await services.call('reply', { request_id: item.request_id })).value.value.kind, 'submit')
+  assert.equal((await services.call('issue_batch', { requests: [] })).error.code, 'INVALID')
+  const refused = await services.call('issue_batch', { requests: [{ operation: 'format_disk', payload: {} }] })
+  assert.ok(refused.value.requests[0].error, 'an unknown operation is refused in place')
 })
 await check('the victim-activity read is an allowed script operation and rejects a malformed job id', async () => {
   const fake = fakeConnection()
@@ -202,6 +224,16 @@ await check('answer returns the same snake_case aggregates as the HTTP API and m
   assert.equal((await services.call('answer', { threshold: 'x', direction: 'ge' })).error.code, 'INVALID')
   reason = 'exhausted'
   assert.equal((await services.call('answer', { threshold: 0.2, direction: 'le' })).error.code, 'EXHAUSTED')
+})
+await check('an empty answer is a disruption claim and passes its readiness through', async () => {
+  const sent = []
+  const services = createScriptServices(portFor(fakeConnection(), (submission) => {
+    sent.push(submission)
+    return { ok: true, result: { attempt: 0, attemptsRemaining: 3, ready: false, passed: false } }
+  }).port, async () => null)
+  assert.deepEqual((await services.call('answer', {})).value,
+    { attempt: 0, attempts_remaining: 3, ready: false, passed: false })
+  assert.deepEqual(sent, [{ disruption: true }])
 })
 await check('stdin passes the input() prompt and the typed line', async () => {
   const prompts = []
@@ -341,6 +373,14 @@ await check('file names are flat .py names; storage that is broken or too large 
   assert.deepEqual(files.loadScriptFiles(storage(JSON.stringify({ files: { 'a.py': '1', '../b.py': '2' }, active: 'zz.py' }))),
     { files: { 'a.py': '1' }, active: 'a.py' })
   assert.equal(files.loadScriptFiles({ getItem() { throw new Error('denied') } }), null)
+  const starter = { 'main.py': 'a', 'reset_leakage_attack.py': 'b', 'crosstalk_grover_attack.py': 'c' }
+  const legacy = files.loadScriptFiles(storage(JSON.stringify({ files: { 'main.py': 'mine' }, active: 'main.py' })))
+  const grown = files.addNewStarterFiles(legacy, starter)
+  assert.deepEqual(grown.files, { 'main.py': 'mine', 'crosstalk_grover_attack.py': 'c' }, 'a new sample joins; a deleted old one stays deleted')
+  assert.equal(files.addNewStarterFiles(grown, starter), grown, 'nothing new, nothing changes')
+  const reloaded = files.loadScriptFiles(storage(JSON.stringify({ ...grown, files: { 'main.py': 'mine' } })))
+  assert.deepEqual(files.addNewStarterFiles(reloaded, starter).files, { 'main.py': 'mine' }, 'a sample deleted after it was offered stays deleted')
+  assert.deepEqual(files.defaultScriptFiles(starter).offered, Object.keys(starter))
   assert.equal(files.saveScriptFiles({ setItem() { throw new Error('quota') } }, { files: {}, active: '' }), false)
 })
 await check('python <file> [args] is a terminal command', () => {

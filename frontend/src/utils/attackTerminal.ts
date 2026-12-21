@@ -34,6 +34,7 @@ export const TERMINAL_HELP = [
   'answer --threshold X --direction ge|le       判定規則を提出（課題モードのみ・回数制限あり）',
   'answer --message <文字列>                     メッセージを提出（メッセージの課題のみ・回数制限あり）',
   '                                              X は1の割合（0〜1）。ge: 割合がX以上なら1と判定、le: 割合がX未満なら1と判定',
+  'answer                                        被害者への影響を提出（妨害の課題のみ・回数制限あり。被害者の実行がすべて終わってから）',
   'status [ジョブID]                             ジョブの状態を照会',
   'result [ジョブID]                             ジョブの結果を照会',
   'cancel [ジョブID]                             ジョブを取消',
@@ -97,6 +98,8 @@ export function parseTerminalCommand(line: string): TerminalCommand | null {
 }
 
 function parseAnswer(args: string[]): TerminalCommand {
+  /* 引数なしは、内容のない提出（被害者への影響を、サーバーが記録から採点する課題）。 */
+  if (!args.length) return { kind: 'answer', submission: { disruption: true } }
   if (args[0] === '--message') {
     /* 残りの語をそのまま1つの文字列にする（連続した空白は1つになる）。 */
     const message = args.slice(1).join(' ')

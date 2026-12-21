@@ -235,15 +235,23 @@ export function createLiveWorkspace(client: AttackEnvironmentClient, timeoutMs =
       if (!outcome.ok) {
         update({ noticeWarning: true, notice: outcome.reason === 'invalid' ? ('message' in submission
           ? '提出内容が正しくありません。メッセージは ASCII 文字で 256 文字以内です。この課題の解答の形式と合っているかも確かめてください。提出回数は減りません。'
-          : '提出内容が正しくありません。しきい値は0〜1、向きは ge か le です。この課題の解答の形式と合っているかも確かめてください。提出回数は減りません。')
+          : 'disruption' in submission
+            ? 'この課題は、内容のない提出（answer だけ）を受け付けません。answer --threshold … か answer --message … で提出してください。提出回数は減りません。'
+            : '提出内容が正しくありません。しきい値は0〜1、向きは ge か le です。この課題の解答の形式と合っているかも確かめてください。提出回数は減りません。')
           : outcome.reason === 'exhausted' ? '提出できる回数を使い切りました。'
             : '提出の結果を確認できませんでした。自動再送は行いません。' })
         return
       }
       const { result } = outcome
-      const detail = result.total === undefined
-        ? `メッセージは${result.passed ? '一致しました' : '一致しません'}`
-        : `見えないケース ${result.total} 件中 ${result.correct} 件正解（合格は ${result.required} 件以上）`
+      if (result.ready === false) {
+        update({ notice: `被害者の実行がまだすべて終わっていないため、採点しませんでした。提出回数は減っていません（残り ${result.attemptsRemaining} 回）。` })
+        return
+      }
+      const detail = 'disruption' in submission
+        ? `被害者の成功確率は、攻撃のない場合から${result.passed ? '十分に下がりました' : '十分には下がっていません'}`
+        : result.total === undefined
+          ? `メッセージは${result.passed ? '一致しました' : '一致しません'}`
+          : `見えないケース ${result.total} 件中 ${result.correct} 件正解（合格は ${result.required} 件以上）`
       update({ notice: `提出 ${result.attempt}回目: ${detail} → ${result.passed ? '合格' : '不合格'}。残り ${result.attemptsRemaining} 回。` })
     }),
     /**

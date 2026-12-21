@@ -44,6 +44,7 @@ const fetcher = async (url, init) => {
   if (url.endsWith('/submission')) {
     const sent = JSON.parse(init.body)
     if ('message' in sent) return response(200, { attempt: 1, attempts_remaining: 2, passed: sent.message === 'right' })
+    if (!Object.keys(sent).length) return response(200, { attempt: 0, attempts_remaining: 3, ready: false, passed: false })
     if (sent.threshold > 1) return response(422, { detail: { code: 'INVALID_SUBMISSION' } })
     if (sent.threshold === 0.9) return response(409, { detail: { code: 'SUBMISSIONS_EXHAUSTED' } })
     return response(200, { attempt: 1, attempts_remaining: 2, correct: 17, total: 20, required: 16, passed: true })
@@ -242,6 +243,10 @@ assert.deepEqual(await client.submitSolution(environmentId, { threshold: 0.9, di
 const message = await client.submitSolution(environmentId, { message: 'right' }, controller.signal)
 assert.deepEqual(message, { ok: true, result: { attempt: 1, attemptsRemaining: 2, passed: true } })
 assert.deepEqual(JSON.parse(httpCalls.at(-1).init.body), { message: 'right' })
+const disruption = await client.submitSolution(environmentId, { disruption: true }, controller.signal)
+assert.deepEqual(JSON.parse(httpCalls.at(-1).init.body), {})
+assert.deepEqual(disruption, { ok: true, result: { attempt: 0, attemptsRemaining: 3, ready: false, passed: false } })
+checks.push('a disruption claim is sent as an empty object and its readiness comes back')
 checks.push('solution submission uses the owner cookie and CSRF header and maps failures without leaking values')
 checks.push('an exact-match message result carries no partial aggregates')
 
